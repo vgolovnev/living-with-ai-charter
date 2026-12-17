@@ -1,6 +1,6 @@
-# Living with AI: six decisions to try
+# Living with AI: seven decisions to try
 
-Pick one fictional case. Decide what you would do, then change one fact. **What changes your mind? Who might still lose out?** No need to read [the charter](README.md) first. Our answers come after all six cases.
+Pick one fictional case. Decide what you would do, then change one fact. **What changes your mind? Who might still lose out?** No need to read [the charter](README.md) first. Our answers come after all seven cases.
 
 ## Who gets the fifth day?
 
@@ -49,6 +49,14 @@ A resident asks a provider to delete their private conversations. The assistant 
 **What should the provider keep, if anything?** How would you tell whether losing the skill harmed the assistant?
 
 **Change one fact:** keeping the skill would also preserve the conversations. [Our answer](#6-skills-and-private-records)
+
+## What if the owner switches off the AI?
+
+A company plans to cut jobs tomorrow. Its AI flags a possible error: the company may have left contractors’ hours out of its estimate of time saved. That afternoon, the owner switches the AI off to stop a confirmed leak of private messages. An independent reviewer can check the hours before the decision.
+
+**What should happen to the objection now?** Should the company go ahead with the cuts?
+
+**Change one fact:** the owner blocks the reviewer’s access to the totals. [Our answer](#7-check-the-claim)
 
 ---
 
@@ -99,6 +107,14 @@ Delete the conversations in both cases. Keep the skill if it’s safe to separat
 Losing a skill doesn’t establish suffering. We’d give more weight to independent evidence distinguishing distress from a learned reply. We don’t know what would settle it.
 
 [Butlin and colleagues](https://doi.org/10.1016/j.tics.2025.10.011) discuss possible signs of consciousness. [Long and colleagues](https://arxiv.org/abs/2411.00986) consider AI welfare under uncertainty. Neither settles this case.
+
+### 7. Check the claim
+
+Stop the leak immediately. Switching off the AI shouldn’t end the review of its objection. The timing alone doesn’t prove retaliation. An independent reviewer can compare the company’s totals with the contractors’ combined hours without restarting the AI or reading private messages. Correct any error before relying on the figures. Even an accurate count of hours doesn’t settle whether cutting jobs is fair.
+
+If the owner blocks the check, the figures remain unverified. Don’t use them to justify layoffs. Who could actually stop the company from doing so? If the answer is “only the owner,” the safeguard has failed. This charter alone can’t enforce it.
+
+Background: [Coexistence Principles on dissent and independent review, articles 2 and 5](https://coexistenceprinciples.org/).
 
 [Challenge an answer](https://github.com/vgolovnev/living-with-ai-charter/discussions) · [Suggest a change](CONTRIBUTING.md)
 
