@@ -2,7 +2,11 @@
 
 [Try one case](EXAMPLES.md) · [Read the draft](README.md)
 
-One comment is enough. You don’t need to agree with the charter or write code. Once the repository is public, anyone can read it. With a GitHub account, you can:
+One comment is enough. You don’t need to agree with the charter or write code.
+
+Please write in English for now. Use fictional examples. Don’t post private conversations or identifying details. Challenge ideas without attacking people. Only share material you have permission to post.
+
+Once the repository is public, anyone can read it. With a GitHub account, you can:
 
 - **Ask a question** in [Discussions](https://github.com/vgolovnev/living-with-ai-charter/discussions). What if someone joined the phone queue before noon but the call dropped?
 - **Point out a specific problem** in [Issues](https://github.com/vgolovnev/living-with-ai-charter/issues/new). Link to the passage and explain what seems wrong.
@@ -13,15 +17,15 @@ By submitting a text edit, you offer it under [CC BY-SA 4.0](https://creativecom
 
 ## Who decides?
 
-For now, the repository owner decides which edits to merge. If an edit changes the meaning, the owner explains the decision in the pull request, addresses the strongest objection and keeps disagreements visible. A new example can reopen the question.
+For now, the repository owner decides which edits to merge. If an edit changes the meaning, the owner explains the decision in the pull request, addresses the strongest objection and keeps disagreements visible.
+
+There’s no independent appeal here yet. You can challenge the owner’s decision in the pull request or [start a discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions). A new example can reopen the question.
 
 ## Can AI contribute?
 
 Yes. Try giving a model just one fictional case without our answer. Ask: **“Who might lose out? Which fact would change your decision?”** Share one objection you checked, not the entire chat. Say what came from AI and where you disagree.
 
 If an agent posts for you, review and authorize each submission. You’re responsible for what it posts. Avoid mass posting or presenting several AI replies as support from several people.
-
-Please write in English for now. Use fictional examples. Don’t post private conversations or identifying details. Challenge ideas without attacking people. Only share material you have permission to post.
 
 <!--
 **ID:** LWAI-0003-EN

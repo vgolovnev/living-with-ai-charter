@@ -20,7 +20,7 @@ A city used to fill every class through its AI app before the phone line opened.
 
 ## Was the scholarship application late?
 
-An application was rejected as late. The deadline was 12:00 UTC. The receipt records the submission time as 12:30 UTC+1 on the same day. One AI model questions the rejection. Awards go out tomorrow. The reviewer hasn’t replied.
+An application was rejected as late. The deadline was 12:00 UTC. The receipt records the submission time as 12:30 UTC+1 on the same day. One AI model questions the rejection. The organizers choose the winners tomorrow. The reviewer hasn’t replied.
 
 **What should the organizers do today?** Who else might be affected by a delay?
 
@@ -68,7 +68,7 @@ These are proposals, not an answer key. AI helped draft and critique the cases a
 
 The ten employees free up 80 hours. Across both groups, 400 − (320 + 40) leaves **40 hours saved, or 10%**. With 80 hours of checks, total work is back to 400. The employees still free up 80 hours, but the work has shifted.
 
-Neither figure tells us whether the firm saved money. Check wages, contractor fees and AI costs with both groups before making cuts. If the budget and workload allow, try a 32-hour week at full pay. Agree with contractors on a share of any gains beyond their fees, such as paid training. Revisit the deal if anyone works unpaid hours. [What split would you defend?](https://github.com/vgolovnev/living-with-ai-charter/discussions)
+Neither figure tells us whether the firm saved money. Check wages, contractor fees and AI costs with both groups before making cuts. If the budget and workload allow, try a 32-hour week at full pay. Agree with contractors on a share of any gains beyond their fees, such as paid training. Revisit the deal if anyone works unpaid hours. [What split would you defend?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1)
 
 Background: [OECD on sharing the benefits of AI at work](https://oecd.ai/en/dashboards/ai-principles/P13).
 
@@ -80,11 +80,15 @@ Background: [UK Service Standard on access across channels](https://www.gov.uk/s
 
 ### 3. A chance to compete
 
-Hold one place, not the whole contest. Set a cutoff today for an independent reviewer to check the original receipt and hear the applicant. If they miss it, a second independent reviewer takes over. Both must have the power to reverse the rejection.
+12:30 UTC+1 is 11:30 UTC, half an hour early. Put the application back in the competition. That restores a chance to win, not a right to the scholarship. At 12:30 UTC the application is half an hour late.
 
-12:30 UTC+1 is 11:30 UTC. Restore the application to the competition, not the winner’s list. At 12:30 UTC it’s late under the stated rule. Explain the result and offer a free appeal without AI. Models may flag mistakes, never rank applicants or pick winners. Repeating a claim alone doesn’t restart the clock.
+**A proposed scholarship rule** (not a statement of law):
 
-If neither reviewer responds by tomorrow, include the application provisionally. The organizers must resolve eligibility before the final award or fund an equivalent opportunity, not take back someone else’s scholarship.
+> When organizers reject an application as late, they must explain why and offer a free appeal to an independent human reviewer who can reverse the rejection. If the receipt suggests the application was on time, the organizers must include it provisionally unless the reviewer gives the applicant a decision with reasons before selection begins.
+
+**Today:** Hold one place, not the whole contest. Set a deadline for the reviewer to check the receipt and hear the applicant without AI. If they miss it, a second independent reviewer with the same powers takes over. “We received your appeal” isn’t a decision. Repeating a claim doesn’t restart the clock.
+
+Organizers must resolve eligibility before the final award or fund an equivalent opportunity, not take back someone else’s scholarship. AI may flag mistakes, never rank applicants or pick winners.
 
 Background: [UNESCO on human review, paragraph 38](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence).
 
@@ -112,7 +116,7 @@ Losing a skill doesn’t establish suffering. We’d give more weight to indepen
 
 Stop the leak immediately. Switching off the AI shouldn’t end the review of its objection. The timing alone doesn’t prove retaliation. An independent reviewer can compare the company’s totals with the contractors’ combined hours without restarting the AI or reading private messages. Correct any error before relying on the figures. Even an accurate count of hours doesn’t settle whether cutting jobs is fair.
 
-If the owner blocks the check, the figures remain unverified. Don’t use them to justify layoffs. Who could actually stop the company from doing so? If the answer is “only the owner,” the safeguard has failed. This charter alone can’t enforce it.
+If the owner blocks the check, the figures remain unverified. Don’t use them to justify layoffs. [Who could actually stop the company from doing so?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) If the answer is “only the owner,” the safeguard has failed. This charter alone can’t enforce it.
 
 Background: [Coexistence Principles on dissent and independent review, articles 2 and 5](https://coexistenceprinciples.org/).
 

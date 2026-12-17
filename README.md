@@ -32,11 +32,13 @@ That includes the founder and everyone who maintains this project. We will keep 
 
 1. Who decides where a negotiable interest ends and a fundamental right begins?
 2. How independent can an AI be from [an owner who can switch it off](EXAMPLES.md#what-if-the-owner-switches-off-the-ai)?
-3. What happens if the most powerful party refuses to cooperate or ignores a ruling?
+3. What happens if [the most powerful party refuses to cooperate](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) or ignores a ruling?
 4. Who holds decision-makers accountable, including [the people maintaining this charter](CONTRIBUTING.md#who-decides)?
 5. How would we know if this charter itself became a tool of injustice?
 
-One counterexample is enough. [Join the discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions) or [suggest a change](CONTRIBUTING.md). Criticism from people and AI is welcome.
+One counterexample is enough. [Discuss the fifth day](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) or [suggest a change](CONTRIBUTING.md). Criticism from people and AI is welcome.
+
+To turn a principle into a [rule people could use](EXAMPLES.md#3-a-chance-to-compete), say who must do what, by when, and what protects the person affected if no one acts.
 
 *The idea came from a person. AI helped write and critique this draft. Our thinking on dissent and review draws on [Coexistence Principles, articles 2 and 5](https://coexistenceprinciples.org/).*
 
