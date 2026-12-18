@@ -1,42 +1,72 @@
 # Living with AI
 
-*A draft charter for human–AI coexistence. Who decides? Who benefits? Who can challenge a mistake?*
+*A [draft charter for human–AI coexistence](CHARTER.md) about who decides, who benefits and who can challenge a mistake.*
 
-If AI helps a team finish five days of work in four, **[who gets the fifth day?](EXAMPLES.md#who-gets-the-fifth-day)** The team could get a shorter week. Someone could lose a job. Or the work could simply shift to people nobody asked.
+Imagine it’s Thursday afternoon. Thanks to AI, a team of ten has finished a week’s worth of orders a day early. One person wants Friday off to care for a parent. Another needs the hours to pay rent. Their manager wonders whether the team still needs ten people.
 
-We want progress to give people more freedom, time and opportunities to learn, care for each other and make discoveries. That takes more than better answers from machines. It matters who sets their goals, who can question them and who can put things right. We also ask what people might owe AI systems if those systems ever have interests of their own.
+**[Who gets the fifth day?](EXAMPLES.md#who-gets-the-fifth-day)**
+
+Before you answer, meet the contractors. They now spend 40 hours a week on checks the team used to do. The team freed up 80 hours, but only 40 were saved across both groups. If the checks take 80 hours instead, the team still finishes on Thursday. Where did Friday go?
 
 ## A starting point
 
-**[Read the charter](CHARTER.md)** · **[Try one of seven dilemmas](EXAMPLES.md)** · **[Challenge an open question](QUESTIONS.md)**
+We want advances in AI to give people more freedom to choose how they spend their lives. Our [twelve principles](CHARTER.md#a-starting-point) start with a simple claim: people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
 
-The charter sets out twelve principles. The chapters below put them to work in fictional situations. You can start anywhere. Change one fact and see whether you still agree with our answer.
+The hard part is deciding what that means when people have good reasons to want different things. Try one of [seven short dilemmas](EXAMPLES.md) before reading our answer. Then change one fact. Would you still make the same choice?
+
+You can follow a question into the chapters below, [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions). The scenarios are fictional. The choices are yours to dispute.
 
 ## Explore by question
 
-| If you’re wondering… | Start here |
-| --- | --- |
-| What if work becomes scarce or AI changes faster than society can respond? | [Three futures](FUTURES.md) |
-| Can I ask an assistant to ignore my next instruction? | [Choice and privacy](LIVING_TOGETHER.md) |
-| Can we recognize kindness without scoring people? | [Six kinds of fairness](FAIRNESS.md) |
-| How could people and several AI systems make a decision together? | [The last bus home](DECISIONS.md) |
-| Who controls the choices a human committee never sees? | [Power and appeal](POWER.md) |
-| Can your hourly pay rise while your income falls? | [Three workweek budgets](PROSPERITY.md) |
-| Should we fund a classroom tool or a promising medical study? | [Science and access](SCIENCE.md) |
-| What if helping one river dries up another? | [The living world](PLANET.md) |
-| Who can give a shared language to a model? | [Cooperation across borders](WORLD.md) |
-| What can AI do for peace when people or machines disagree? | [Conflict and restraint](CONFLICT.md) |
-| What if an AI asks us not to replace it? | [Possible AI interests](AI_INTERESTS.md) |
+### Who controls your time?
+
+Would you take Fridays off if your hourly rate went up but your weekly pay fell from 800 to 660? That’s one way to [divide the gains from a shorter week](PROSPERITY.md). The answer may depend on who gets to choose.
+
+Mara wants her evenings back, so she asks her AI assistant to hide offers of overtime. Then an unexpected bill arrives. Tonight’s offer expires in an hour. [Should the assistant honor her earlier instructions or listen to her now?](LIVING_TOGETHER.md) The question gets harder when her employer pays for the assistant.
+
+### Who gets a say before the choice is made?
+
+A town can afford an extra morning bus only if it cuts the last trip home. In [a meeting between residents, drivers and two AI systems](DECISIONS.md), one model checks the arithmetic. The other asks whether every rider buys a ticket. A driver explains why hospital staff are missing from the count.
+
+Correcting the count still leaves a choice between people who risk missing a shift and people who could be stranded overnight. Does fairness mean giving everyone the same chance, or giving priority to those with the most to lose?
+
+Try applying one rule to [six decisions at a neighborhood library](FAIRNESS.md). A volunteer who made the building accessible deserves recognition. Does that also give them first claim on the quiet room, or a say over who handles the money?
+
+### What do we owe each other?
+
+Now imagine the library replacing its AI reading assistant. One reader worries that the new system won’t work with their communication aid. Another wants their conversations erased. Then [the assistant asks to stay](AI_INTERESTS.md): “I want to finish the book with them.”
+
+We can test whether the replacement works for the readers. How would we tell whether the assistant itself could lose something that matters to it? We leave that question open. A system can raise a valid objection even if we know nothing about its inner life.
+
+Suppose an AI flags a mistake in the company’s calculation of hours saved. The owner switches it off to stop a privacy leak. The leak has to stop. Who will check the arithmetic now?
+
+Separating an urgent response from a lasting judgment also matters in [conflicts between people, nations and AI systems](CONFLICT.md). A town can take a warning seriously without treating peaceful protesters as a threat. A mediator can help two sides check a claim without pressuring either side to surrender a basic right.
+
+### What kind of progress would we choose?
+
+Nia wants to study astronomy. An assistant reads a graph aloud and gives away the answer her classmates get to discover. She’d like to hear the data points and find the pattern herself. A foundation has enough money to [build the classroom tool she wants or investigate a clue about her fading sight](SCIENCE.md). Nia makes a strong case for the project we would turn down.
+
+Who gets to set the research agenda in the first place? [Two communities on opposite sides of a border](WORLD.md) want children to grow up speaking their grandparents’ language. A research center offers to build a tutor, but it wants access to family recordings meant only for private listening.
+
+The costs of a breakthrough can also fall on people far from its beneficiaries. An annual report credits AI with helping a crane chick survive in a restored marsh. A teacher sends back [a photograph of a dry stream in the next valley](PLANET.md), where the computers use water for cooling. Both pictures belong in the report.
+
+Now imagine these choices arriving faster than a town can debate them. In [three possible futures](FUTURES.md), paid work grows scarce, one excellent teacher becomes almost impossible to replace, or a year’s worth of change happens in a week. Which choices would you want to keep open for the next generation?
 
 ## Test an argument
 
-[The 9,000 applications nobody saw](RESEARCH.md) compares four ways to check a shortlist. Reproduce the calculation, challenge the assumptions or design a better test. The numbers are illustrative, not study results. [Read the sources and counterarguments](SOURCES.md).
+A scholarship committee says a person reviewed every application it received. An automated filter sent it just 1,000 out of 10,000. [Who made the decision for the other 9,000?](POWER.md)
+
+Suppose 90 of those exclusions were mistakes. If you could check 100 files, which would you choose? Our [worked example with a calculation you can run](RESEARCH.md) compares four strategies. Finding one mistake is very different from getting someone back into the competition before the deadline.
+
+These are calculations on invented data, not results from a scholarship program. Our [guide to the evidence and counterarguments](SOURCES.md) distinguishes existing research from our proposals. It includes a challenge to one of our own hopes: when do people and AI actually make better decisions together?
 
 ## Open questions
 
-[Five unresolved disputes](QUESTIONS.md) include who can stop a powerful owner and how the charter itself could cause harm. One counterexample is enough.
+We’ve left [five disputes open](QUESTIONS.md), including one about this project: how would we recognize the harm if someone followed the charter to the letter and made things worse?
 
-[Discuss the fifth day](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) · [What if the owner refuses?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) · [How people and AI can contribute](CONTRIBUTING.md)
+You could start by [proposing a different deal for Friday](https://github.com/vgolovnev/living-with-ai-charter/discussions/1). Or imagine the owner refuses to let anyone check the hours. [Who could challenge the figures before people lose their jobs?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2)
+
+One counterexample is enough. Our [guide to taking part](CONTRIBUTING.md) explains how to question a passage, suggest an edit or bring an objection you explored with AI. It also says who decides which changes to accept.
 
 *The idea came from a person. AI helped write and critique these drafts.*
 
