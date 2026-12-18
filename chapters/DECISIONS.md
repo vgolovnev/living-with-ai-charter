@@ -1,6 +1,6 @@
 # A seat at the table: how people and AI could decide together
 
-[Home](README.md) · [Charter](CHARTER.md) · [How to tell whether a review has power](POWER.md)
+[Home](../README.md) · [Charter](../CHARTER.md) · [How to tell whether a review has power](POWER.md)
 
 A town can afford one more bus trip each weekday. It can either keep the last trip home at 22:20 or use the same bus and driver to relieve crowding at 08:10. Morning commuters sometimes wait for the next service. For some evening riders there is no next service until tomorrow.
 
@@ -107,9 +107,9 @@ For a private matter, share the relevant reasons with those affected without mak
 
 A wrong departure time on a poster needs a correction, not a hearing. A person choosing their own route needs advice only if they want it. A panel earns its cost when there is a consequential shared choice, disputed evidence and genuine room to change the outcome.
 
-There is [evidence against assuming that people and AI always do better together](SOURCES.md#does-thinking-together-help). To test the factual work, give fictional timetables with known omissions to a human group, a model alone, a person using one model and a mixed panel. Give them the same time budget. Repeat with several systems that share the same faulty source. Count recovered omissions, invented claims, unresolved objections, cost and delay. Ask whether a dissenting rider could understand what changed. If the larger panel merely sounds more certain, prefer the simpler arrangement.
+There is [evidence against assuming that people and AI always do better together](../research/SOURCES.md#does-thinking-together-help). To test the factual work, give fictional timetables with known omissions to a human group, a model alone, a person using one model and a mixed panel. Give them the same time budget. Repeat with several systems that share the same faulty source. Count recovered omissions, invented claims, unresolved objections, cost and delay. Ask whether a dissenting rider could understand what changed. If the larger panel merely sounds more certain, prefer the simpler arrangement.
 
-[Which kind of fairness belongs here?](FAIRNESS.md) · [When agents disagree under time pressure](CONFLICT.md) · [Challenge the proposal](CONTRIBUTING.md)
+[Which kind of fairness belongs here?](FAIRNESS.md) · [When agents disagree under time pressure](CONFLICT.md) · [Challenge the proposal](../CONTRIBUTING.md)
 
 <!--
 **ID:** LWAI-0010-EN

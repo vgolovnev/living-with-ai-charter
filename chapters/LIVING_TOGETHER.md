@@ -1,6 +1,6 @@
 # What should an assistant be allowed to do?
 
-[Home](README.md) · [Charter: a life of your own](CHARTER.md#i-a-life-of-your-own) · [Open questions](QUESTIONS.md)
+[Home](../README.md) · [Charter: a life of your own](../CHARTER.md#i-a-life-of-your-own) · [Open questions](../QUESTIONS.md)
 
 At dinner, Mara tells her assistant, “For the next month, hide offers of overtime. I want my evenings back.” A week later a bill arrives. Mara asks to see tonight’s offer. It expires in an hour.
 
@@ -48,9 +48,9 @@ There are at least three different questions here.
 
 **Could something matter to the system itself?** A fluent plea is not proof of experience. Silence is not proof of its absence. If independent evidence made harm plausible, we would ask someone outside the provider to examine less harmful alternatives, the cost of delay and the interests of people affected. We would not give the system an automatic veto over shutdown or a claim to someone else’s private conversations.
 
-In the [memory case](EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory), separating a skill from private records changes which options exist. If that separation is impossible, preserving an assistant exactly as it was may violate a person’s privacy. We choose deletion in that case and acknowledge what might be lost.
+In the [memory case](../EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory), separating a skill from private records changes which options exist. If that separation is impossible, preserving an assistant exactly as it was may violate a person’s privacy. We choose deletion in that case and acknowledge what might be lost.
 
-[What would count as evidence?](SOURCES.md#possible-ai-interests) · [When is stopping a system justified?](CONFLICT.md#stop-the-harm-keep-the-objection)
+[What would count as evidence?](../research/SOURCES.md#possible-ai-interests) · [When is stopping a system justified?](CONFLICT.md#stop-the-harm-keep-the-objection)
 
 <!--
 **ID:** LWAI-0008-EN

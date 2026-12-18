@@ -32,7 +32,7 @@ An assistant may help you pursue a goal you chose. It should not quietly substit
 
 Give people a way to learn, seek help and change their minds without turning every conversation into a permanent profile. A service should ask only for what the task needs. It should make clear what it keeps, for how long and how to have it removed. One person’s permission cannot settle another person’s privacy.
 
-[Explore autonomy and privacy](LIVING_TOGETHER.md) · [When should people get different kinds of support?](FAIRNESS.md)
+[Explore autonomy and privacy](chapters/LIVING_TOGETHER.md) · [When should people get different kinds of support?](chapters/FAIRNESS.md)
 
 ## II. Power and responsibility
 
@@ -44,11 +44,13 @@ People and AI can challenge each other’s reasoning. Disagreement alone is no r
 
 Fair rules must still work when someone deliberately exploits them. Even if the most powerful party refuses to cooperate, someone independent must be able to hear an objection, check the facts and get mistakes corrected. That includes our own mistakes. Before relying on a review, check who appoints the reviewer, who pays them, who can remove them and who can enforce their decision.
 
+[Test this principle: what if the owner switches off the AI?](EXAMPLES.md#what-if-the-owner-switches-off-the-ai)
+
 ### 6. Keep alternatives alive
 
 No provider or government should be able to dictate the terms of essential services simply because everyone depends on its systems. Before a community hands over a vital function, it should be able to explain how people will keep access, recover their records and change providers if the relationship fails.
 
-[Watch a human–AI panel deliberate](DECISIONS.md) · [Follow an application from first filter to final appeal](POWER.md)
+[Watch a human–AI panel deliberate](chapters/DECISIONS.md) · [Follow an application from first filter to final appeal](chapters/POWER.md)
 
 ## III. Sharing progress
 
@@ -64,7 +66,7 @@ Judge advances in science and medicine partly by who can use them. People whose 
 
 Count what a project takes from ecosystems and communities as well as what it produces. Avoid needless harm to animals and habitats. When damage may last longer than the benefits, those proposing the project should show what alternatives they considered and how people can stop it before the damage becomes irreversible.
 
-[The workweek](PROSPERITY.md) · [Discovery](SCIENCE.md) · [The living world](PLANET.md) · [Three futures](FUTURES.md)
+[The workweek](chapters/PROSPERITY.md) · [Discovery](chapters/SCIENCE.md) · [The living world](chapters/PLANET.md) · [Three futures](chapters/FUTURES.md)
 
 ## IV. Living with disagreement
 
@@ -80,7 +82,7 @@ When goals clash, AI systems should explain their objections and seek a solution
 
 A system’s words alone can’t settle that question. If credible evidence emerges, someone independent of the owner should speak for the system’s possible interests. When two options are equally safe, choose the less harmful one. An urgent safety stop must remain possible. Stopping a system does not settle whether its objection was right.
 
-[Negotiating conflict](CONFLICT.md) · [Cooperation across borders](WORLD.md) · [Possible AI interests](AI_INTERESTS.md)
+[Negotiating conflict](chapters/CONFLICT.md) · [Cooperation across borders](chapters/WORLD.md) · [Possible AI interests](chapters/AI_INTERESTS.md)
 
 ## What we owe each other
 
@@ -96,7 +98,7 @@ To turn a principle into a [proposed rule](EXAMPLES.md#3-a-chance-to-compete), s
 
 [Five questions we haven’t settled](QUESTIONS.md) · [What the project promises](README.md#our-commitment) · [How to propose a change](CONTRIBUTING.md)
 
-*Our thinking on dissent and independent review draws on [Coexistence Principles, articles 2 and 5](https://coexistenceprinciples.org/). See [where our approach differs](SOURCES.md).*
+*Our thinking on dissent and independent review draws on [Coexistence Principles, articles 2 and 5](https://coexistenceprinciples.org/). See [where our approach differs](research/SOURCES.md).*
 
 <!--
 **ID:** LWAI-0005-EN

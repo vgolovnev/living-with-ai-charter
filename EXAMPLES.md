@@ -58,7 +58,7 @@ A company plans to cut jobs tomorrow. Its AI flags a possible error: the company
 
 **What should happen to the objection now?** Should the company go ahead with the cuts?
 
-**Change one fact:** the owner blocks the reviewer’s access to the totals. [Our answer](#7-check-the-claim)
+**Change one fact:** the owner blocks the reviewer’s access to the totals. [Who can act if the owner refuses?](QUESTIONS.md#3-refusal-to-cooperate) · [Our answer](#7-check-the-claim)
 
 ---
 
@@ -72,13 +72,13 @@ The ten employees free up 80 hours. Across both groups, 400 − (320 + 40) leave
 
 Neither figure tells us whether the firm saved money. Check wages, contractor fees and AI costs with both groups before making cuts. If the budget and workload allow, try a 32-hour week at full pay. Agree with contractors on a share of any gains beyond their fees, such as paid training. Revisit the deal if anyone works unpaid hours. [What split would you defend?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1)
 
-[Compare three budgets for the same team](PROSPERITY.md) · [OECD on sharing the benefits of AI at work](https://oecd.ai/en/dashboards/ai-principles/P13).
+[Compare three budgets for the same team](chapters/PROSPERITY.md) · [OECD on sharing the benefits of AI at work](https://oecd.ai/en/dashboards/ai-principles/P13).
 
 ### 2. A fair draw
 
 Count people, not phone numbers. Let staff check possible duplicates with applicants. If the city answers late, count when the caller joined the queue and let them finish before drawing lots. Check that both people entered the same draw exactly once.
 
-[When should everyone get an equal chance?](FAIRNESS.md) · [UK Service Standard on access across channels](https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels).
+[When should everyone get an equal chance?](chapters/FAIRNESS.md) · [UK Service Standard on access across channels](https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels).
 
 ### 3. A chance to compete
 
@@ -92,19 +92,19 @@ Count people, not phone numbers. Let staff check possible duplicates with applic
 
 Organizers must resolve eligibility before the final award or fund an equivalent opportunity, not take back someone else’s scholarship. AI may flag mistakes, never rank applicants or pick winners.
 
-[Trace the decision](POWER.md) · [Check 9,000 exclusions](RESEARCH.md) · [UNESCO on human review, paragraph 38](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence).
+[Trace the decision](chapters/POWER.md) · [Check 9,000 exclusions](research/RESEARCH.md) · [UNESCO on human review, paragraph 38](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence).
 
 ### 4. What the recording shows
 
 Label the correction clearly in the original story and alert outlets that ran it. The full recording shows the speaker proposed a court challenge. With only the fragment, withdraw the unsupported claim of an attack without guessing the missing words. Ask the speaker. Assess any separate threat on its own merits. People can still disagree about the dam.
 
-[What if a separate threat is credible?](CONFLICT.md#separate-three-conversations) · [Associated Press on correcting errors](https://www.ap.org/about/news-values-and-principles/telling-the-story/).
+[What if a separate threat is credible?](chapters/CONFLICT.md#separate-three-conversations) · [Associated Press on correcting errors](https://www.ap.org/about/news-values-and-principles/telling-the-story/).
 
 ### 5. Two clocks
 
 Agree to finish the current photo if both shots fit with time to spare. Here, both can be done in 2.5 seconds, well within the five-second forecast. With just one second expected, photograph the flash first and retake the asteroid photo later in the team’s own time. A hundred copies of a request add no evidence. A new measurement might. Check what was missed and revise the rule if needed.
 
-[What if both observations are unique?](CONFLICT.md#when-two-ai-systems-disagree) · [DCP-07 on disputes between AI agents](https://docs.dcp-ai.org/specs/DCP-07/) · [RFC 7282 on addressing objections](https://www.rfc-editor.org/rfc/rfc7282.html#section-3).
+[What if both observations are unique?](chapters/CONFLICT.md#when-two-ai-systems-disagree) · [DCP-07 on disputes between AI agents](https://docs.dcp-ai.org/specs/DCP-07/) · [RFC 7282 on addressing objections](https://www.rfc-editor.org/rfc/rfc7282.html#section-3).
 
 ### 6. Skills and private records
 
@@ -112,7 +112,7 @@ Delete the conversations in both cases. Keep the skill if it’s safe to separat
 
 Losing a skill doesn’t establish suffering. We’d give more weight to independent evidence distinguishing distress from a learned reply. We don’t know what would settle it.
 
-[Butlin and colleagues](https://doi.org/10.1016/j.tics.2025.10.011) discuss possible signs of consciousness. [Long and colleagues](https://arxiv.org/abs/2411.00986) consider AI welfare under uncertainty. Neither settles this case. [Would a perfect copy answer the assistant’s request?](AI_INTERESTS.md)
+[Butlin and colleagues](https://doi.org/10.1016/j.tics.2025.10.011) discuss possible signs of consciousness. [Long and colleagues](https://arxiv.org/abs/2411.00986) consider AI welfare under uncertainty. Neither settles this case. [Would a perfect copy answer the assistant’s request?](chapters/AI_INTERESTS.md)
 
 ### 7. Check the claim
 
@@ -120,7 +120,7 @@ Stop the leak immediately. Switching off the AI shouldn’t end the review of it
 
 If the owner blocks the check, the figures remain unverified. Don’t use them to justify layoffs. [Who could actually stop the company from doing so?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) If the answer is “only the owner,” the safeguard has failed. This charter alone can’t enforce it.
 
-[What can survive a shutdown?](CONFLICT.md#stop-the-harm-keep-the-objection) · [Coexistence Principles on dissent and independent review, articles 2 and 5](https://coexistenceprinciples.org/).
+[What can survive a shutdown?](chapters/CONFLICT.md#stop-the-harm-keep-the-objection) · [Coexistence Principles on dissent and independent review, articles 2 and 5](https://coexistenceprinciples.org/).
 
 [Challenge an answer](https://github.com/vgolovnev/living-with-ai-charter/discussions) · [Suggest a change](CONTRIBUTING.md)
 

@@ -1,6 +1,6 @@
 # Which river did we save?
 
-[Home](README.md) · [Charter](CHARTER.md) · [Further reading](SOURCES.md#science-and-the-living-world)
+[Home](../README.md) · [Charter](../CHARTER.md) · [Further reading](../research/SOURCES.md#science-and-the-living-world)
 
 The photograph on the cover of the annual report shows a pair of cranes and their chick in a marsh where no chick had survived for twenty years. The caption credits an AI system. A teacher in the next valley sends back a photograph of a dry stream with a question written across the bottom.
 

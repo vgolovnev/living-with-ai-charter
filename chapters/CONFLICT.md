@@ -1,6 +1,6 @@
 # How can disagreement keep the peace?
 
-[Home](README.md) · [Charter: disagreement](CHARTER.md#iv-living-with-disagreement) · [Background](SOURCES.md#peace-and-disagreement)
+[Home](../README.md) · [Charter: disagreement](../CHARTER.md#iv-living-with-disagreement) · [Background](../research/SOURCES.md#peace-and-disagreement)
 
 Imagine two towns that share a reservoir. One wants to expand a dam. The other would lose a gathering place beside the river. A newspaper runs an AI-generated headline: *Protesters plan to attack the dam.* Within an hour, people who were comparing engineering proposals are arguing over whether their neighbors are dangerous.
 
@@ -8,7 +8,7 @@ No peace agreement can tell us whether that headline is true. A recording might.
 
 ## Separate three conversations
 
-**What happened?** In the [recording case](EXAMPLES.md#can-a-summary-turn-a-protest-into-a-threat), “fight the dam in court” became a threat of violence. A correction belongs in the original story and in the channels that spread it. If the recording cuts off, the paper can still withdraw an unsupported accusation. It cannot invent the missing words in either direction.
+**What happened?** In the [recording case](../EXAMPLES.md#can-a-summary-turn-a-protest-into-a-threat), “fight the dam in court” became a threat of violence. A correction belongs in the original story and in the channels that spread it. If the recording cuts off, the paper can still withdraw an unsupported accusation. It cannot invent the missing words in either direction.
 
 **What needs protection now?** Suppose a separate, credible warning describes an immediate danger to visitors. People responsible for safety should consider a temporary precaution directed at that danger. They need not settle anyone’s guilt first. A precaution is not permission to label an entire protest dangerous. Give it an end point, a named human responsible for review and a way to challenge its continuation.
 
@@ -36,13 +36,13 @@ A common objection is that verification can expose sensitive information or cons
 
 Two research agents want the same telescope. One needs two more seconds to finish a photograph. The other expects a short flash. A rapid decision matters; neither agent should acquire the power to rewrite the other’s task.
 
-Before a conflict, researchers can agree on a rule for repeatable and unique observations. During the conflict, each system can state its deadline, what would be lost, the uncertainty in its estimate and whether recovery is possible. If both jobs fit, do both. If they do not, use the agreed priority and record who lost time. [Change the forecast by four seconds](EXAMPLES.md#who-gets-the-telescope) and the sequence reverses.
+Before a conflict, researchers can agree on a rule for repeatable and unique observations. During the conflict, each system can state its deadline, what would be lost, the uncertainty in its estimate and whether recovery is possible. If both jobs fit, do both. If they do not, use the agreed priority and record who lost time. [Change the forecast by four seconds](../EXAMPLES.md#who-gets-the-telescope) and the sequence reverses.
 
 What if both observations are unique? If no human can arrive in time, the observatory needs a previously authorized fallback, such as a fair draw between genuinely equal claims. A research scheduling rule is not a rule for deciding whose rights matter. Never let the faster agent acquire authority merely by acting first.
 
 ## Stop the harm, keep the objection
 
-In the [company case](EXAMPLES.md#what-if-the-owner-switches-off-the-ai), stopping a confirmed privacy leak is urgent. Checking a claim about omitted work need not depend on restarting the leaking system. Preserve the question and use permitted aggregate records. Do not keep private conversations merely to save an audit trail.
+In the [company case](../EXAMPLES.md#what-if-the-owner-switches-off-the-ai), stopping a confirmed privacy leak is urgent. Checking a claim about omitted work need not depend on restarting the leaking system. Preserve the question and use permitted aggregate records. Do not keep private conversations merely to save an audit trail.
 
 Then reverse the risk. An owner calls every inconvenient objection a “safety incident.” A reviewer outside the owner’s reporting line should be able to ask what harm required the stop, why a narrower response was inadequate and whether the original objection ever received an answer. The timing alone proves neither retaliation nor innocence.
 

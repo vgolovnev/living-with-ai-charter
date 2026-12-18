@@ -1,6 +1,6 @@
 # What would a good future feel like on an ordinary Tuesday?
 
-[Home](README.md) · [The charter](CHARTER.md) · [Life with an assistant](LIVING_TOGETHER.md)
+[Home](../README.md) · [The charter](../CHARTER.md) · [Life with an assistant](LIVING_TOGETHER.md)
 
 A child asks a question in a language that almost disappeared. A former driver spends Tuesday mornings teaching people to repair bicycles. A scientist in a small country can finally test an idea that no large company would fund. None of them had to persuade an algorithm that they were unusually valuable.
 

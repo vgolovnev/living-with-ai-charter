@@ -1,6 +1,6 @@
 # Who gets to ask the next question?
 
-[Home](README.md) · [Charter](CHARTER.md) · [Three futures](FUTURES.md)
+[Home](../README.md) · [Charter](../CHARTER.md) · [Three futures](FUTURES.md)
 
 Imagine that every person on Earth can consult a remarkable AI for free. It can translate a novel over breakfast or help a small team explore a century’s worth of research in an afternoon. A handful of institutions still decide which languages it learns, which questions merit years of investigation and which discoveries everyone gets to use.
 

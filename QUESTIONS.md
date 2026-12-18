@@ -12,7 +12,7 @@ Workers say that keeping the entire gain from automation exploits them. An owner
 
 Each can name something important. The words “I have a right” cannot give everyone the outcome they want. We would first identify the particular harm, who faces it, which minimum protection is at risk and what alternatives would preserve that protection. We would negotiate the distribution above that floor. The difficult part is agreeing on the floor without letting the wealthiest party or the largest group define it alone.
 
-**Try this:** in [the three budgets](PROSPERITY.md), does keeping a particular job, a particular income or reliable access to essentials matter most? Name a case in which your ordering would change.
+**Try this:** in [the three budgets](chapters/PROSPERITY.md), does keeping a particular job, a particular income or reliable access to essentials matter most? Name a case in which your ordering would change.
 
 ## 2. Independence from an owner
 

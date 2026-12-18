@@ -1,6 +1,6 @@
 # Who really made the decision?
 
-[Home](README.md) · [Charter: power and responsibility](CHARTER.md#ii-power-and-responsibility) · [Run the numbers](RESEARCH.md)
+[Home](../README.md) · [Charter: power and responsibility](../CHARTER.md#ii-power-and-responsibility) · [Run the numbers](../research/RESEARCH.md)
 
 A student asks why a scholarship committee turned them down. The chair replies, truthfully, “We never saw your application.”
 
@@ -18,7 +18,7 @@ A receipt reads 12:30 UTC+1. The deadline was noon UTC. A converter discards the
 | Hear the challenge | The reviewer can agree yet lack the power to act. | Give them access to the receipt and authority to restore eligibility before selection. |
 | Award the places | Organizers control the calendar and funds. | Reserve capacity for unresolved cases and explain what happens if the deadline passes. |
 
-In the [scholarship case](EXAMPLES.md#3-a-chance-to-compete), the timestamp is enough to restore a chance, not to award a scholarship. If the same converter handled a thousand files, correcting only the one student who complained rewards the ability to complain. Check the affected batch and notify other applicants privately.
+In the [scholarship case](../EXAMPLES.md#3-a-chance-to-compete), the timestamp is enough to restore a chance, not to award a scholarship. If the same converter handled a thousand files, correcting only the one student who complained rewards the ability to complain. Check the affected batch and notify other applicants privately.
 
 The first failure here could come from ordinary software. Adding a human signature or calling the filter AI changes none of the obligations. In this competition we would keep AI out of ranking and eliminating applicants altogether. It can point to an inconsistency for someone to check.
 
@@ -36,17 +36,17 @@ We would let staff correct clear mistakes immediately and offer an independent r
 
 ## What if the organizer simply refuses?
 
-Imagine a scholarship fund that controls payment separately from the selection committee. Before applications open, the fund agrees to hold one disputed award until a named reviewer rules on eligibility or the hold expires. If time runs out, the [provisional admission rule](EXAMPLES.md#3-a-chance-to-compete) applies. That gives a decision practical effect. It also creates a new danger: a funder could use the hold to favor its own candidate.
+Imagine a scholarship fund that controls payment separately from the selection committee. Before applications open, the fund agrees to hold one disputed award until a named reviewer rules on eligibility or the hold expires. If time runs out, the [provisional admission rule](../EXAMPLES.md#3-a-chance-to-compete) applies. That gives a decision practical effect. It also creates a new danger: a funder could use the hold to favor its own candidate.
 
 Limit the hold to the disputed place, set an end time, record the reason, give applicants a way to challenge delay and keep the funder out of judging merit. A receipt proves submission time, not academic quality. If ten places are disputed, a one-place reserve no longer works. The program must change its schedule or capacity rather than repeat a promise it cannot keep.
 
-Now remove the separate fund. One owner sets the rules, chooses the reviewer, controls the records and pays the awards. No sentence in this charter creates an outside authority. The honest conclusion is that the proposed safeguard is missing. This is also the uncomfortable answer about [our own repository](CONTRIBUTING.md#who-decides): a public objection is possible once open, but no independent body can compel a merge.
+Now remove the separate fund. One owner sets the rules, chooses the reviewer, controls the records and pays the awards. No sentence in this charter creates an outside authority. The honest conclusion is that the proposed safeguard is missing. This is also the uncomfortable answer about [our own repository](../CONTRIBUTING.md#who-decides): a public objection is possible once open, but no independent body can compel a merge.
 
 ## What would you spend the next hour on?
 
-The strongest argument against another layer of review is the cost to everyone waiting. If a direct check of every receipt takes less time than handling even a few appeals, fix the converter and check every file. If every file needs judgment and time is scarce, [compare four ways to spend 100 checks](RESEARCH.md). A clean sample still cannot resolve a particular contradictory receipt.
+The strongest argument against another layer of review is the cost to everyone waiting. If a direct check of every receipt takes less time than handling even a few appeals, fix the converter and check every file. If every file needs judgment and time is scarce, [compare four ways to spend 100 checks](../research/RESEARCH.md). A clean sample still cannot resolve a particular contradictory receipt.
 
-[Who could enforce the outcome?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) · [Compare the research behind the question](SOURCES.md#review-and-appeal)
+[Who could enforce the outcome?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) · [Compare the research behind the question](../research/SOURCES.md#review-and-appeal)
 
 <!--
 **ID:** LWAI-0006-EN

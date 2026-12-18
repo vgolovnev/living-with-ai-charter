@@ -19,9 +19,9 @@ By submitting a text edit, you offer it under [CC BY-SA 4.0](https://creativecom
 
 Pick one sentence you think could hurt someone even if everyone followed it. Give a fictional example, explain who loses out and say what would change your mind. A small correction is welcome even if you have no replacement rule.
 
-For example: “The [panel](DECISIONS.md) counts people who boarded the bus. What about workers who turned down shifts because the service ends too early?” That question can improve the decision without adding a new principle.
+For example: “The [panel](chapters/DECISIONS.md) counts people who boarded the bus. What about workers who turned down shifts because the service ends too early?” That question can improve the decision without adding a new principle.
 
-If you work with numbers, [rerun the scholarship calculation](RESEARCH.md) or change one assumption. If you know a competing approach, [point us to the passage](SOURCES.md) and tell us which answer it changes. We welcome criticism of the method itself.
+If you work with numbers, [rerun the scholarship calculation](research/RESEARCH.md) or change one assumption. If you know a competing approach, [point us to the passage](research/SOURCES.md) and tell us which answer it changes. We welcome criticism of the method itself.
 
 ## Who decides?
 

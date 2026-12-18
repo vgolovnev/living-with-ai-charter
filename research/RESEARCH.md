@@ -1,6 +1,6 @@
 # The 9,000 applications nobody saw
 
-[Home](README.md) · [The charter](CHARTER.md) · [Who can reverse a decision?](POWER.md)
+[Home](../README.md) · [The charter](../CHARTER.md) · [Who can reverse a decision?](../chapters/POWER.md)
 
 **A worked thought experiment.** All numbers below are invented. The probabilities are calculated, not observed. No applicants, institutions or AI systems were tested.
 
@@ -86,7 +86,7 @@ Count eligible applicants restored in time, new wrongful exclusions, delays impo
 
 We claim no new sampling method. Our contribution here is a small, reproducible comparison that separates **which files are visible**, **what a reviewer can detect** and **what a reviewer can repair**. The papers above did not test this example.
 
-[Propose a counterexample](CONTRIBUTING.md) · [Try the original scholarship case](EXAMPLES.md#was-the-scholarship-application-late)
+[Propose a counterexample](../CONTRIBUTING.md) · [Try the original scholarship case](../EXAMPLES.md#was-the-scholarship-application-late)
 
 <!--
 **ID:** LWAI-0004-EN

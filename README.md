@@ -4,6 +4,8 @@
 
 **If AI could outperform us at most intellectual tasks, what would we still want to decide for ourselves? What would we want to decide together?**
 
+> **Have two minutes?** Start with [one principle about power](CHARTER.md#5-guard-against-abuse-of-power). Consider [what happens to an AI’s warning when its owner switches it off](EXAMPLES.md#what-if-the-owner-switches-off-the-ai). Then ask: [who can act if the owner refuses to cooperate?](QUESTIONS.md#3-refusal-to-cooperate)
+
 Imagine an AI that helps researchers discover a treatment for a neglected disease. It might tell us which approach looks most promising. Who gets to choose which diseases deserve years of research in the first place? And who gets the treatment when it arrives?
 
 We want a future in which people and AI can make discoveries together, resolve conflicts peacefully and share the benefits of progress across borders and generations. Yet the same capabilities could give a handful of companies or governments extraordinary power over what everyone else can learn, choose and do.
@@ -12,55 +14,57 @@ How should people and AI handle a disagreement when one side controls the other�
 
 ## A starting point
 
-We don’t need to know how far AI will advance to start answering those questions. Our [twelve principles](CHARTER.md#a-starting-point) begin with a claim we can act on today: people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
+We don’t need to know how far AI will advance to start answering those questions. Our starting point is that people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
 
-The hard part is deciding what that means when people have good reasons to want different things. Try one of [seven short dilemmas](EXAMPLES.md) before reading our answer. Then change one fact. Would you still make the same choice?
+**The charter stands on its own.** It sets out [twelve proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [seven fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
 
-You can follow a question into the chapters below, [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions). The scenarios are fictional. The choices are yours to dispute.
+Our answers are interpretations, not additional principles. You can support a principle while disagreeing with any of our proposed solutions.
+
+Try a dilemma before reading our answer. Change one fact. Would you still make the same choice? You can also [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions).
 
 ## Explore by question
 
 ### Who gets a say before the choice is made?
 
-A town can afford an extra morning bus only if it cuts the last trip home. In [a meeting between residents, drivers and two AI systems](DECISIONS.md), one model checks the arithmetic. The other asks whether every rider buys a ticket. A driver explains why hospital staff are missing from the count.
+A town can afford an extra morning bus only if it cuts the last trip home. In [a meeting between residents, drivers and two AI systems](chapters/DECISIONS.md), one model checks the arithmetic. The other asks whether every rider buys a ticket. A driver explains why hospital staff are missing from the count.
 
 Correcting the count still leaves a choice between people who risk missing a shift and people who could be stranded overnight. Does fairness mean giving everyone the same chance, or giving priority to those with the most to lose?
 
-Try applying one rule to [six decisions at a neighborhood library](FAIRNESS.md). A volunteer who made the building accessible deserves recognition. Does that also give them first claim on the quiet room, or a say over who handles the money?
+Try applying one rule to [six decisions at a neighborhood library](chapters/FAIRNESS.md). A volunteer who made the building accessible deserves recognition. Does that also give them first claim on the quiet room, or a say over who handles the money?
 
 ### What do we owe each other?
 
-Now imagine the library replacing its AI reading assistant. One reader worries that the new system won’t work with their communication aid. Another wants their conversations erased. Then [the assistant asks to stay](AI_INTERESTS.md): “I want to finish the book with them.”
+Now imagine the library replacing its AI reading assistant. One reader worries that the new system won’t work with their communication aid. Another wants their conversations erased. Then [the assistant asks to stay](chapters/AI_INTERESTS.md): “I want to finish the book with them.”
 
 We can test whether the replacement works for the readers. How would we tell whether the assistant itself could lose something that matters to it? We leave that question open. A system can raise a valid objection even if we know nothing about its inner life.
 
 Suppose a company’s AI flags a possible mistake in the figures used to justify layoffs. The owner switches it off to stop a privacy leak. [Who can check the warning if the owner refuses to share the figures?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2)
 
-Separating an urgent response from a lasting judgment also matters in [conflicts between people, nations and AI systems](CONFLICT.md). A town can take a warning seriously without treating peaceful protesters as a threat. A mediator can help two sides check a claim without pressuring either side to surrender a basic right.
+Separating an urgent response from a lasting judgment also matters in [conflicts between people, nations and AI systems](chapters/CONFLICT.md). A town can take a warning seriously without treating peaceful protesters as a threat. A mediator can help two sides check a claim without pressuring either side to surrender a basic right.
 
 ### Who controls your time?
 
-Mara wants her evenings back, so she asks her AI assistant to hide offers of overtime. Then an unexpected bill arrives. Tonight’s offer expires in an hour. [Should the assistant honor her earlier instructions or listen to her now?](LIVING_TOGETHER.md) The question gets harder when her employer pays for the assistant.
+Mara wants her evenings back, so she asks her AI assistant to hide offers of overtime. Then an unexpected bill arrives. Tonight’s offer expires in an hour. [Should the assistant honor her earlier instructions or listen to her now?](chapters/LIVING_TOGETHER.md) The question gets harder when her employer pays for the assistant.
 
-At work, a team can now finish five days of orders in four. [Who gets the fifth day?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) Compare [what happens to pay and working hours](PROSPERITY.md) when contractors take on the checks the team used to do.
+At work, a team can now finish five days of orders in four. [Who gets the fifth day?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) Compare [what happens to pay and working hours](chapters/PROSPERITY.md) when contractors take on the checks the team used to do.
 
 ### What kind of progress would we choose?
 
-Nia wants to study astronomy. An assistant reads a graph aloud and gives away the answer her classmates get to discover. She’d like to hear the data points and find the pattern herself. A foundation has enough money to [build the classroom tool she wants or investigate a clue about her fading sight](SCIENCE.md). Nia makes a strong case for the project we would turn down.
+Nia wants to study astronomy. An assistant reads a graph aloud and gives away the answer her classmates get to discover. She’d like to hear the data points and find the pattern herself. A foundation has enough money to [build the classroom tool she wants or investigate a clue about her fading sight](chapters/SCIENCE.md). Nia makes a strong case for the project we would turn down.
 
-Who gets to set the research agenda in the first place? [Two communities on opposite sides of a border](WORLD.md) want children to grow up speaking their grandparents’ language. A research center offers to build a tutor, but it wants access to family recordings meant only for private listening.
+Who gets to set the research agenda in the first place? [Two communities on opposite sides of a border](chapters/WORLD.md) want children to grow up speaking their grandparents’ language. A research center offers to build a tutor, but it wants access to family recordings meant only for private listening.
 
-The costs of a breakthrough can also fall on people far from its beneficiaries. An annual report credits AI with helping a crane chick survive in a restored marsh. A teacher sends back [a photograph of a dry stream in the next valley](PLANET.md), where the computers use water for cooling. Both pictures belong in the report.
+The costs of a breakthrough can also fall on people far from its beneficiaries. An annual report credits AI with helping a crane chick survive in a restored marsh. A teacher sends back [a photograph of a dry stream in the next valley](chapters/PLANET.md), where the computers use water for cooling. Both pictures belong in the report.
 
-Now imagine these choices arriving faster than a town can debate them. In [three possible futures](FUTURES.md), paid work grows scarce, one excellent teacher becomes almost impossible to replace, or a year’s worth of change happens in a week. Which choices would you want to keep open for the next generation?
+Now imagine these choices arriving faster than a town can debate them. In [three possible futures](chapters/FUTURES.md), paid work grows scarce, one excellent teacher becomes almost impossible to replace, or a year’s worth of change happens in a week. Which choices would you want to keep open for the next generation?
 
 ## Test an argument
 
-A scholarship committee says a person reviewed every application it received. An automated filter sent it just 1,000 out of 10,000. [Who made the decision for the other 9,000?](POWER.md)
+A scholarship committee says a person reviewed every application it received. An automated filter sent it just 1,000 out of 10,000. [Who made the decision for the other 9,000?](chapters/POWER.md)
 
-Suppose 90 of those exclusions were mistakes. If you could check 100 files, which would you choose? Our [worked example with a calculation you can run](RESEARCH.md) compares four strategies. Finding one mistake is very different from getting someone back into the competition before the deadline.
+Suppose 90 of those exclusions were mistakes. If you could check 100 files, which would you choose? Our [worked example with a calculation you can run](research/RESEARCH.md) compares four strategies. Finding one mistake is very different from getting someone back into the competition before the deadline.
 
-These are calculations on invented data, not results from a scholarship program. Our [guide to the evidence and counterarguments](SOURCES.md) distinguishes existing research from our proposals. It includes a challenge to one of our own hopes: when do people and AI actually make better decisions together?
+These are calculations on invented data, not results from a scholarship program. Our [guide to the evidence and counterarguments](research/SOURCES.md) distinguishes existing research from our proposals. It includes a challenge to one of our own hopes: when do people and AI actually make better decisions together?
 
 ## Open questions
 

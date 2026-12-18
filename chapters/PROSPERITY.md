@@ -1,6 +1,6 @@
 # Who gets the fifth day?
 
-[Home](README.md) · [Charter: sharing progress](CHARTER.md#iii-sharing-progress) · [Try the short case first](EXAMPLES.md#who-gets-the-fifth-day)
+[Home](../README.md) · [Charter: sharing progress](../CHARTER.md#iii-sharing-progress) · [Try the short case first](../EXAMPLES.md#who-gets-the-fifth-day)
 
 Suppose you are one of ten people who used to fill orders in five eight-hour days. The same orders now take your team four days. On Thursday evening a manager asks what to do with Friday.
 
@@ -49,7 +49,7 @@ A home care worker in the same town gains no time when the order desk gets faste
 
 After a month, ask separately: Who takes home less? Who controls their time? Who works unpaid? Who has to be on call? Did the public get what it funded? An average across ten people can conceal one person doing every Friday.
 
-[Would you accept one of these bargains?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) · [What if paid work becomes scarce?](FUTURES.md#1-the-town-with-too-few-jobs) · [Background on work and benefits](SOURCES.md#work-and-access)
+[Would you accept one of these bargains?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) · [What if paid work becomes scarce?](FUTURES.md#1-the-town-with-too-few-jobs) · [Background on work and benefits](../research/SOURCES.md#work-and-access)
 
 <!--
 **ID:** LWAI-0007-EN

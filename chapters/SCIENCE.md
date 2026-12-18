@@ -1,6 +1,6 @@
 # What would you do with a year of discovery?
 
-[Home](README.md) · [Charter](CHARTER.md) · [Further reading](SOURCES.md#science-and-the-living-world)
+[Home](../README.md) · [Charter](../CHARTER.md) · [Further reading](../research/SOURCES.md#science-and-the-living-world)
 
 Imagine a student named Nia. She wants to study astronomy. Her sight is fading, and the graphs in her science books are getting harder to read.
 

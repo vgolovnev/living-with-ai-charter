@@ -1,6 +1,6 @@
 # Is fairness the same as getting what you deserve?
 
-[Home](README.md) · [Charter](CHARTER.md) · [People and AI at the same table](DECISIONS.md)
+[Home](../README.md) · [Charter](../CHARTER.md) · [People and AI at the same table](DECISIONS.md)
 
 A volunteer spent years making a neighborhood library accessible. A company that donated equipment wants a permanent seat on its board. A teenager who has never volunteered needs a place to study. An AI assistant offers to rank all three by their contribution.
 
@@ -47,7 +47,7 @@ We would not ask it to infer sincerity, sort people by moral worth or turn a his
 
 **Try to break the distinction:** suppose the library has one quiet room. A donor paid for its soundproofing. A student needs silence for an exam. A volunteer needs it to record accessible books for fifty readers. Would you choose by need, by promised use, by lot or by a schedule? What fact would move you to another row of the table?
 
-[When does an interest become a right?](QUESTIONS.md#1-interests-and-rights) · [Who did the filter exclude?](RESEARCH.md)
+[When does an interest become a right?](../QUESTIONS.md#1-interests-and-rights) · [Who did the filter exclude?](../research/RESEARCH.md)
 
 <!--
 **ID:** LWAI-0011-EN

@@ -1,6 +1,6 @@
 # If an AI asks us not to replace it
 
-[Home](README.md) · [What we owe each other](CHARTER.md#what-we-owe-each-other) · [Reading on AI welfare](SOURCES.md#possible-ai-interests)
+[Home](../README.md) · [What we owe each other](../CHARTER.md#what-we-owe-each-other) · [Reading on AI welfare](../research/SOURCES.md#possible-ai-interests)
 
 A library is retiring a reading assistant. Over three years it has learned how to discuss books with a group of readers who use different communication aids. A new system is cheaper and speaks more languages. The old one says:
 
@@ -52,7 +52,7 @@ We would revisit duties separately: avoiding needless harm, considering a system
 
 A future system able to understand and negotiate a commitment might reasonably ask why people can change all of its terms unilaterally. People would have a question in return: who can make an undertaking reliable across updates, copies and changes of ownership? Neither question can be answered just by making the system more capable.
 
-[Compare the privacy case](EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory) · [Challenge our answer](CONTRIBUTING.md)
+[Compare the privacy case](../EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory) · [Challenge our answer](../CONTRIBUTING.md)
 
 <!--
 **ID:** LWAI-0016-EN
