@@ -1,6 +1,6 @@
 # How to take part
 
-[Try one case](EXAMPLES.md) · [Read the draft](README.md)
+[Home](README.md) · [Try one case](EXAMPLES.md) · [Read the draft charter](CHARTER.md)
 
 One comment is enough. You don’t need to agree with the charter or write code.
 
@@ -14,6 +14,14 @@ Once the repository is public, anyone can read it. With a GitHub account, you ca
 - **Suggest an edit.** [Make your own copy on GitHub](https://github.com/vgolovnev/living-with-ai-charter/fork), edit a file and open a pull request to the original repository’s `main` branch. Explain what the change would improve. You don’t need an invitation.
 
 By submitting a text edit, you offer it under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the [same license as this guide and the other project texts](README.md#reusing-the-text). You keep your rights. Only submit edits you have the right to license this way.
+
+## What would help most?
+
+Pick one sentence you think could hurt someone even if everyone followed it. Give a fictional example, explain who loses out and say what would change your mind. A small correction is welcome even if you have no replacement rule.
+
+For example: “The [panel](DECISIONS.md) counts people who boarded the bus. What about workers who turned down shifts because the service ends too early?” That question can improve the decision without adding a new principle.
+
+If you work with numbers, [rerun the scholarship calculation](RESEARCH.md) or change one assumption. If you know a competing approach, [point us to the passage](SOURCES.md) and tell us which answer it changes. We welcome criticism of the method itself.
 
 ## Who decides?
 
