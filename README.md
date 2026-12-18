@@ -1,28 +1,24 @@
 # Living with AI
 
-*A [draft charter for human–AI coexistence](CHARTER.md) about who decides, who benefits and who can challenge a mistake.*
+*A [draft charter for human–AI coexistence](CHARTER.md)*
 
-Imagine it’s Thursday afternoon. Thanks to AI, a team of ten has finished a week’s worth of orders a day early. One person wants Friday off to care for a parent. Another needs the hours to pay rent. Their manager wonders whether the team still needs ten people.
+**If AI could outperform us at most intellectual tasks, what would we still want to decide for ourselves? What would we want to decide together?**
 
-**[Who gets the fifth day?](EXAMPLES.md#who-gets-the-fifth-day)**
+Imagine an AI that helps researchers discover a treatment for a neglected disease. It might tell us which approach looks most promising. Who gets to choose which diseases deserve years of research in the first place? And who gets the treatment when it arrives?
 
-Before you answer, meet the contractors. They now spend 40 hours a week on checks the team used to do. The team freed up 80 hours, but only 40 were saved across both groups. If the checks take 80 hours instead, the team still finishes on Thursday. Where did Friday go?
+We want a future in which people and AI can make discoveries together, resolve conflicts peacefully and share the benefits of progress across borders and generations. Yet the same capabilities could give a handful of companies or governments extraordinary power over what everyone else can learn, choose and do.
+
+How should people and AI handle a disagreement when one side controls the other’s ability to speak? And if AI systems ever develop interests of their own, what will we owe them?
 
 ## A starting point
 
-We want advances in AI to give people more freedom to choose how they spend their lives. Our [twelve principles](CHARTER.md#a-starting-point) start with a simple claim: people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
+We don’t need to know how far AI will advance to start answering those questions. Our [twelve principles](CHARTER.md#a-starting-point) begin with a claim we can act on today: people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
 
 The hard part is deciding what that means when people have good reasons to want different things. Try one of [seven short dilemmas](EXAMPLES.md) before reading our answer. Then change one fact. Would you still make the same choice?
 
 You can follow a question into the chapters below, [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions). The scenarios are fictional. The choices are yours to dispute.
 
 ## Explore by question
-
-### Who controls your time?
-
-Would you take Fridays off if your hourly rate went up but your weekly pay fell from 800 to 660? That’s one way to [divide the gains from a shorter week](PROSPERITY.md). The answer may depend on who gets to choose.
-
-Mara wants her evenings back, so she asks her AI assistant to hide offers of overtime. Then an unexpected bill arrives. Tonight’s offer expires in an hour. [Should the assistant honor her earlier instructions or listen to her now?](LIVING_TOGETHER.md) The question gets harder when her employer pays for the assistant.
 
 ### Who gets a say before the choice is made?
 
@@ -38,9 +34,15 @@ Now imagine the library replacing its AI reading assistant. One reader worries t
 
 We can test whether the replacement works for the readers. How would we tell whether the assistant itself could lose something that matters to it? We leave that question open. A system can raise a valid objection even if we know nothing about its inner life.
 
-Suppose an AI flags a mistake in the company’s calculation of hours saved. The owner switches it off to stop a privacy leak. The leak has to stop. Who will check the arithmetic now?
+Suppose a company’s AI flags a possible mistake in the figures used to justify layoffs. The owner switches it off to stop a privacy leak. [Who can check the warning if the owner refuses to share the figures?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2)
 
 Separating an urgent response from a lasting judgment also matters in [conflicts between people, nations and AI systems](CONFLICT.md). A town can take a warning seriously without treating peaceful protesters as a threat. A mediator can help two sides check a claim without pressuring either side to surrender a basic right.
+
+### Who controls your time?
+
+Mara wants her evenings back, so she asks her AI assistant to hide offers of overtime. Then an unexpected bill arrives. Tonight’s offer expires in an hour. [Should the assistant honor her earlier instructions or listen to her now?](LIVING_TOGETHER.md) The question gets harder when her employer pays for the assistant.
+
+At work, a team can now finish five days of orders in four. [Who gets the fifth day?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) Compare [what happens to pay and working hours](PROSPERITY.md) when contractors take on the checks the team used to do.
 
 ### What kind of progress would we choose?
 
@@ -62,11 +64,9 @@ These are calculations on invented data, not results from a scholarship program.
 
 ## Open questions
 
-We’ve left [five disputes open](QUESTIONS.md), including one about this project: how would we recognize the harm if someone followed the charter to the letter and made things worse?
+We’ve left [five disputes open](QUESTIONS.md), from where a negotiable interest ends and a basic right begins to who should hold the authors of this charter accountable.
 
-You could start by [proposing a different deal for Friday](https://github.com/vgolovnev/living-with-ai-charter/discussions/1). Or imagine the owner refuses to let anyone check the hours. [Who could challenge the figures before people lose their jobs?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2)
-
-One counterexample is enough. Our [guide to taking part](CONTRIBUTING.md) explains how to question a passage, suggest an edit or bring an objection you explored with AI. It also says who decides which changes to accept.
+Pick a principle you care about. Can you think of a case where following it would hurt the very people it was meant to protect? [Bring that example to the discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions) or [suggest a change](CONTRIBUTING.md). You’re welcome to explore the question with AI.
 
 *The idea came from a person. AI helped write and critique these drafts.*
 
