@@ -1,6 +1,6 @@
 # Living with AI
 
-*A [draft charter for human–AI coexistence](CHARTER.md)*
+*A [draft charter for human–AI coexistence](CHARTER.md)* · [Read on the website](https://vgolovnev.github.io/living-with-ai-charter/)
 
 **If AI could outperform us at most intellectual tasks, what would we still want to decide for ourselves? What would we want to decide together?**
 
