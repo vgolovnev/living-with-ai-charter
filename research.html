@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The 9,000 applications nobody saw | Living with AI</title>
+  <meta name="description" content="The 9,000 applications nobody saw — Research exercise from Living with AI, a draft charter for human–AI coexistence.">
+  <meta property="og:title" content="The 9,000 applications nobody saw | Living with AI">
+  <meta property="og:description" content="The 9,000 applications nobody saw — Research exercise from Living with AI, a draft charter for human–AI coexistence.">
+  <meta name="theme-color" content="#f8faff">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="index.html"><img src="mark.svg" alt="" width="46" height="34">Living with AI</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="charter.html">Charter</a>
+      <a href="dilemmas.html">Dilemmas</a>
+      <a href="index.html#chapters">Chapters</a>
+      <a href="questions.html">Open questions</a>
+    </nav>
+    <a href="https://github.com/vgolovnev/living-with-ai-charter" class="github"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+    <button hidden id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span></button>
+  </header>
+  <main id="main"><div class="wrap reader">
+      <aside>
+        <details open class="contents"><summary>On this page</summary>
+          <nav aria-label="On this page"><a href="#what-are-we-trying-to-find">What are we trying to find?</a><a href="#two-worlds-with-the-same-headline-numbers">Two worlds with the same headline numbers</a><a href="#run-the-calculation">Run the calculation</a><a href="#finding-a-problem-is-different-from-fixing-it">Finding a problem is different from fixing it</a><a href="#how-to-challenge-the-proposal">How to challenge the proposal</a><a href="#where-this-fits">Where this fits</a></nav>
+        </details>
+        <a class="under" href="https://github.com/vgolovnev/living-with-ai-charter/blob/main/research/RESEARCH.md">Source on GitHub</a>
+      </aside>
+      <article>
+        <p class="eyebrow">Research exercise</p>
+        <h1>The 9,000 applications nobody saw</h1>
+        <p><strong>A worked thought experiment.</strong> All numbers below are invented. The probabilities are calculated, not observed. No applicants, institutions or AI systems were tested.</p>
+<p>A scholarship committee reads every application it receives. An automated screen sends it 1,000 of 10,000 submissions. The committee proudly reports that a person made every award. <strong>Would you spend the next 100 checks on the files the committee saw, on those it never saw, or on one suspect batch?</strong></p>
+<h2 id="what-are-we-trying-to-find">What are we trying to find?</h2>
+<p>A timestamp error could keep an eligible applicant out of consideration. Our outcome is <strong>restoring a fair chance before selection</strong>, not predicting who would have won. The distinction matters: we can compare a timestamp with an original receipt. We cannot observe how an excluded student would have fared with a scholarship they never received.</p>
+<p>Our question is narrower still: how often would a checking strategy find even one mistaken exclusion, giving the committee a reason to reopen a batch? Finding one is a warning, not a remedy.</p>
+<h2 id="two-worlds-with-the-same-headline-numbers">Two worlds with the same headline numbers</h2>
+<p>In both worlds 9,000 applications were excluded, 90 in error. The initial 1,000 are not a quota. The committee can consider up to 1,090 applications without displacing anyone. A particular upload route accounts for 900 exclusions. Before inspecting any files, a discrepancy in its time settings makes it a plausible place to look.</p>
+<ul>
+<li><strong>World A — one faulty route.</strong> All 90 mistakes are in those 900 files.</li>
+<li><strong>World B — a misleading clue.</strong> The same 90 mistakes are elsewhere. The 900 files from the suspect route are all correct.</li>
+</ul>
+<p>Assume each check takes the same time, the reviewer can see the original receipt, and a checked error is always recognized. Each draw is uniform without replacement within the stated pool. For the split strategy the two draws are independent and use disjoint pools.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Where the 100 checks go</th>
+<th style="text-align:right">Find at least one mistaken exclusion in A</th>
+<th style="text-align:right">In B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Only the 1,000 files the committee saw</td>
+<td style="text-align:right">0%</td>
+<td style="text-align:right">0%</td>
+</tr>
+<tr>
+<td>100 across all 9,000 exclusions</td>
+<td style="text-align:right">63.60%</td>
+<td style="text-align:right">63.60%</td>
+</tr>
+<tr>
+<td>100 from the suspect 900</td>
+<td style="text-align:right">&gt;99.99%</td>
+<td style="text-align:right">0%</td>
+</tr>
+<tr>
+<td>50 from the suspect 900 and 50 from the other 8,100</td>
+<td style="text-align:right">99.56%</td>
+<td style="text-align:right">42.90%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Zero in the first row is a consequence of what we asked. Rechecking accepted files can catch other errors. It cannot directly identify an applicant missing from that set under this design.</p>
+<p><strong>There is no universal winner.</strong> Following the clue looks excellent in A and misses every error in B. If the only goal is to do as well as possible in the worse of these two worlds, the uniform draw beats the other three options. If the clue is strong, spending some effort on it may be worth the loss of coverage elsewhere. We haven’t assigned a probability to either world.</p>
+<h2 id="run-the-calculation">Run the calculation</h2>
+<p>With N files, K mistakes and n checks, the chance of seeing no mistakes is the number of all-correct samples divided by the number of possible samples: <code>C(N − K, n) / C(N, n)</code>. For disjoint pools, multiply their miss probabilities. Subtract from one for the chance of detection.</p>
+<p>Run this in Python 3.8 or later. No downloads, files or personal data are needed.</p>
+<pre><code class="language-python">from fractions import Fraction
+from math import comb
+
+def miss(total, errors, checks):
+    return Fraction(comb(total - errors, checks), comb(total, checks))
+
+for world, inside in [(&quot;A&quot;, 90), (&quot;B&quot;, 0)]:
+    outside = 90 - inside
+    strategies = {
+        &quot;committee&quot;: 1,
+        &quot;uniform&quot;: miss(9000, 90, 100),
+        &quot;targeted&quot;: miss(900, inside, 100),
+        &quot;split&quot;: miss(900, inside, 50) * miss(8100, outside, 50),
+    }
+    for name, p in strategies.items():
+        print(world, name, f&quot;{float(1 - p):.6%}&quot;)
+
+print(&quot;Nine errors:&quot;, f&quot;{float(1 - miss(9000, 9, 100)):.2%}&quot;)
+</code></pre>
+<h2 id="finding-a-problem-is-different-from-fixing-it">Finding a problem is different from fixing it</h2>
+<p>Consider the uniform draw. On average, 100 checks find <strong>one</strong> of the 90 errors. That is compatible with finding none about 36% of the time. If there are only nine errors instead of 90, the chance of finding even one falls to <strong>9.57%</strong>. A clean sample is weak grounds for turning away someone holding a contradictory receipt.</p>
+<p>Now change the committee’s authority, leaving every probability unchanged.</p>
+<ul>
+<li>A reviewer can fix only the files they checked. On average, one of the 90 applicants gets back into consideration under uniform sampling.</li>
+<li>A reviewer can order a complete recheck of all 9,000 exclusions after one confirmed mistake. If that recheck is perfect and finishes in time, the expected number restored is about <strong>57.24</strong>: 90 times the unrounded detection probability. On a given run it is 90 or zero, never 57.24.</li>
+</ul>
+<p>The second option can require thousands of additional checks. It is <strong>not</strong> a comparison at equal total cost. A committee with no time or money left after its sample cannot claim the second result. If a reliable correction can be applied to the entire batch cheaply, checking every receipt may beat sampling altogether.</p>
+<h2 id="how-to-challenge-the-proposal">How to challenge the proposal</h2>
+<p>Our working proposal is to reserve some capacity for exclusions outside the suspected group, keep individual appeals open regardless of the sample, and budget for fixing errors before spending everything on detection.</p>
+<p>A harder test would give each strategy the <strong>same total staff time</strong>, including appeals and corrections. Use fictional receipts with known errors. Include one batch with a shared fault, one with scattered errors, and one with no fault. Vary the time left before selection. Keep the answer key from the reviewers until scoring.</p>
+<p>Count eligible applicants restored in time, new wrongful exclusions, delays imposed on other applicants, and staff minutes. Report results separately for each route. If the mixed approach restores fewer opportunities at the same cost without reducing other harms, we should change it. No such comparison has been run here.</p>
+<h2 id="where-this-fits">Where this fits</h2>
+<ul>
+<li><a href="https://doi.org/10.1007/s11023-022-09611-z">Alfrink and colleagues, <em>Contestable AI by Design</em></a> examine how people can intervene throughout an AI system’s life. Here the overlooked point of intervention is the shortlist.</li>
+<li><a href="https://arxiv.org/abs/2109.05067">Ben Green, <em>The Flaws of Policies Requiring Human Oversight of Government Algorithms</em></a> questions whether assigning a person to supervise a system gives them the practical ability to do so. Here we vary the reviewer’s authority.</li>
+<li><a href="https://www.kdd.org/kdd2017/papers/view/the-selective-labels-problem-evaluating-algorithmic-predictions-in-the-pres">Lakkaraju and colleagues, <em>The Selective Labels Problem</em></a> discuss outcomes we observe only after particular decisions. The receipt example deliberately chooses a narrower error we can verify independently.</li>
+</ul>
+<p>We claim no new sampling method. Our contribution here is a small, reproducible comparison that separates <strong>which files are visible</strong>, <strong>what a reviewer can detect</strong> and <strong>what a reviewer can repair</strong>. The papers above did not test this example.</p>
+<p><a href="contributing.html">Propose a counterexample</a> · <a href="dilemmas.html#was-the-scholarship-application-late">Try the original scholarship case</a></p>
+
+        <a class="button" href="https://github.com/vgolovnev/living-with-ai-charter/discussions"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-12.8 8.2L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z"/><path d="M8 11.5h.2m3.7 0h.2m3.7 0h.2"/></svg>Join the discussion</a>
+      </article>
+    </div></main>
+  <footer class="wrap">
+    <div><a class="brand" href="index.html"><img src="mark.svg" alt="" width="46" height="34">Living with AI</a><a href="about.html#our-commitment">About the project</a>
+      <a href="sources.html">Sources</a><a href="contributing.html">How to contribute</a><a href="https://github.com/vgolovnev/living-with-ai-charter/discussions">Discussions</a></div>
+    <p>Text adapted from <a href="https://github.com/vgolovnev/living-with-ai-charter">Living with AI contributors</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. AI helped write and critique the draft.</p>
+  </footer>
+</body></html>

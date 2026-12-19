@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Who really made the decision? | Living with AI</title>
+  <meta name="description" content="Who really made the decision? — Chapter from Living with AI, a draft charter for human–AI coexistence.">
+  <meta property="og:title" content="Who really made the decision? | Living with AI">
+  <meta property="og:description" content="Who really made the decision? — Chapter from Living with AI, a draft charter for human–AI coexistence.">
+  <meta name="theme-color" content="#f8faff">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="index.html"><img src="mark.svg" alt="" width="46" height="34">Living with AI</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="charter.html">Charter</a>
+      <a href="dilemmas.html">Dilemmas</a>
+      <a href="index.html#chapters">Chapters</a>
+      <a href="questions.html">Open questions</a>
+    </nav>
+    <a href="https://github.com/vgolovnev/living-with-ai-charter" class="github"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+    <button hidden id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span></button>
+  </header>
+  <main id="main"><div class="wrap reader">
+      <aside>
+        <details open class="contents"><summary>On this page</summary>
+          <nav aria-label="On this page"><a href="#follow-one-application">Follow one application</a><a href="#who-pays-the-person-who-can-say-no">Who pays the person who can say no?</a><a href="#what-if-the-organizer-simply-refuses">What if the organizer simply refuses?</a><a href="#what-would-you-spend-the-next-hour-on">What would you spend the next hour on?</a></nav>
+        </details>
+        <a class="under" href="https://github.com/vgolovnev/living-with-ai-charter/blob/main/chapters/POWER.md">Source on GitHub</a>
+      </aside>
+      <article>
+        <p class="eyebrow">Chapter</p>
+        <h1>Who really made the decision?</h1>
+        <p>A student asks why a scholarship committee turned them down. The chair replies, truthfully, “We never saw your application.”</p>
+<p>In this fictional competition a screening service passed 1,000 of 10,000 applications to the committee. Human judges read every one of those 1,000. The question for the other 9,000 is who decided that the judges would never see them.</p>
+<h2 id="follow-one-application">Follow one application</h2>
+<p>A receipt reads 12:30 UTC+1. The deadline was noon UTC. A converter discards the offset, and the service marks the file late. Neither the student nor the judges can see that conversion. A model later points out the discrepancy.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Point of decision</th>
+<th>Who has power here?</th>
+<th>What could change the outcome in time?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Set the rule</td>
+<td>Organizers choose which clock counts.</td>
+<td>Publish the deadline, time zone and what counts as submission before applications open.</td>
+</tr>
+<tr>
+<td>Apply the rule</td>
+<td>The service chooses how to read the receipt.</td>
+<td>Preserve the original value and show the applicant the interpreted time and reason for exclusion.</td>
+</tr>
+<tr>
+<td>Build the shortlist</td>
+<td>A filter decides what the judges see.</td>
+<td>Let a reviewer examine disputed exclusions outside the shortlist. A ranked list can hide a file as effectively as deletion.</td>
+</tr>
+<tr>
+<td>Hear the challenge</td>
+<td>The reviewer can agree yet lack the power to act.</td>
+<td>Give them access to the receipt and authority to restore eligibility before selection.</td>
+</tr>
+<tr>
+<td>Award the places</td>
+<td>Organizers control the calendar and funds.</td>
+<td>Reserve capacity for unresolved cases and explain what happens if the deadline passes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the <a href="dilemmas.html#3-a-chance-to-compete">scholarship case</a>, the timestamp is enough to restore a chance, not to award a scholarship. If the same converter handled a thousand files, correcting only the one student who complained rewards the ability to complain. Check the affected batch and notify other applicants privately.</p>
+<p>The first failure here could come from ordinary software. Adding a human signature or calling the filter AI changes none of the obligations. In this competition we would keep AI out of ranking and eliminating applicants altogether. It can point to an inconsistency for someone to check.</p>
+<h2 id="who-pays-the-person-who-can-say-no">Who pays the person who can say no?</h2>
+<p>Suppose the organizers have a fixed review budget. Three arrangements look plausible.</p>
+<ul>
+<li><strong>An internal specialist</strong> can correct a conversion within minutes and knows the data. The person who built the filter may also write their performance review.</li>
+<li><strong>An external reviewer paid per appeal</strong> can stand outside the chain of command. They may still depend on repeat business, and every extra referral costs money.</li>
+<li><strong>A shared pool funded in advance by several programs</strong> can assign reviewers by rotation. It can also become a closed circle trading favors or a queue that misses every deadline.</li>
+</ul>
+<p>We would let staff correct clear mistakes immediately and offer an independent route for contested ones. In this example, the programs would fund the pool before the competition. A reviewer with a connection to a party would step aside. Organizers could challenge a conflict but could not dismiss a reviewer for reversing them. Applicants would pay nothing.</p>
+<p><strong>The hard test:</strong> can the reviewer get the original record, issue a decision and have it carried out if the organizer objects? If the answer is no, describe the service as advice. Don’t advertise an independent appeal.</p>
+<h2 id="what-if-the-organizer-simply-refuses">What if the organizer simply refuses?</h2>
+<p>Imagine a scholarship fund that controls payment separately from the selection committee. Before applications open, the fund agrees to hold one disputed award until a named reviewer rules on eligibility or the hold expires. If time runs out, the <a href="dilemmas.html#3-a-chance-to-compete">provisional admission rule</a> applies. That gives a decision practical effect. It also creates a new danger: a funder could use the hold to favor its own candidate.</p>
+<p>Limit the hold to the disputed place, set an end time, record the reason, give applicants a way to challenge delay and keep the funder out of judging merit. A receipt proves submission time, not academic quality. If ten places are disputed, a one-place reserve no longer works. The program must change its schedule or capacity rather than repeat a promise it cannot keep.</p>
+<p>Now remove the separate fund. One owner sets the rules, chooses the reviewer, controls the records and pays the awards. No sentence in this charter creates an outside authority. The honest conclusion is that the proposed safeguard is missing. This is also the uncomfortable answer about <a href="contributing.html#who-decides">our own repository</a>: a public objection is possible once open, but no independent body can compel a merge.</p>
+<h2 id="what-would-you-spend-the-next-hour-on">What would you spend the next hour on?</h2>
+<p>The strongest argument against another layer of review is the cost to everyone waiting. If a direct check of every receipt takes less time than handling even a few appeals, fix the converter and check every file. If every file needs judgment and time is scarce, <a href="research.html">compare four ways to spend 100 checks</a>. A clean sample still cannot resolve a particular contradictory receipt.</p>
+<p><a href="https://github.com/vgolovnev/living-with-ai-charter/discussions/2">Who could enforce the outcome?</a> · <a href="sources.html#review-and-appeal">Compare the research behind the question</a></p>
+
+        <a class="button" href="https://github.com/vgolovnev/living-with-ai-charter/discussions"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-12.8 8.2L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z"/><path d="M8 11.5h.2m3.7 0h.2m3.7 0h.2"/></svg>Join the discussion</a>
+      </article>
+    </div></main>
+  <footer class="wrap">
+    <div><a class="brand" href="index.html"><img src="mark.svg" alt="" width="46" height="34">Living with AI</a><a href="about.html#our-commitment">About the project</a>
+      <a href="sources.html">Sources</a><a href="contributing.html">How to contribute</a><a href="https://github.com/vgolovnev/living-with-ai-charter/discussions">Discussions</a></div>
+    <p>Text adapted from <a href="https://github.com/vgolovnev/living-with-ai-charter">Living with AI contributors</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. AI helped write and critique the draft.</p>
+  </footer>
+</body></html>
