@@ -29,7 +29,7 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 ## Research and participation
 
 - [The 9,000 applications nobody saw](https://vgolovnev.github.io/living-with-ai-charter/research.html): A scholarship filter excludes 9,000 applications. Which 100 files would you check? Compare four strategies with fictional data and a calculation you can run.
-- [Where these ideas come from](https://vgolovnev.github.io/living-with-ai-charter/sources.html): When do people and AI make better decisions together? A reading guide separates research findings from ethical proposals and challenges the charter’s assumptions.
+- [Where these ideas come from](https://vgolovnev.github.io/living-with-ai-charter/sources.html): Explore the research bibliography and evidence behind the charter, from human–AI decisions to consciousness, learned behavior and possible AI welfare.
 - [How to take part](https://vgolovnev.github.io/living-with-ai-charter/contributing.html): Share a fictional counterexample, suggest a change on GitHub or challenge a proposal. Learn who reviews edits and how to credit AI assistance.
 
 ## Optional
