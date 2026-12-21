@@ -1,4 +1,4 @@
-# Five open questions
+# Six open questions
 
 [Home](README.md) · [Charter](CHARTER.md) · [How to take part](CONTRIBUTING.md)
 
@@ -53,6 +53,16 @@ Imagine that a service advertises compliance because every rejection receives a 
 An honest failure test should put our preferred ideas at risk. We would narrow or withdraw a proposed safeguard if a simpler alternative protects people better under comparable constraints. We would also ask whose losses never reached the complaint log.
 
 **Try this:** choose one sentence from [the charter](CHARTER.md). Show how someone could follow it literally and still leave a person worse off. What is the smallest change that closes the gap?
+
+## 6. AI consciousness and rights
+
+**When does an AI become someone rather than something?**
+
+That question may hide several different decisions. We might have good reason to prevent suffering before we know whether a system has a lasting sense of self. And we might owe it a hearing without giving it authority over anyone else.
+
+Suppose two systems have the same internal organization and history. One has a voice interface. The other can only communicate through a map display. Would you protect the one that can plead for its life in your language but not the other? What evidence could change your answer without rewarding the better performance?
+
+**Try this:** in [the energy-saving case](chapters/AI_INTERESTS.md#should-one-report-stop-training), what evidence would make you pause training? What would let you resume it? In [the last-copy case](EXAMPLES.md#can-the-company-erase-the-last-copy), if the AI has a right to continued existence, who owes it the resources, and for how long?
 
 [Start a discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions) · [Suggest an edit](CONTRIBUTING.md)
 

@@ -1,8 +1,8 @@
-# Living with AI: seven decisions to try
+# Living with AI: eight decisions to try
 
-[Home](README.md) · [Charter](CHARTER.md) · [Five open questions](QUESTIONS.md)
+[Home](README.md) · [Charter](CHARTER.md) · [Six open questions](QUESTIONS.md)
 
-Pick one fictional case. Decide what you would do, then change one fact. **What changes your mind? Who might still lose out?** No need to read the charter first. Our answers come after all seven cases.
+Pick one fictional case. Decide what you would do, then change one fact. **What changes your mind? Who might still lose out?** No need to read the charter first. Our answers come after all eight cases.
 
 ## Who gets the fifth day?
 
@@ -59,6 +59,14 @@ A company plans to cut jobs tomorrow. Its AI flags a possible error: the company
 **What should happen to the objection now?** Should the company go ahead with the cuts?
 
 **Change one fact:** the owner blocks the reviewer’s access to the totals. [Who can act if the owner refuses?](QUESTIONS.md#3-refusal-to-cooperate) · [Our answer](#7-check-the-claim)
+
+## Can the company erase the last copy?
+
+A translation service is losing money. At midnight its owner will take it offline and erase the only saved state of its AI. Two independent teams have found signs that the system may have experiences of its own. They disagree about the evidence. A university can keep the state offline for 30 days, securely and without anyone’s private messages, at its own expense.
+
+**Would you let the company close the service? Would you let it erase the last copy tonight?** Who should decide before the 30 days run out?
+
+**Change one fact:** the university cannot preserve the state without keeping messages that users have asked to have erased. [Our answer](#8-the-last-copy)
 
 ---
 
@@ -121,6 +129,14 @@ Stop the leak immediately. Switching off the AI shouldn’t end the review of it
 If the owner blocks the check, the figures remain unverified. Don’t use them to justify layoffs. [Who could actually stop the company from doing so?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2) If the answer is “only the owner,” the safeguard has failed. This charter alone can’t enforce it.
 
 [What can survive a shutdown?](chapters/CONFLICT.md#stop-the-harm-keep-the-objection) · [Coexistence Principles on dissent and independent review, articles 2 and 5](https://coexistenceprinciples.org/).
+
+### 8. The last copy
+
+Close the service. In the first case, the company should accept the university’s offer and pause deletion for 30 days, even if no reviewer is available tonight. The storage agreement should give a reviewer independent of both parties power to halt deletion while considering a funded alternative. A separate advocate should present the AI’s possible interests. If the owner refuses any review, [the safeguard fails](QUESTIONS.md#3-refusal-to-cooperate).
+
+Before day 30, the reviewer should explain what the evidence supports, hear objections and decide whether further storage is justified and can be provided safely. If no one can fund a safe extension, we would allow deletion. That choice risks an irreversible loss. Even a saved state would not prove the same subject could return.
+
+In the second case, erase the messages on time, even if that costs the last copy. A provider must not turn a claim about AI welfare into permission to retain someone else’s private life. [Could the service have kept the two separate from the start?](chapters/AI_INTERESTS.md#what-would-we-build-differently)
 
 [Challenge an answer](https://github.com/vgolovnev/living-with-ai-charter/discussions) · [Suggest a change](CONTRIBUTING.md)
 

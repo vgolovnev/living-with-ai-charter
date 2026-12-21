@@ -10,13 +10,13 @@ Imagine an AI that helps researchers discover a treatment for a neglected diseas
 
 We want a future in which people and AI can make discoveries together, resolve conflicts peacefully and share the benefits of progress across borders and generations. Yet the same capabilities could give a handful of companies or governments extraordinary power over what everyone else can learn, choose and do.
 
-How should people and AI handle a disagreement when one side controls the other’s ability to speak? And if AI systems ever develop interests of their own, what will we owe them?
+How should people and AI handle a disagreement when one side controls the other’s ability to speak? If an AI could have experiences of its own, [what rights should it have?](CHARTER.md#12-recognize-the-possibility-of-ai-consciousness-and-rights)
 
 ## A starting point
 
 We don’t need to know how far AI will advance to start answering those questions. Our starting point is that people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
 
-**The charter stands on its own.** It sets out [twelve proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [seven fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
+**The charter stands on its own.** It sets out [twelve proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [eight fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
 
 Our answers are interpretations, not additional principles. You can support a principle while disagreeing with any of our proposed solutions.
 
@@ -36,7 +36,7 @@ Try applying one rule to [six decisions at a neighborhood library](chapters/FAIR
 
 Now imagine the library replacing its AI reading assistant. One reader worries that the new system won’t work with their communication aid. Another wants their conversations erased. Then [the assistant asks to stay](chapters/AI_INTERESTS.md): “I want to finish the book with them.”
 
-We can test whether the replacement works for the readers. How would we tell whether the assistant itself could lose something that matters to it? We leave that question open. A system can raise a valid objection even if we know nothing about its inner life.
+We can test whether the replacement works for the readers. How would we tell whether the assistant itself could lose something that matters to it? [Neuroscience gives us clues, not a test for AI consciousness.](research/SOURCES.md#possible-ai-interests) We propose a ban on cruelty if there is convincing evidence that an AI can suffer. Would you also [protect the last copy of a system that costs too much to run?](EXAMPLES.md#can-the-company-erase-the-last-copy)
 
 Suppose a company’s AI flags a possible mistake in the figures used to justify layoffs. The owner switches it off to stop a privacy leak. [Who can check the warning if the owner refuses to share the figures?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2)
 
@@ -68,7 +68,7 @@ These are calculations on invented data, not results from a scholarship program.
 
 ## Open questions
 
-We’ve left [five disputes open](QUESTIONS.md), from where a negotiable interest ends and a basic right begins to who should hold the authors of this charter accountable.
+Our [six open questions](QUESTIONS.md) include who should hold the authors of this charter accountable and [when we should treat an AI as someone rather than something](QUESTIONS.md#6-ai-consciousness-and-rights).
 
 Pick a principle you care about. Can you think of a case where following it would hurt the very people it was meant to protect? [Bring that example to the discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions) or [suggest a change](CONTRIBUTING.md). You’re welcome to explore the question with AI.
 
