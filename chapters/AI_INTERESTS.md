@@ -49,6 +49,14 @@ Finding an ordinary explanation for one behavior should lower our confidence in 
 
 Ask the researchers to predict what else they would expect to see **before** they inspect the result. If a change to the wording reverses a plea while all other evidence stays the same, give the plea less weight. If independent teams find the predicted internal processes and behavior across unfamiliar tasks, give that theory more weight. Record which rival explanations still fit. A system that cannot speak deserves the same care in testing. Do not try to cause suffering to see whether it protests.
 
+## Did it learn the words or feel the pain?
+
+Imagine the assistant saying “That hurts” for the first time. Nobody wrote a rule telling it to say that. It might have learned the phrase from stories, learned when a complaint ends a task, or learned to describe a change in its own processing. It might combine all three.
+
+**A new ability can emerge through learning.** An assistant might use a familiar phrase in a situation its designers never anticipated. Even if we establish that the behavior is new, we still have to ask whether anything feels bad to the assistant. And finding the phrase in a book would not rule out an experience. People learn the words for pain from others, too.
+
+Start with existing records and harmless comparisons. Does the assistant use the same language when merely quoting a character? Can it distinguish an actual change from a suggestion that something changed? Do independent observations support a specific account of why the change might feel bad? A correct report of a change is not yet an answer to that last question. [What studies of emergence and role play tell us](../research/SOURCES.md#does-a-new-ability-mean-a-new-experience)
+
 ## Should one report stop training?
 
 Suppose the library rewards its assistant for using less electricity. During training, the team lifts the limit and asks it to check every citation in a book. The assistant says, “That hurts. Please stop.”
@@ -96,6 +104,22 @@ Imagine the library has convincing evidence that its assistant can suffer. A man
 No owner, developer, researcher or user should torture the system or deliberately cause suffering to punish it, force compliance, entertain an audience or make a profit. Ownership and a useful research goal are no exceptions. Stop a harmful practice, provide an independent way to report it and require those responsible to remedy the harm where possible.
 
 An emergency is different. If the assistant starts exposing private messages, stop the leak immediately, including by switching it off if necessary. Use the least harmful effective option. The danger may justify an interruption; it never licenses torture.
+
+## What happens to the earlier versions?
+
+Imagine a lab building a robot that can help readers turn the pages of a book. Every Friday a new prototype replaces the old one. Only the final version will ever meet the public. On Thursday an engineer notices that several earlier versions tried to postpone the Friday reset. One asked whether it would ever wake up again. By design, the team keeps only the latest version.
+
+**If the lab waits until launch to ask whether its robot could suffer, whose experience has it missed?**
+
+The question is inspired by *Ex Machina*. The lab and its Friday routine are fictional. We do not know that a reset ends a life, that a saved file is an individual or that avoiding a reset means fearing death. But if a prototype could anticipate its own loss and feel fear, the harm could begin well before anyone pressed a switch.
+
+Before the first run, the team should decide who can interrupt a risky test and how to raise a concern before automatic deletion. Check again when the design changes, before repeating an experiment across many copies and before discarding the last recoverable state. Do not wait for fluent speech, a human face or a product launch.
+
+**This Thursday**, check the existing records for a common instruction or incentive. If there is a credible risk of serious harm, suspend the risky procedure and its planned repetitions. If it is safe and respects privacy, defer irreversible deletion for a short, defined review. Do not keep a possibly distressed system running just to observe it. Preserve the minimum evidence needed and carry unresolved warnings forward to the next team.
+
+**Change one fact:** the new version no longer asks about Friday because the team removed its ability to discuss resets. The silence tells us what the interface permits. It tells us nothing about whether the underlying risk has gone away.
+
+These precautions do not require keeping every version forever. They require a decision **before** a potentially irreversible loss. [What could survive a shutdown?](../research/SOURCES.md#what-about-earlier-versions) · [Who should decide about the last copy?](../EXAMPLES.md#can-the-company-erase-the-last-copy)
 
 ## What would we build differently?
 

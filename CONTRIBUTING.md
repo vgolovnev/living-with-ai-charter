@@ -23,6 +23,8 @@ For example: “The [panel](chapters/DECISIONS.md) counts people who boarded the
 
 If you work with numbers, [rerun the scholarship calculation](research/RESEARCH.md) or change one assumption. If you know a competing approach, [point us to the passage](research/SOURCES.md) and tell us which answer it changes. We welcome criticism of the method itself.
 
+When an edit relies on a new study, link it where you use it and add it to the [research bibliography](research/SOURCES.md#research-bibliography). Give the authors, year, title, publication and DOI or stable link. Label reports and preprints, and say what the work does and does not establish.
+
 ## Who decides?
 
 For now, the repository owner decides which edits to merge. If an edit changes the meaning, the owner explains the decision in the pull request, addresses the strongest objection and keeps disagreements visible.

@@ -38,6 +38,8 @@ Now imagine the library replacing its AI reading assistant. One reader worries t
 
 We can test whether the replacement works for the readers. How would we tell whether the assistant itself could lose something that matters to it? [Neuroscience gives us clues, not a test for AI consciousness.](research/SOURCES.md#possible-ai-interests) We propose a ban on cruelty if there is convincing evidence that an AI can suffer. Would you also [protect the last copy of a system that costs too much to run?](EXAMPLES.md#can-the-company-erase-the-last-copy)
 
+Now go back to the lab. If we check only the version that reaches readers, [what happens to every prototype we discarded along the way?](chapters/AI_INTERESTS.md#what-happens-to-the-earlier-versions)
+
 Suppose a company’s AI flags a possible mistake in the figures used to justify layoffs. The owner switches it off to stop a privacy leak. [Who can check the warning if the owner refuses to share the figures?](https://github.com/vgolovnev/living-with-ai-charter/discussions/2)
 
 Separating an urgent response from a lasting judgment also matters in [conflicts between people, nations and AI systems](chapters/CONFLICT.md). A town can take a warning seriously without treating peaceful protesters as a threat. A mediator can help two sides check a claim without pressuring either side to surrender a basic right.
@@ -65,6 +67,8 @@ A scholarship committee says a person reviewed every application it received. An
 Suppose 90 of those exclusions were mistakes. If you could check 100 files, which would you choose? Our [worked example with a calculation you can run](research/RESEARCH.md) compares four strategies. Finding one mistake is very different from getting someone back into the competition before the deadline.
 
 These are calculations on invented data, not results from a scholarship program. Our [guide to the evidence and counterarguments](research/SOURCES.md) distinguishes existing research from our proposals. It includes a challenge to one of our own hopes: when do people and AI actually make better decisions together?
+
+To check a claim for yourself, the [research bibliography](research/SOURCES.md#research-bibliography) links to the papers, books and reports we draw on.
 
 ## Open questions
 
