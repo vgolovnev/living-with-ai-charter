@@ -1,6 +1,6 @@
 # Living with AI · Draft charter
 
-[Home](README.md) · [Try a dilemma](EXAMPLES.md) · [Challenge a principle](QUESTIONS.md)
+[Home](README.md) · [Preface](PREFACE.md) · [Try a dilemma](EXAMPLES.md) · [Challenge a principle](QUESTIONS.md)
 
 ## What kind of future?
 
