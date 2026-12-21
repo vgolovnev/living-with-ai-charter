@@ -2,6 +2,8 @@
 
 *A [draft charter for human–AI coexistence](CHARTER.md)* · [Read on the website](https://vgolovnev.github.io/living-with-ai-charter/)
 
+[Why I started this project](PREFACE.md) · A personal preface
+
 **If AI could outperform us at most intellectual tasks, what would we still want to decide for ourselves? What would we want to decide together?**
 
 > **Have two minutes?** Start with [one principle about power](CHARTER.md#5-guard-against-abuse-of-power). Consider [what happens to an AI’s warning when its owner switches it off](EXAMPLES.md#what-if-the-owner-switches-off-the-ai). Then ask: [who can act if the owner refuses to cooperate?](QUESTIONS.md#3-refusal-to-cooperate)
