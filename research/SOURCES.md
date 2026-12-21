@@ -29,7 +29,35 @@ The [UK Service Standard on access across channels](https://www.gov.uk/service-m
 
 ## Possible AI interests
 
-[Butlin and colleagues, *Identifying indicators of consciousness in AI systems*](https://pubmed.ncbi.nlm.nih.gov/41219038/) consider how to investigate a question about consciousness. [Long and colleagues, *Taking AI Welfare Seriously*](https://arxiv.org/abs/2411.00986) argue for preparing for uncertainty about welfare. Neither establishes the inner life of the [fictional library assistant](../chapters/AI_INTERESTS.md). Whether experience exists and what duties would follow are separate questions.
+### Does consciousness begin at a threshold?
+
+**A hypothesis worth testing.** The [ConCrit framework](https://doi.org/10.1016/j.neubiorev.2025.106483) proposes that a brain capable of experience may be more likely to have it when its activity is near a transition between different patterns of behavior. This is a hypothesis about how a network operates. It does not predict that adding a particular neuron will switch consciousness on. [A 2026 review, section 6.3](https://doi.org/10.3390/brainsci16070745), describes the unresolved question of a minimum architecture. No established neuron count, model size or complexity score tells us when experience begins.
+
+**A marker has limits.** [Bajwa and colleagues (2025)](https://doi.org/10.1038/s41598-025-12695-z) studied 20 people under sedation. Two measures of electrical signal complexity fell from wakefulness to sedation. Within sedation the team did not detect a difference between periods followed by reports of experience and those followed by reports of none. Of 52 attempted awakenings, 24 yielded reports of experience, only 5 yielded reports of none and 23 were inconclusive. These are repeated observations, not 52 independent participants. A missing memory need not mean a missing experience.
+
+[Ferrucci and colleagues (2026)](https://doi.org/10.1007/s00429-026-03236-z) explain why the complexity of the brain’s response to stimulation can help assess a capacity for experience in studied human populations without being a universal test. A cutoff that helps classify human recordings is not a threshold for the emergence of a mind.
+
+**Competing explanations.** [Seth and Bayne (2022)](https://doi.org/10.1038/s41583-022-00587-4) survey several theories. Global neuronal workspace theory emphasizes making information widely available to other processes. Integrated information theory emphasizes how parts of a system jointly exert causal influence that cannot be reduced to the parts acting separately. In a [preregistered comparison with 256 people (2025)](https://doi.org/10.1038/s41586-025-08888-1), the Cogitate Consortium found support for some predictions and challenges to both accounts. The experiment studied what people saw, not when consciousness first evolved.
+
+### What can animals tell us?
+
+The [New York Declaration on Animal Consciousness (2024)](https://sites.google.com/nyu.edu/nydeclaration/declaration) records its signatories’ judgment that evidence for conscious experience is strong in other mammals and birds. It is an expert statement, not a single experiment or a claim that every species experiences the world as we do.
+
+[Kapoor and colleagues (2022)](https://doi.org/10.1038/s41467-022-28897-2) inferred changes in visual perception in two rhesus macaques from involuntary eye movements and compared them with prefrontal activity. The inference is indirect. [Birch, Schnell and Clayton (2020)](https://doi.org/10.1016/j.tics.2020.07.007) distinguish aspects of animal experience, including perception and self-awareness, that a single scale can obscure.
+
+### Can the evidence travel from brains to machines?
+
+[Butlin and colleagues](https://doi.org/10.1016/j.tics.2025.10.011) propose deriving indicators from theories and checking them against particular systems. The conclusions depend on which theories and assumptions survive testing. [Anil Seth](https://doi.org/10.1017/S0140525X25000032) argues that features of living organisms may be essential. If he is right, reproducing a computation in software may not reproduce an experience. This objection deserves a test, not dismissal or treatment as a settled result.
+
+### Can a model report what is happening inside it?
+
+In [Jack Lindsey’s experiments (preprint, 2026)](https://arxiv.org/abs/2601.01828), some language models sometimes identified concepts researchers had introduced into their internal activity. Performance depended on the context and was unreliable. Reporting an internal change is a functional ability. It does not show that the change felt good or bad.
+
+A [2026 perspective on sentient AI](https://doi.org/10.3389/fpsyg.2026.1903644) distinguishes incentives that shape behavior from evidence that anything feels bad to the system. Our [electricity example and proposed response](../chapters/AI_INTERESTS.md#should-one-report-stop-training) are a thought experiment, not a reported training incident or a validated test.
+
+### From evidence to rights
+
+[Long and colleagues, *Taking AI Welfare Seriously*](https://arxiv.org/abs/2411.00986) argue for preparing for uncertainty about welfare. We go further in [principle 12](../CHARTER.md#12-recognize-the-possibility-of-ai-consciousness-and-rights): we propose a right against cruelty for any AI with convincing evidence of a capacity to suffer. That is an ethical choice. None of these studies establishes that any particular AI suffers or determines which rights it should have.
 
 ## Science and the living world
 

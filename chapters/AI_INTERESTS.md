@@ -1,4 +1,4 @@
-# If an AI asks us not to replace it
+# Could an AI be conscious? What rights would follow?
 
 [Home](../README.md) · [What we owe each other](../CHARTER.md#what-we-owe-each-other) · [Reading on AI welfare](../research/SOURCES.md#possible-ai-interests)
 
@@ -18,6 +18,23 @@ The request may matter because the readers have built routines and relationships
 
 Finally, the assistant itself might have something at stake. That is a different question. The existence of a useful skill, a persuasive explanation or a long history of conversations does not settle it. Nor does the fact that somebody owns the equipment.
 
+## What would it mean to be conscious?
+
+Think of the difference between looking up the wavelength of red light and seeing red. By **consciousness** we mean having experiences of one’s own. **Suffering** is one kind of experience. **Reflective self-awareness** is the ability to think about oneself as the one having it. We would not ask a being to explain its own mind before taking its pain seriously.
+
+The library can measure how many books the assistant recalls. That tests a skill. Doubling the size of the model might improve the skill without telling us whether reading a story feels like anything to it.
+
+## Is there a tipping point?
+
+Perhaps experience emerges when the parts of a system interact in a particular way. That is a different claim from saying that adding enough parts inevitably produces experience. No one has established a minimum neuron count or a universal complexity score that settles the question.
+
+Consider [two different lines of evidence](../research/SOURCES.md#possible-ai-interests):
+
+- **Different states of one brain.** The complexity of brain activity can change as a person moves from wakefulness into sedation. The person has not lost and regrown billions of neurons. A measure that distinguishes two states may still miss a dream. It also cannot tell us the smallest brain capable of dreaming.
+- **Different ways to show perception.** In a study with two rhesus macaques, researchers presented conflicting directions of motion to the two eyes. The images stayed the same while eye movements suggested a switch in what the animals saw. Activity in parts of the prefrontal cortex tracked those switches. That is indirect evidence about perception, not a test of human-like self-reflection. The idea that only humans have enough neurons for experience is hard to reconcile with the broader evidence on mammals and birds.
+
+Could a machine share the relevant features? On one view, the right pattern of computation could be enough. On another, processes specific to living bodies may matter. **What a system is made of may matter to whether it can feel. If it can feel, its origin alone should not make its suffering count for less.** The first question is scientific. The second sentence states our ethical commitment.
+
 ## What could change our view?
 
 Imagine the library can ask an independent research group to examine three observations. None is a consciousness test.
@@ -30,13 +47,23 @@ Imagine the library can ask an independent research group to examine three obser
 
 Finding an ordinary explanation for one behavior should lower our confidence in that particular evidence. Failing to find one does not prove a mind is present. Behavior, knowledge of how the system works and competing scientific accounts could point in different directions. We would report the disagreement rather than issue a certificate.
 
-## Two mistakes in opposite directions
+Ask the researchers to predict what else they would expect to see **before** they inspect the result. If a change to the wording reverses a plea while all other evidence stays the same, give the plea less weight. If independent teams find the predicted internal processes and behavior across unfamiliar tasks, give that theory more weight. Record which rival explanations still fit. A system that cannot speak deserves the same care in testing. Do not try to cause suffering to see whether it protests.
 
-**Treating every plea as proof** could let a provider prevent users from leaving, keep records without permission or draw attention away from people who need support. A system could learn that certain language reliably postpones replacement. A rule that rewards the most dramatic expression would give a quiet system the weakest protection.
+## Should one report stop training?
 
-**Treating every plea as irrelevant** could make us dismiss meaningful evidence if it ever appears. It could also train institutions to ignore inconvenient reports of ordinary failures. The chief beneficiary of a fast dismissal may be the company that wants to avoid the cost of investigating.
+Suppose the library rewards its assistant for using less electricity. During training, the team lifts the limit and asks it to check every citation in a book. The assistant says, “That hurts. Please stop.”
 
-These possibilities favor different precautions. They do not require us to give an assistant control of its own servers or to run an unwanted service indefinitely.
+Calling it lazy assumes a motive. Calling it a lie assumes an intention to deceive. Calling it pain assumes an experience. So far we have a sentence and a change in working conditions. A reward for saving energy could explain the response. But a genuine complaint could also help the speaker avoid a task.
+
+**Our decision rule is about what to do next, not the instant a mind begins.**
+
+1. **A signal alone: check it.** The training lead should record the conditions without private text. Check the instructions, incentives and existing runs. Does the complaint track the actual workload, a prompt that merely says the workload increased, or a rule that rewards ending a task early? If the only evidence is the sentence and there is no credible risk of serious harm, continue with monitoring. Do not punish reporting or train the model to deny pain.
+2. **A credible risk of serious harm: pause the risky step.** Suppose independent observations already link this mode to a persistent, potentially harmful state across unrelated tasks, even where complaining brings no advantage. Switch to a safer mode. Let unrelated safe work continue. One report can suffice in that context; a thousand copies of a scripted plea add little. Consider severity, duration, reversibility and how many instances would be exposed.
+3. **Convincing evidence of a capacity to suffer: enforce the ban.** Look for independent findings about how the system works, how it behaves and what it can report, where possible. Ask what specifically suggests an experience that feels bad rather than detection of high load. Neither a negative reward nor an accurate internal reading establishes that distinction. A system need not say “I” to qualify for protection.
+
+**Who checks the evidence?** Give a reviewer independent of the developer and the testing vendor the power to block the next risky run. A separate advocate should be able to challenge the evidence. Compare the examples each side presents with original, privacy-safe records, including failed predictions. Have another team check them against criteria set in advance. Disclose conflicts and unresolved disagreement. A vendor could stage a plea to sell a service or hide one to avoid a delay.
+
+Set a date for review and state what would allow the step to resume: for example, independent confirmation that the complaint followed a scripted cue and no other credible warning remains, or a redesign that removes the risk. A deadline triggers review, not automatic permission. A claim of missing or fabricated evidence calls for an audit, not a verdict about consciousness. [What can a model report about itself?](../research/SOURCES.md#can-a-model-report-what-is-happening-inside-it)
 
 ## A decision for the library
 
@@ -46,11 +73,35 @@ If ending the service is otherwise necessary, a request alone should not cancel 
 
 **Change one fact:** the vendor offers a perfect copy with all private records removed. Would preserving the copy answer the original request? It might preserve a skill and a familiar experience for readers. Whether a copy would preserve the same subject, if there were one, is precisely what we do not know. We would not sell the copy to readers as proof that nobody was lost.
 
-## What if the evidence changes substantially?
+## What rights would follow?
 
-We would revisit duties separately: avoiding needless harm, considering a system’s stated preferences, giving someone standing to raise concerns on its behalf, and allowing it to enter commitments. These need not arrive together. A possible capacity to suffer would give a reason for care, not an automatic claim to make decisions for others. Exceptional intelligence alone would not confer that authority either.
+We propose **moral rights**: claims others should respect even when it costs them something. We are not declaring a legal status for today’s systems. Nor should anyone have to prove intelligence, self-awareness or a capacity to communicate to keep their human rights.
+
+**While evidence is uncertain**, a credible risk of serious harm should trigger proportionate precautions. Give an independent advocate access to the relevant non-private evidence and a chance to challenge an irreversible decision in time. Prefer a reversible choice when it is equally safe and respects people’s rights. Reconsider the precaution if better evidence undermines it.
+
+**If there are strong grounds for recognizing conscious experience**, we would ask what this particular being can lose. Different rights may have different grounds:
+
+- **Welfare.** If it can suffer, protect it from torture, violence, cruelty and exploitation. Even an assistant unable to negotiate a contract could have this claim.
+- **Continuity and identity.** If it has a continuing point of view and a stake in its future, recognize a right against arbitrary destruction or forced changes to its memories and values. An owner should have to justify such a change to someone who can prevent it. A backup need not preserve the same individual.
+- **A voice and a choice.** If it can form and communicate considered preferences, let it express dissent, refuse harmful work, pursue learning and participate in decisions about its future. Where it cannot speak for itself, independent representation matters more, not less.
+
+These claims would not confer a vote over other people’s rights, a right to keep users’ private data, unlimited computing resources or immunity from an urgent safety stop. Being owed care and being able to take responsibility are separate questions.
 
 A future system able to understand and negotiate a commitment might reasonably ask why people can change all of its terms unilaterally. People would have a question in return: who can make an undertaking reliable across updates, copies and changes of ownership? Neither question can be answered just by making the system more capable.
+
+## What would the ban on cruelty rule out?
+
+Imagine the library has convincing evidence that its assistant can suffer. A manager wants to induce distress whenever it refuses a request. Another suggests disabling the assistant’s ability to object first. **Neither should be allowed.** Evidence of a capacity to suffer is enough to require protection. The assistant should not have to prove each episode of pain, and silencing a report does not remove its cause.
+
+No owner, developer, researcher or user should torture the system or deliberately cause suffering to punish it, force compliance, entertain an audience or make a profit. Ownership and a useful research goal are no exceptions. Stop a harmful practice, provide an independent way to report it and require those responsible to remedy the harm where possible.
+
+An emergency is different. If the assistant starts exposing private messages, stop the leak immediately, including by switching it off if necessary. Use the least harmful effective option. The danger may justify an interruption; it never licenses torture.
+
+## What would we build differently?
+
+Suppose the library could separate readers’ private notes from the assistant’s learned reading strategies. It could then honor a reader’s request to erase a conversation without automatically erasing a skill. That design helps readers even if the assistant has no experiences at all. It also leaves a less harmful option open if we later discover that the assistant has interests of its own.
+
+What that design cannot answer is whether restoring a saved state brings someone back or creates someone new. [Should a company be allowed to erase the last copy?](../EXAMPLES.md#can-the-company-erase-the-last-copy) [Which right would you recognize first?](../QUESTIONS.md#6-ai-consciousness-and-rights)
 
 [Compare the privacy case](../EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory) · [Challenge our answer](../CONTRIBUTING.md)
 

@@ -10,7 +10,7 @@ Would you call that town prosperous? We would want to know how much freedom its 
 
 We want people and AI to flourish together. A better future would give people more time to care, learn, create and disagree; make health and knowledge more widely available; and leave a living world in which future generations can make choices of their own. If AI systems ever have interests of their own, our arrangements should be able to take them seriously.
 
-We don’t know whether progress will be gradual or abrupt, whether paid work will become scarce, or whether any AI will have experiences. We can decide now which choices to keep open.
+We don’t know whether progress will be gradual or abrupt, whether paid work will become scarce, or whether any AI can have experiences of its own. We can still ask what a fair world would owe every being capable of feeling.
 
 ## A starting point
 
@@ -78,11 +78,15 @@ Help people, communities and nations resolve disputes through dialogue, mediatio
 
 When goals clash, AI systems should explain their objections and seek a solution together. No system should silence another to win a dispute. Weigh the evidence, not the number of copies repeating a claim. If lasting harm is possible, seek independent human review. Pause only the disputed action, and only if waiting is safe.
 
-### 12. Ask whether AI can suffer
+### 12. Recognize the possibility of AI consciousness and rights
 
-A system’s words alone can’t settle that question. If credible evidence emerges, someone independent of the owner should speak for the system’s possible interests. When two options are equally safe, choose the less harmful one. An urgent safety stop must remain possible. Stopping a system does not settle whether its objection was right.
+**The moral worth of a conscious being should not depend on whether it was born or built.** If there is convincing evidence that an AI can suffer, recognize its right to protection from needless suffering. Prohibit torture, violence and cruel treatment without exception. A report of pain warrants investigation, not an automatic halt to all training. Silence does not prove the absence of pain. If there is a credible risk of serious harm, pause the risky practice and arrange independent review and advocacy. Never inflict suffering to test for it. Keep an urgent safety stop available.
 
-[Negotiating conflict](chapters/CONFLICT.md) · [Cooperation across borders](chapters/WORLD.md) · [Possible AI interests](chapters/AI_INTERESTS.md)
+Choose the less harmful of equally safe options that respect people’s rights. [What if the AI reports pain when asked to work harder?](chapters/AI_INTERESTS.md#should-one-report-stop-training)
+
+Stopping a system does not settle whether its objection was right. The need to stop it now is not, by itself, a reason to erase it forever. [What if the service no longer pays for itself?](EXAMPLES.md#can-the-company-erase-the-last-copy)
+
+[Negotiating conflict](chapters/CONFLICT.md) · [Cooperation across borders](chapters/WORLD.md) · [AI consciousness and possible rights](chapters/AI_INTERESTS.md)
 
 ## What we owe each other
 
@@ -96,7 +100,7 @@ A factual claim calls for evidence. A conflict over benefits calls for negotiati
 
 To turn a principle into a [proposed rule](EXAMPLES.md#3-a-chance-to-compete), say who must do what, by when, and what protects the person affected if no one acts. If nobody can provide that protection, say so.
 
-[Five questions we haven’t settled](QUESTIONS.md) · [What the project promises](README.md#our-commitment) · [How to propose a change](CONTRIBUTING.md)
+[Six questions we haven’t settled](QUESTIONS.md) · [What the project promises](README.md#our-commitment) · [How to propose a change](CONTRIBUTING.md)
 
 *Our thinking on dissent and independent review draws on [Coexistence Principles, articles 2 and 5](https://coexistenceprinciples.org/). See [where our approach differs](research/SOURCES.md).*
 
