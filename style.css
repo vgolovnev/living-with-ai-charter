@@ -35,6 +35,8 @@ header nav a[aria-current] { text-decoration:underline; text-underline-offset:7p
 h1,h2,h3 { font-family:var(--serif); font-weight:410; letter-spacing:-.042em; text-wrap:balance; line-height:1.05 }
 .hero h1 { font-size:min(7.55vw,6.75rem); line-height:1; margin:.315em 0 .14em -.035em; white-space:nowrap; letter-spacing:-.049em; word-spacing:.055em }
 .hero em { font-weight:390; letter-spacing:-.055em }
+.preface-link { margin-top:1.45rem; color:var(--muted) }
+.preface-link .under { font-size:1rem }
 .summary { font-size:clamp(1.2rem,1.65vw,1.55rem); line-height:1.46; max-width:23em; letter-spacing:-.022em; color:#36465e; text-wrap:pretty }
 .buttons { margin-top:2.25rem; gap:.95rem; flex-wrap:wrap }
 .button { justify-content:center; border-radius:3rem; background:var(--ink); color:#fff; border:1px solid var(--ink); font-size:1rem; font-weight:550; padding:.84rem 1.45rem; gap:.65rem; width:fit-content; transition:background .18s,color .18s,border-color .18s }
@@ -89,6 +91,14 @@ footer p { margin-top:2rem }
 .reader .button { margin:3rem 0 0 }
 .reader blockquote { margin:2rem 0; border-left:3px solid var(--accent); padding-left:1.5rem }
 .reader hr { display:none }
+.reader.letter { display:block; max-width:42rem; padding-block:clamp(2.6rem,6vw,5.5rem) }
+.letter article>p:not(.eyebrow) { font-family:var(--serif); font-size:clamp(1.25rem,1.9vw,1.5rem); line-height:1.54 }
+.letter article>h1+p { text-wrap:balance }
+.letter article>h1+p a { white-space:nowrap }
+.letter article strong { color:var(--accent); font-weight:560 }
+.letter article>p:last-of-type { margin-top:1.8em; font-style:italic }
+.letter article .buttons { border-top:1px solid var(--line); padding-top:1.8rem; gap:1.5rem }
+.letter article .button { margin:0 }
 .reader pre,.table { margin:1.8rem 0; overflow:auto; background:#eef2fa; font-size:.95rem }
 .reader pre { padding:1.5rem }
 table { width:100%; border-collapse:collapse; min-width:31rem; line-height:1.4 }

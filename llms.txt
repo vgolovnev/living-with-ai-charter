@@ -7,6 +7,7 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 ## Start here
 
 - [Living with AI](https://vgolovnev.github.io/living-with-ai-charter/): What should people decide for themselves, and what could we decide with AI? Explore a draft charter, test eight dilemmas and join the discussion.
+- [Why I started this project](https://vgolovnev.github.io/living-with-ai-charter/preface.html): A personal note on writing Living with AI together with ChatGPT, why it is worth asking difficult questions now and how to help shape the charter.
 - [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Read twelve proposals for human–AI coexistence, from privacy and sharing progress to preventing war and protecting an AI if it can suffer.
 - [Eight fictional dilemmas](https://vgolovnev.github.io/living-with-ai-charter/dilemmas.html): Try eight fictional AI dilemmas. Decide what to do about a disputed scholarship, private chats or the last copy of an AI. Change one fact and compare answers.
 - [Six open questions](https://vgolovnev.github.io/living-with-ai-charter/questions.html): Where do rights begin? Who can challenge an AI owner? When would an AI be someone rather than something? Explore six open questions.
