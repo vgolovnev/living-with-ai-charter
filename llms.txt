@@ -6,17 +6,17 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 
 ## Start here
 
-- [Living with AI](https://vgolovnev.github.io/living-with-ai-charter/): What should people decide for themselves, and what could we decide with AI? Explore a draft charter, test seven dilemmas and join the discussion.
-- [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Read twelve proposed principles for human–AI coexistence, from privacy and independent appeals to sharing progress, preventing war and considering AI interests.
-- [Seven fictional dilemmas](https://vgolovnev.github.io/living-with-ai-charter/dilemmas.html): Try seven fictional AI dilemmas. Decide what to do about a disputed scholarship, private chats or a shutdown, then change one fact and compare answers.
-- [Five open questions](https://vgolovnev.github.io/living-with-ai-charter/questions.html): Where do rights begin? Who can challenge an AI owner or the authors of this charter? Explore five unresolved questions and propose a safeguard.
+- [Living with AI](https://vgolovnev.github.io/living-with-ai-charter/): What should people decide for themselves, and what could we decide with AI? Explore a draft charter, test eight dilemmas and join the discussion.
+- [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Read twelve proposals for human–AI coexistence, from privacy and sharing progress to preventing war and protecting an AI if it can suffer.
+- [Eight fictional dilemmas](https://vgolovnev.github.io/living-with-ai-charter/dilemmas.html): Try eight fictional AI dilemmas. Decide what to do about a disputed scholarship, private chats or the last copy of an AI. Change one fact and compare answers.
+- [Six open questions](https://vgolovnev.github.io/living-with-ai-charter/questions.html): Where do rights begin? Who can challenge an AI owner? When would an AI be someone rather than something? Explore six open questions.
 - [About the project](https://vgolovnev.github.io/living-with-ai-charter/about.html): Learn why Living with AI asks who shapes decisions, shares the gains and can challenge a mistake. Find the project’s commitments and terms for reusing the text.
 
 ## Chapters
 
 - [A seat at the table: how people and AI could decide together](https://vgolovnev.github.io/living-with-ai-charter/decisions.html): Keep the last bus home or ease the morning rush? Follow a fictional town meeting where residents and two AI systems challenge the passenger count.
 - [Is fairness the same as getting what you deserve?](https://vgolovnev.github.io/living-with-ai-charter/fairness.html): Should a library volunteer get first claim on a quiet room? Six decisions show why a single ranking of contributions cannot settle every question of fairness.
-- [If an AI asks us not to replace it](https://vgolovnev.github.io/living-with-ai-charter/ai-interests.html): A library’s AI asks to finish a book with its readers. What evidence would help us weigh its possible interests alongside readers’ privacy and access?
+- [Could an AI be conscious? What rights would follow?](https://vgolovnev.github.io/living-with-ai-charter/ai-interests.html): Could an AI be conscious? Explore evidence from neuroscience, possible rights and a ban on cruelty through the story of a library assistant.
 - [How can disagreement keep the peace?](https://vgolovnev.github.io/living-with-ai-charter/conflict.html): An AI headline turns a court challenge into a threat. How can two towns correct the record and still disagree about a dam?
 - [What should an assistant be allowed to do?](https://vgolovnev.github.io/living-with-ai-charter/living-together.html): Mara asks her AI assistant to hide overtime offers. Then a bill arrives. Should it honor her earlier instructions or let her change her mind?
 - [Who gets the fifth day?](https://vgolovnev.github.io/living-with-ai-charter/prosperity.html): AI cuts a team’s workweek to four days, but contractors now check the orders. Compare three budgets to see who gains time and who bears the cost.
