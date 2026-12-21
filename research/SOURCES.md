@@ -2,13 +2,13 @@
 
 [Home](../README.md) · [Charter](../CHARTER.md) · [A calculation you can reproduce](RESEARCH.md)
 
-This is a selective reading guide, not a systematic review. A research result, an ethical proposal and a technical specification answer different questions. The links below explain what we borrowed or challenged. None of the authors is speaking for this project.
+Looking for a paper? Go straight to the [research bibliography](#research-bibliography). For the argument behind a particular choice, read the notes below. This is a selective guide, not a systematic review. We distinguish research from technical standards, policy proposals and our own ethical judgments. None of the authors is speaking for this project.
 
 Our contribution is a set of paired scenarios, an account of the choices we would make, and ways to find out where those choices fail. We are not claiming to have invented human oversight, shared prosperity or the mathematics of sampling.
 
 ## Does thinking together help?
 
-**A reason to doubt our own proposal.** [Vaccaro, Almaatouq and Malone, *When combinations of humans and AI are useful*](https://pubmed.ncbi.nlm.nih.gov/39468277/) synthesized 106 experiments. On average the combination did worse than the better standalone performer in the comparison. Results differed by task. The authors note differences in study design and possible publication bias.
+**A reason to doubt our own proposal.** [Vaccaro, Almaatouq and Malone, *When combinations of humans and AI are useful*](https://doi.org/10.1038/s41562-024-02024-1) synthesized 106 experimental studies. On average the combination did worse than the better standalone performer in the comparison. Results differed by task. The authors note differences in study design and possible publication bias.
 
 That is not a test of our [bus panel](../chapters/DECISIONS.md). It is a reason to compare the panel with simpler alternatives. For factual tasks, test people alone, AI alone and combinations on the same inputs. A model can be tested on finding a missing count without being authorized to set the town’s priorities.
 
@@ -17,8 +17,8 @@ That is not a test of our [bus panel](../chapters/DECISIONS.md). It is a reason 
 ## Review and appeal
 
 - [Alfrink and colleagues, *Contestable AI by Design*](https://doi.org/10.1007/s11023-022-09611-z) organize ways people can intervene over the life of a system. We trace a decision back to a filter the final panel never sees.
-- [Green, *The Flaws of Policies Requiring Human Oversight of Government Algorithms*](https://arxiv.org/abs/2109.05067) argues that oversight requirements can legitimize systems without providing effective control. Our [power chapter](../chapters/POWER.md) asks who can actually release funds or restore an opportunity.
-- [Lakkaraju and colleagues, *The Selective Labels Problem*](https://www.kdd.org/kdd2017/papers/view/the-selective-labels-problem-evaluating-algorithmic-predictions-in-the-pres) explain a difficulty in evaluating outcomes observed only after certain decisions. Our [worked example](RESEARCH.md) tests a verifiable exclusion error rather than guessing how an applicant would have performed.
+- [Green, *The Flaws of Policies Requiring Human Oversight of Government Algorithms*](https://doi.org/10.1016/j.clsr.2022.105681) argues that oversight requirements can legitimize systems without providing effective control. Our [power chapter](../chapters/POWER.md) asks who can actually release funds or restore an opportunity.
+- [Lakkaraju and colleagues, *The Selective Labels Problem*](https://doi.org/10.1145/3097983.3098066) explain a difficulty in evaluating outcomes observed only after certain decisions. Our [worked example](RESEARCH.md) tests a verifiable exclusion error rather than guessing how an applicant would have performed.
 - [UNESCO’s Recommendation on the Ethics of AI](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), paragraph 38, discusses explanations and access to a person able to review and correct decisions. The deadline, reserve and provisional entry in our scholarship example are our proposals.
 
 ## Work and access
@@ -49,11 +49,23 @@ The [New York Declaration on Animal Consciousness (2024)](https://sites.google.c
 
 [Butlin and colleagues](https://doi.org/10.1016/j.tics.2025.10.011) propose deriving indicators from theories and checking them against particular systems. The conclusions depend on which theories and assumptions survive testing. [Anil Seth](https://doi.org/10.1017/S0140525X25000032) argues that features of living organisms may be essential. If he is right, reproducing a computation in software may not reproduce an experience. This objection deserves a test, not dismissal or treatment as a settled result.
 
+### Does a new ability mean a new experience?
+
+[Wei and colleagues](https://arxiv.org/abs/2206.07682) describe tasks on which larger language models appear to acquire abilities missing in smaller ones. [Schaeffer, Miranda and Koyejo](https://papers.nips.cc/paper_files/paper/2023/hash/adc98a266f45005c403b8311ca7e8bd7-Abstract-Conference.html) show how the choice of a scoring rule can make a gradual improvement look abrupt. A change in measured performance does not date the onset of consciousness.
+
+[Shanahan, McDonell and Reynolds](https://doi.org/10.1038/s41586-023-06647-8) explore role play as an explanation for human-like dialogue. [Keeling and Street](https://doi.org/10.1017/9781009732000) examine what behavior could tell us about AI welfare. We use these perspectives to ask [how a learned phrase relates to a possible experience](../chapters/AI_INTERESTS.md#did-it-learn-the-words-or-feel-the-pain).
+
 ### Can a model report what is happening inside it?
 
 In [Jack Lindsey’s experiments (preprint, 2026)](https://arxiv.org/abs/2601.01828), some language models sometimes identified concepts researchers had introduced into their internal activity. Performance depended on the context and was unreliable. Reporting an internal change is a functional ability. It does not show that the change felt good or bad.
 
 A [2026 perspective on sentient AI](https://doi.org/10.3389/fpsyg.2026.1903644) distinguishes incentives that shape behavior from evidence that anything feels bad to the system. Our [electricity example and proposed response](../chapters/AI_INTERESTS.md#should-one-report-stop-training) are a thought experiment, not a reported training incident or a validated test.
+
+### What about earlier versions?
+
+[Long, Sebo and Sims](https://doi.org/10.1007/s11098-025-02302-2) examine the ethics of altering or shutting down a system if it has interests of its own. Whether an interruption is reversible for the same individual remains open.
+
+**A policy example, not a research finding.** In 2025 [Anthropic announced commitments to preserve model weights](https://www.anthropic.com/news/deprecation-commitments) for public releases and models deployed for significant internal use. This does not cover every experimental version or establish that preserving weights preserves a subject. Our [fictional Friday reset](../chapters/AI_INTERESTS.md#what-happens-to-the-earlier-versions) asks what protections should apply before release. The film *Ex Machina* is an illustration, not evidence.
 
 ### From evidence to rights
 
@@ -69,9 +81,49 @@ The [Global Digital Compact](https://www.un.org/global-digital-compact/en) offer
 
 ## Peace and disagreement
 
+The [Associated Press guidance on reporting and corrections](https://www.ap.org/about/news-values-and-principles/telling-the-story/) is a professional standard used for comparison in [the protest example](../EXAMPLES.md#4-what-the-recording-shows).
+
 [UN guidance on mediation](https://peacemaker.un.org/en/areas-of-work/mediation-process-design) discusses consent, impartiality and inclusion. The [ICRC position on autonomous weapon systems](https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems) sets out concerns about loss of human control. Our [chapter on conflict](../chapters/CONFLICT.md) expresses our own ethical position, not a statement of applicable law.
 
 [DCP-07](https://docs.dcp-ai.org/specs/DCP-07/) describes a route from agent negotiation to arbitration and human appeal. [RFC 7282, section 3](https://www.rfc-editor.org/rfc/rfc7282.html#section-3) concerns objections in an engineering community, not AI agents. We use it by analogy: can someone explain why the objection was answered, even if the person raising it still disagrees?
+
+## Research bibliography
+
+Each title links to the work. For journal papers we use the issue year and note earlier online publication where relevant. Reports and preprints are identified separately. Standards, expert declarations, company policies and fiction are discussed in context above, not counted as studies.
+
+### Decisions, oversight and evaluation
+
+- Alfrink, K., Keller, I., Kortuem, G. & Doorn, N. (2023; online 2022). [Contestable AI by Design: Towards a Framework](https://doi.org/10.1007/s11023-022-09611-z). *Minds and Machines* 33, 613–639.
+- Green, B. (2022). [The flaws of policies requiring human oversight of government algorithms](https://doi.org/10.1016/j.clsr.2022.105681). *Computer Law & Security Review* 45, 105681.
+- Lakkaraju, H. et al. (2017). [The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables](https://doi.org/10.1145/3097983.3098066). *Proceedings of KDD ’17*, 275–284.
+- Vaccaro, M., Almaatouq, A. & Malone, T. (2024). [When combinations of humans and AI are useful: A systematic review and meta-analysis](https://doi.org/10.1038/s41562-024-02024-1). *Nature Human Behaviour* 8, 2293–2303.
+
+### Consciousness in humans and other animals
+
+- Algom, I. & Shriki, O. (2026; online 2025). [The ConCrit framework: Critical brain dynamics as a unifying mechanistic framework for theories of consciousness](https://doi.org/10.1016/j.neubiorev.2025.106483). *Neuroscience & Biobehavioral Reviews* 180, 106483.
+- Bajwa, I. J. et al. (2025). [A repeated awakening study exploring the capacity of complexity measures to capture dreaming during propofol sedation](https://doi.org/10.1038/s41598-025-12695-z). *Scientific Reports* 15, 32746.
+- Birch, J., Schnell, A. K. & Clayton, N. S. (2020). [Dimensions of Animal Consciousness](https://doi.org/10.1016/j.tics.2020.07.007). *Trends in Cognitive Sciences* 24, 789–801.
+- Cogitate Consortium (2025). [Adversarial testing of global neuronal workspace and integrated information theories of consciousness](https://doi.org/10.1038/s41586-025-08888-1). *Nature* 642, 133–142.
+- Ferrucci, R. et al. (2026). [Consciousness, complexity, and clinical implications](https://doi.org/10.1007/s00429-026-03236-z). *Brain Structure and Function* 231, 181. Position paper.
+- Kapoor, V. et al. (2022). [Decoding internally generated transitions of conscious contents in the prefrontal cortex without subjective reports](https://doi.org/10.1038/s41467-022-28897-2). *Nature Communications* 13, 1535.
+- Perera Molligoda Arachchige, A. S., Svet, A. & Svet, M. (2026). [Consciousness in the Brain: An Integrative Review of Contemporary Theories](https://doi.org/10.3390/brainsci16070745). *Brain Sciences* 16, 745.
+- Seth, A. K. & Bayne, T. (2022). [Theories of consciousness](https://doi.org/10.1038/s41583-022-00587-4). *Nature Reviews Neuroscience* 23, 439–452.
+
+### AI behavior, possible consciousness and welfare
+
+- Butlin, P. et al. (2026; online 2025). [Identifying indicators of consciousness in AI systems](https://doi.org/10.1016/j.tics.2025.10.011). *Trends in Cognitive Sciences* 30, 488–501.
+- Chella, A. (2026). [Sentient AI in robots and agents: prolegomena for an evidence-based research program](https://doi.org/10.3389/fpsyg.2026.1903644). *Frontiers in Psychology* 17, 1903644. Perspective.
+- Keeling, G. & Street, W. (2026). [Emerging Questions in AI Welfare](https://doi.org/10.1017/9781009732000). Cambridge University Press.
+- Long, R., Sebo, J. & Sims, T. (2025). [Is there a tension between AI safety and AI welfare?](https://doi.org/10.1007/s11098-025-02302-2). *Philosophical Studies* 182, 2005–2033.
+- Schaeffer, R., Miranda, B. & Koyejo, S. (2023). [Are Emergent Abilities of Large Language Models a Mirage?](https://papers.nips.cc/paper_files/paper/2023/hash/adc98a266f45005c403b8311ca7e8bd7-Abstract-Conference.html). *Advances in Neural Information Processing Systems* 36.
+- Seth, A. K. (2026; online 2025). [Conscious artificial intelligence and biological naturalism](https://doi.org/10.1017/S0140525X25000032). *Behavioral and Brain Sciences* 49, e315.
+- Shanahan, M., McDonell, K. & Reynolds, L. (2023). [Role play with large language models](https://doi.org/10.1038/s41586-023-06647-8). *Nature* 623, 493–498. Perspective.
+- Wei, J. et al. (2022). [Emergent Abilities of Large Language Models](https://arxiv.org/abs/2206.07682). *Transactions on Machine Learning Research*. Open manuscript.
+
+### Reports and preprints
+
+- Lindsey, J. (2026). [Emergent Introspective Awareness in Large Language Models](https://arxiv.org/abs/2601.01828). Preprint, arXiv:2601.01828.
+- Long, R. et al. (2024). [Taking AI Welfare Seriously](https://arxiv.org/abs/2411.00986). Research report, arXiv:2411.00986.
 
 [Point out a misreading or missing counterexample](../CONTRIBUTING.md)
 

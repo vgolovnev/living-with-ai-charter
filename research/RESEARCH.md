@@ -81,12 +81,12 @@ Count eligible applicants restored in time, new wrongful exclusions, delays impo
 ## Where this fits
 
 - [Alfrink and colleagues, *Contestable AI by Design*](https://doi.org/10.1007/s11023-022-09611-z) examine how people can intervene throughout an AI system’s life. Here the overlooked point of intervention is the shortlist.
-- [Ben Green, *The Flaws of Policies Requiring Human Oversight of Government Algorithms*](https://arxiv.org/abs/2109.05067) questions whether assigning a person to supervise a system gives them the practical ability to do so. Here we vary the reviewer’s authority.
-- [Lakkaraju and colleagues, *The Selective Labels Problem*](https://www.kdd.org/kdd2017/papers/view/the-selective-labels-problem-evaluating-algorithmic-predictions-in-the-pres) discuss outcomes we observe only after particular decisions. The receipt example deliberately chooses a narrower error we can verify independently.
+- [Ben Green, *The Flaws of Policies Requiring Human Oversight of Government Algorithms*](https://doi.org/10.1016/j.clsr.2022.105681) questions whether assigning a person to supervise a system gives them the practical ability to do so. Here we vary the reviewer’s authority.
+- [Lakkaraju and colleagues, *The Selective Labels Problem*](https://doi.org/10.1145/3097983.3098066) discuss outcomes we observe only after particular decisions. The receipt example deliberately chooses a narrower error we can verify independently.
 
 We claim no new sampling method. Our contribution here is a small, reproducible comparison that separates **which files are visible**, **what a reviewer can detect** and **what a reviewer can repair**. The papers above did not test this example.
 
-[Propose a counterexample](../CONTRIBUTING.md) · [Try the original scholarship case](../EXAMPLES.md#was-the-scholarship-application-late)
+[Research bibliography](SOURCES.md#research-bibliography) · [Propose a counterexample](../CONTRIBUTING.md) · [Try the original scholarship case](../EXAMPLES.md#was-the-scholarship-application-late)
 
 <!--
 **ID:** LWAI-0004-EN

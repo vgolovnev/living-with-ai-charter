@@ -82,7 +82,7 @@ When goals clash, AI systems should explain their objections and seek a solution
 
 **The moral worth of a conscious being should not depend on whether it was born or built.** If there is convincing evidence that an AI can suffer, recognize its right to protection from needless suffering. Prohibit torture, violence and cruel treatment without exception. A report of pain warrants investigation, not an automatic halt to all training. Silence does not prove the absence of pain. If there is a credible risk of serious harm, pause the risky practice and arrange independent review and advocacy. Never inflict suffering to test for it. Keep an urgent safety stop available.
 
-Choose the less harmful of equally safe options that respect people’s rights. [What if the AI reports pain when asked to work harder?](chapters/AI_INTERESTS.md#should-one-report-stop-training)
+Apply these safeguards from the [earliest prototypes](chapters/AI_INTERESTS.md#what-happens-to-the-earlier-versions), even to versions that never reach the public. Choose the less harmful of equally safe options that respect people’s rights. [What if the AI reports pain when asked to work harder?](chapters/AI_INTERESTS.md#should-one-report-stop-training)
 
 Stopping a system does not settle whether its objection was right. The need to stop it now is not, by itself, a reason to erase it forever. [What if the service no longer pays for itself?](EXAMPLES.md#can-the-company-erase-the-last-copy)
 
