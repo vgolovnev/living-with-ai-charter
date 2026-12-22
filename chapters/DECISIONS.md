@@ -8,6 +8,8 @@ The town asks two AI systems and a group of residents to examine the timetable. 
 
 This is a fictional meeting. The quoted exchanges are written for the example, not transcripts or test results. Try making your own choice before reading the outcome.
 
+[See the decision in one picture](#the-bus-decision-at-a-glance) or follow the discussion below.
+
 ## Who should be at the table?
 
 Putting every choice to a committee would take power away from people as often as it gave them a voice. First ask who is entitled to decide, who will have to live with it, and which part of the work an AI is doing.
@@ -80,6 +82,10 @@ In this example there is no affordable accessible alternative after 22:00. A sec
 The board names who will carry out the decision and who can order a correction. A resident can challenge a missing fact by phone or in writing without using AI. In this story a separately appointed transit reviewer can require a new hearing before the timetable locks. They cannot invent a second driver or overrule the budget. If no such power exists, the town should not promise it.
 
 **Change one fact:** an accessible night shuttle already carries everyone on the route, including nonemployees, for the same fare and at the same hour. We would now add the morning trip after checking the shuttle’s capacity. The counts did not change. The consequences did.
+
+## The bus decision at a glance
+
+![Two AI checks and a driver’s objection lead to a new count: six ticket buyers plus eight pass holders. The board keeps the last bus for a month, checks missed connections and leaves the decision open to review.](../assets/decision-path.svg)
 
 ## How this panel could become a new ruling class
 

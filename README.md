@@ -46,6 +46,8 @@ Try applying one rule to [six decisions at a neighborhood library](chapters/FAIR
 
 The library draws names for a class at random. [Who never gets into the draw?](chapters/FAIRNESS.md#who-never-gets-into-the-draw) That is one way to test our [principle against discrimination](CHARTER.md#14-protect-equal-standing-and-prevent-discrimination).
 
+Prefer a picture? [Follow a festival lottery through a correction](chapters/MISTAKE.md#how-to-repair-the-draw). Then compare [how a driver and two AI systems corrected a different count](chapters/DECISIONS.md#the-bus-decision-at-a-glance).
+
 ### What do we owe each other?
 
 Now imagine the library replacing its AI reading assistant. One reader worries that the new system won’t work with their communication aid. Another wants their conversations erased. Then [the assistant asks to stay](chapters/AI_INTERESTS.md): “I want to finish the book with them.”

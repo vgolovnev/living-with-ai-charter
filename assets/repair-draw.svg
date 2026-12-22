@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 836" width="560" height="836" role="img" aria-labelledby="title desc">
+  <title id="title">How to repair the festival draw</title>
+  <desc id="desc">In one example, A and C come up with four blanks. Four of the six invited musicians are picked at random to fill the blanks. Here, 1, 3, 4 and 6 stay. The number of named tickets can be anywhere from zero to six.</desc>
+  <rect width="560" height="836" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">FESTIVAL   /   ONE POSSIBLE DRAW</text>
+    <text x="28" y="88" font-family="Georgia, serif" font-size="40">Six places on stage</text>
+    <path d="M30 110H530 M30 344H530 M30 494H530" stroke="#bbc9e2" stroke-width="1.5"/>
+    <g fill="#2048cf" font-size="20" font-weight="bold">
+      <text x="30" y="147">01</text>
+      <text x="30" y="383">02</text>
+      <text x="30" y="533">03</text>
+    </g>
+    <g font-size="25" font-weight="bold">
+      <text x="78" y="147">Mix 18 tickets</text>
+      <text x="78" y="383">Draw six without replacement</text>
+      <text x="78" y="533">Fill four blanks at random</text>
+    </g>
+    <text x="30" y="181">Six omitted names (A–F) and 12 blanks.</text>
+    <text x="30" y="416">Here, A and C win. Four tickets are blank.</text>
+    <text x="30" y="566">Pick four of the six invited musicians.</text>
+    <rect x="0" y="656" width="560" height="180" rx="18" fill="#0e1b34"/>
+    <path fill="#0e1b34" d="M0 656H560V678H0Z"/>
+    <text x="30" y="704" font-size="29" font-family="Georgia, serif" fill="white">The final lineup</text>
+    <text x="30" y="808" font-size="21" fill="#e1eaff">The number of new names can be 0 to 6.</text>
+    <g text-anchor="middle" font-size="23" font-weight="bold">
+    <g transform="translate(70 216)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">A</text>
+    </g>
+    <g transform="translate(154 216)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">B</text>
+    </g>
+    <g transform="translate(238 216)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">C</text>
+    </g>
+    <g transform="translate(322 216)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">D</text>
+    </g>
+    <g transform="translate(406 216)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">E</text>
+    </g>
+    <g transform="translate(490 216)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">F</text>
+    </g>
+    <g transform="translate(70 262)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(154 262)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(238 262)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(322 262)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(406 262)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(490 262)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(70 308)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(154 308)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(238 308)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(322 308)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(406 308)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(490 308)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(70 455)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">A</text>
+    </g>
+    <g transform="translate(154 455)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#2048cf"/>
+      <text y="8" fill="#fff">C</text>
+    </g>
+    <g transform="translate(238 455)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(322 455)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(406 455)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(490 455)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(70 608)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+      <text y="8" fill="#0e1b34">1</text>
+    </g>
+    <g transform="translate(154 608)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="none" stroke="#8594ae" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text y="8" fill="#65738e">2</text>
+      <path d="M-17 12L17 -12" stroke="#526481" stroke-width="2"/>
+    </g>
+    <g transform="translate(238 608)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+      <text y="8" fill="#0e1b34">3</text>
+    </g>
+    <g transform="translate(322 608)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+      <text y="8" fill="#0e1b34">4</text>
+    </g>
+    <g transform="translate(406 608)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="none" stroke="#8594ae" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text y="8" fill="#65738e">5</text>
+      <path d="M-17 12L17 -12" stroke="#526481" stroke-width="2"/>
+    </g>
+    <g transform="translate(490 608)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff" stroke="#617494" stroke-width="1.5"/>
+      <text y="8" fill="#0e1b34">6</text>
+    </g>
+    <g transform="translate(70 752)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#315bff"/>
+      <text y="8" fill="#fff">A</text>
+    </g>
+    <g transform="translate(154 752)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#315bff"/>
+      <text y="8" fill="#fff">C</text>
+    </g>
+    <g transform="translate(238 752)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff"/>
+      <text y="8" fill="#0e1b34">1</text>
+    </g>
+    <g transform="translate(322 752)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff"/>
+      <text y="8" fill="#0e1b34">3</text>
+    </g>
+    <g transform="translate(406 752)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff"/>
+      <text y="8" fill="#0e1b34">4</text>
+    </g>
+    <g transform="translate(490 752)">
+      <rect x="-33" y="-19" width="66" height="38" rx="6" fill="#fff"/>
+      <text y="8" fill="#0e1b34">6</text>
+    </g>
+    </g>
+  </g>
+</svg>

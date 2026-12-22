@@ -116,6 +116,8 @@ People who build and deploy a system owe those affected an explanation, a way to
 
 Those design goals do not establish that a system understands a duty or can bear blame. If evidence about its capacities changes, we should revisit what it can undertake and what protection we owe it. Basic protections for people cannot depend on settling that question first.
 
+When an error costs someone a fair chance, tell everyone affected in time to challenge the remedy. Restore the chance where possible, preserve the parts of the process that still deserve trust and repair the losses people incurred by relying on a promise. [What if six musicians already have invitations?](chapters/MISTAKE.md)
+
 ## When principles collide
 
 A factual claim calls for evidence. A conflict over benefits calls for negotiation. A claim that a basic right is at stake calls for a reasoned account of **whose protection is threatened, by what action, and what alternatives remain**. Calling a preference a right does not settle the dispute. A majority cannot make an abuse acceptable by outvoting the person harmed.
