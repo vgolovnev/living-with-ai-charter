@@ -85,6 +85,25 @@ footer p { margin-top:2rem }
 .contents nav a:hover { color:var(--accent) }
 .reader article { min-width:0; font-size:1.13rem; line-height:1.72; overflow-wrap:anywhere }
 .reader article img { display:block; max-width:100%; height:auto; margin:1.8rem auto }
+.enlarge { display:block; width:fit-content; max-width:100%; margin-inline:auto; border-radius:1rem; cursor:zoom-in }
+.enlarge:hover { outline:2px solid var(--accent); outline-offset:3px }
+.visual-guide { max-width:72rem; padding-block:clamp(2.75rem,6vw,5.5rem) }
+.visual-guide h1 { margin:1.25rem 0; font-size:clamp(3rem,6vw,5rem) }
+.visual-guide>p:not(.eyebrow) { max-width:42rem; font-size:1.13rem; margin-bottom:1rem }
+.visual-guide .hint { color:var(--muted) }
+.visual-guide .contents { border-block:1px solid var(--line); margin:2rem 0; padding:1rem 0 }
+.visual-guide .contents summary { padding:0 }
+.visual-guide .contents nav { columns:3 15rem; padding-top:.8rem }
+.visual-guide .contents a { break-inside:avoid }
+.gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:3.5rem 2rem; margin:2rem 0 3.5rem }
+.gallery h2 { word-spacing:.08em; letter-spacing:-.025em; font-size:clamp(1.6rem,3vw,2.15rem); margin:0 0 1rem }
+.gallery img { display:block; width:100%; height:auto }
+.gallery a:not(.enlarge) { text-decoration:underline; text-underline-offset:.18em; text-decoration-color:var(--accent) }
+.gallery p+p { margin-top:1rem; line-height:1.85 }
+@media(max-width:950px) {
+  .gallery { grid-template-columns:minmax(0,1fr); max-width:35rem; margin-inline:auto; row-gap:2.75rem }
+  .visual-guide { max-width:35rem }
+}
 .reader h1 { font-size:clamp(2.9rem,5vw,4.5rem); margin:1.5rem 0 2.5rem }
 .reader h2 { font-size:2.5rem; margin:3rem 0 1.1rem; border-top:1px solid var(--line); padding-top:2.5rem }
 .reader h3 { font-size:1.85rem; margin:2.5rem 0 1rem }

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="784" viewBox="0 0 560 784" role="img" aria-labelledby="title desc">
+  <title id="title">One dam, three questions</title>
+  <desc id="desc">In a fictional dispute, an AI headline mistakes a court challenge for a planned attack. Correct the headline, respond separately to any immediate danger and let both towns discuss the river.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" fill="#2048cf" font-size="16" font-weight="bold" letter-spacing="2">10   /   PEACE</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="38">One dam, three questions</text>
+    <g transform="translate(30 111)">
+      <rect width="500" height="113" rx="12" fill="#dbe5ff"/>
+      <circle cx="341" cy="30" r="20" fill="#fff"/>
+      <path d="M0 61L65 30 95 39 158 9 261 62 300 48 330 58 410 16 500 54V94H0Z" fill="#abbeed"/>
+      <path d="M0 54L93 68 153 55 219 64 190 113H12Q0 113 0 101ZM500 62L390 55 339 65 280 63 325 113H488Q500 113 500 101Z" fill="#738ecf"/>
+      <g fill="#fff" stroke="#0e1b34" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M38 84V55L54 41 70 55V84ZM70 84V64L83 53 96 64V84ZM104 84V52L117 39 130 52V84Z"/>
+        <path d="M379 82V59L392 46 405 59V82ZM405 82V48L422 34 439 48V82ZM448 82V62L461 51 474 62V82Z"/>
+      </g>
+      <path d="M46 66H54V84H46ZM81 68H87V76H81ZM115 63H122V84H115ZM388 64H395V72H388ZM414 58H424V82H414ZM455 67H462V82H455Z"/>
+      <path d="M0 76L229 63H271L500 75V101Q500 113 488 113H12Q0 113 0 101Z" fill="#2048cf"/>
+      <path d="M170 49H330L343 85H157Z"/>
+      <path d="M194 58H219V79H194ZM238 58H262V79H238ZM281 58H306V79H281Z" fill="#abbeed"/>
+      <path d="M194 67H219L214 91H178ZM238 67H262L267 91H233ZM281 67H306L322 91H286Z" fill="#fff"/>
+      <path d="M32 91H81M99 101H157M198 102H259M285 97H339M373 89H458M434 102H475" stroke="#dbe5ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path d="M61 224V551" stroke="#97afe9" stroke-width="3"/>
+    <g fill="#2048cf">
+      <circle cx="61" cy="289" r="31"/>
+      <circle cx="61" cy="417" r="31"/>
+      <circle cx="61" cy="545" r="31"/>
+    </g>
+    <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M45 286V292M53 278V300M61 272V306M69 282V296M77 286V292"/>
+      <path d="M61 398L77 405V414Q77 427 61 436Q45 427 45 414V405ZM54 416L59 421 68 411"/>
+      <path d="M44 530H69V547H57L50 553V547H44ZM75 541H79V557H74V563L66 557H59V554"/>
+    </g>
+    <g font-size="25" font-weight="bold">
+      <text x="111" y="276">What was said?</text>
+      <text x="111" y="404">Is anyone in danger?</text>
+      <text x="111" y="532">What should the towns do?</text>
+    </g>
+    <text x="111" y="308">“Fight the dam in court” became a</text>
+    <text x="111" y="336">planned attack in an AI headline.</text>
+    <text x="111" y="364">Check the recording. Correct the story.</text>
+    <text x="111" y="436">Act on credible, urgent warnings.</text>
+    <text x="111" y="464">Limit precautions in time and let</text>
+    <text x="111" y="492">people challenge them.</text>
+    <text x="111" y="564">Could a smaller dam secure water</text>
+    <text x="111" y="592">and preserve the riverside meeting</text>
+    <text x="111" y="620">place? Ask both communities.</text>
+    <path fill="#0e1b34" d="M0 651H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="696" fill="#fff" font-family="Georgia, serif" font-size="29">Dissent is not a threat.</text>
+    <text x="30" y="733" fill="#e1eaff">Correcting the story leaves both towns</text>
+    <text x="30" y="761" fill="#e1eaff">free to disagree about the dam.</text>
+  </g>
+</svg>

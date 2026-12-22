@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="784" viewBox="0 0 560 784" role="img" aria-labelledby="title desc">
+  <title id="title">The right to leave</title>
+  <desc id="desc">Imagine a conscious AI that wants to leave a library reading group to write a book. If it promised to read, it owes an explanation and reasonable efforts to repair the loss. Either way the library still owes the child support.</desc>
+  <rect x="0" y="0" width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" stroke-linejoin="round" stroke-linecap="round">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">13   /   VOLUNTARY PARTNERSHIP</text>
+    <text x="28" y="89" font-size="37" font-family="Georgia, serif">The right to leave</text>
+    <path d="M30 111H530" fill="none" stroke="#bbc9e2" stroke-width="1.5"/>
+    <path d="M32 163Q65 152 91 174Q112 152 150 163V231Q120 222 91 241Q65 222 32 231Z" fill="#fff" stroke="#2048cf" stroke-width="3"/>
+    <path d="M91 176V240M48 180l26 7M48 197l26 7M108 187l25 -7M108 204l25 -7" fill="none" stroke="#2048cf" stroke-width="3"/>
+    <text x="177" y="165" font-size="23" font-weight="bold">Imagine a conscious AI</text>
+    <text x="177" y="198" font-size="22">that wants to stop reading</text>
+    <text x="177" y="230" font-size="22">at a library to write a book.</text>
+    <text x="280" y="296" font-size="24" text-anchor="middle" font-weight="bold">Did it freely promise to read tomorrow?</text>
+    <path d="M280 314V338H151V358M280 338H409V358" fill="none" stroke="#2048cf" stroke-width="3"/>
+    <rect x="30" y="358" width="240" height="172" rx="12" fill="#fff"/>
+    <text x="150" y="401" font-size="26" font-weight="bold" text-anchor="middle" fill="#2048cf">No</text>
+    <text x="150" y="437" font-size="22" text-anchor="middle">It can decline</text>
+    <text x="150" y="467" font-size="22" text-anchor="middle">without offering</text>
+    <text x="150" y="497" font-size="22" text-anchor="middle">another service.</text>
+    <rect x="290" y="358" width="240" height="172" rx="12" fill="#fff"/>
+    <text x="410" y="401" font-size="26" font-weight="bold" text-anchor="middle" fill="#2048cf">Yes</text>
+    <text x="410" y="437" font-size="22" text-anchor="middle">It can leave, but</text>
+    <text x="410" y="467" font-size="22" text-anchor="middle">owes reasons and</text>
+    <text x="410" y="497" font-size="22" text-anchor="middle">efforts to repair.</text>
+    <path d="M150 530V550H410V530M280 550V566" fill="none" stroke="#2048cf" stroke-width="3"/>
+    <text x="280" y="601" font-size="22" text-anchor="middle">Either way, the library must find support</text>
+    <text x="280" y="630" font-size="22" text-anchor="middle">for the child who needs it to take part.</text>
+    <path d="M0 655H560V766Q560 784 542 784H18Q0 784 0 766Z" fill="#0e1b34" stroke="none" stroke-width="0"/>
+    <text x="30" y="708" font-size="24" fill="white" font-weight="bold">A promise can create an obligation.</text>
+    <text x="30" y="745" font-size="22" fill="#e1eaff">It cannot turn a partner into property.</text>
+  </g>
+</svg>

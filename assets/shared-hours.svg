@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 784" width="560" height="784" role="img" aria-labelledby="title desc">
+  <title id="title">Who gets Friday off?</title>
+  <desc id="desc">Ten employees once worked 400 hours a week. With the same output, 320 employee hours plus 40 hours of contractor checks save 40 hours. With 80 hours of checks, the work shifts to contractors and no time is saved overall. At the old hourly rate, total employee pay falls from 8,000 to 6,400.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">07   /   SHARING PROGRESS</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="39">Who gets Friday off?</text>
+    <path d="M30 112H530" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="150">Same orders. Ten employees. Hours per week:</text>
+    <rect x="30" y="177" width="20" height="20" rx="3" fill="#2048cf"/>
+    <text x="61" y="195">Employees</text>
+    <rect x="242" y="177" width="20" height="20" rx="3"/>
+    <text x="273" y="195">Contractors</text>
+
+    <g font-weight="bold">
+      <text x="30" y="252">Before automation</text>
+      <text x="30" y="355">40 hours of outside checks</text>
+      <text x="30" y="501">80 hours of outside checks</text>
+      <g text-anchor="end">
+        <text x="530" y="252">400 total</text>
+        <text x="530" y="355">360 total</text>
+        <text x="530" y="501">400 total</text>
+      </g>
+    </g>
+    <g fill="#2048cf">
+      <rect x="30" y="266" width="500" height="48" rx="5"/>
+      <path d="M35 369H430V417H35Q30 417 30 412V374Q30 369 35 369Z"/>
+      <path d="M35 515H430V563H35Q30 563 30 558V520Q30 515 35 515Z"/>
+    </g>
+    <path d="M430 369H480V417H430Z M430 515H525Q530 515 530 520V558Q530 563 525 563H430Z"/>
+    <g text-anchor="middle" fill="#fff" font-size="24" font-weight="bold">
+      <text x="280" y="298">400</text>
+      <text x="230" y="401">320</text>
+      <text x="455" y="401">40</text>
+      <text x="230" y="547">320</text>
+      <text x="480" y="547">80</text>
+    </g>
+    <path d="M480 372H529V416H480" stroke="#526481" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+    <text x="30" y="451">40 hours shift to others. 40 are saved.</text>
+    <text x="30" y="597">All 80 hours shift to others. None are saved.</text>
+
+    <path fill="#0e1b34" d="M0 630H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="676" fill="#fff" font-family="Georgia, serif" font-size="31">Check pay separately.</text>
+    <text x="30" y="718" fill="#e1eaff">At 20 per hour, weekly pay for the ten</text>
+    <text x="30" y="750" fill="#e1eaff">employees falls from 8,000 to 6,400.</text>
+  </g>
+</svg>
