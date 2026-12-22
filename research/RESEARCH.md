@@ -78,6 +78,38 @@ A harder test would give each strategy the **same total staff time**, including 
 
 Count eligible applicants restored in time, new wrongful exclusions, delays imposed on other applicants, and staff minutes. Report results separately for each route. If the mixed approach restores fewer opportunities at the same cost without reducing other harms, we should change it. No such comparison has been run here.
 
+## Check the festival draw
+
+In [The Price of a Mistake](../chapters/MISTAKE.md), six musicians miss a draw for six places. Fix the list of twelve who entered. Suppose the first draw is uniform and the organizers would make the same correction regardless of who won. We can check the probability of each possible final lineup **before either draw** using exact fractions in Python 3.
+
+Pick any particular lineup. If it includes two omitted musicians, we need their two names and four blanks. The first six invitees must have included the other four members of that lineup, and those four must then be picked to stay. The calculation below tests one lineup for each possible number of new names. Within each case the identities are interchangeable.
+
+```python
+from fractions import Fraction
+from math import comb
+
+total = comb(18, 6)
+lineups = 0
+withdrawals = Fraction(0)
+for k in range(7):  # newly included musicians
+    b = 6 - k      # blank tickets
+    # Probability of exactly one specified set of k names, plus b blanks.
+    tickets = Fraction(comb(12, b), total)
+    # First draw must contain the b specified invitees. Then keep exactly them.
+    include = Fraction(comb(12 - b, 6 - b), comb(12, 6))
+    keep = Fraction(1, comb(6, b))
+    assert tickets * include * keep == Fraction(1, total)
+    lineups += comb(6, k) * comb(12, b)
+    withdrawals += k * comb(6, k) * tickets
+
+assert lineups == total == 18564
+assert withdrawals == 2
+assert 6 * (1 - Fraction(6, 18)) == 4  # fresh draw
+print(lineups, withdrawals)
+```
+
+The output is **18564 2**: the number of distinct lineups, then the mean number of invitations withdrawn. Neither number tells us whose losses matter most. [Why comparing the two remedies is also an ethical question](SOURCES.md#repairing-a-draw).
+
 ## Where this fits
 
 - [Alfrink and colleagues, *Contestable AI by Design*](https://doi.org/10.1007/s11023-022-09611-z) examine how people can intervene throughout an AI system’s life. Here the overlooked point of intervention is the shortlist.

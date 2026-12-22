@@ -41,6 +41,14 @@ The [Universal Declaration of Human Rights](https://www.un.org/en/about-us/unive
 - [Lakkaraju and colleagues, *The Selective Labels Problem*](https://doi.org/10.1145/3097983.3098066) explain a difficulty in evaluating outcomes observed only after certain decisions. Our [worked example](RESEARCH.md) tests a verifiable exclusion error rather than guessing how an applicant would have performed.
 - [UNESCO’s Recommendation on the Ethics of AI](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), paragraph 38, discusses explanations and access to a person able to review and correct decisions. The deadline, reserve and provisional entry in our scholarship example are our proposals.
 
+## Repairing a draw
+
+**What can the numbers settle?** In [section 2 of his paper](https://doi.org/10.1145/3147.3165), Vitter describes Alan Waterman’s Algorithm R. It keeps a sample uniform as records arrive one at a time. [The Price of a Mistake](../chapters/MISTAKE.md) works through a related method with blank tickets. Our calculation covers both draws together: before either draw, every group of six has the same chance. Once the first winners are known, that is no longer true.
+
+**What must people be able to see?** [Peter Stone](https://doi.org/10.1177/0951629809103971) distinguishes fair treatment from a fair outcome and argues that people must be able to see how they were treated. That gives us a reason to explain the correction to everyone, including those who lost the first draw. The choice to withdraw as few offers as possible is ours.
+
+**What if someone turned down another show?** The [Ombudsman’s guidance on putting things right](https://www.ombudsman.org.uk/about-us/our-principles/principles-remedy/putting-things-right) asks public bodies to restore what they can for the complainant and, where appropriate, others harmed by the same mistake. We use it by analogy. Restoring a chance cannot bring back a lost performance. The guidance does not decide what this organizer owes.
+
 ## Work and access
 
 [OECD AI Principle 2.4](https://oecd.ai/en/dashboards/ai-principles/P13) addresses the transition for workers and distribution of benefits. It does not tell us whether to shorten a particular workweek. Our [three budgets](../chapters/PROSPERITY.md) are fictional and deliberately leave room for different bargains.
@@ -115,7 +123,7 @@ The [Associated Press guidance on reporting and corrections](https://www.ap.org/
 
 ## Research bibliography
 
-Each title links to the work. For journal papers we use the issue year and note earlier online publication where relevant. Reports and preprints are identified separately. Standards, expert declarations, company policies and fiction are discussed in context above, not counted as studies.
+Each title links to the work. For journal papers we use the issue year and note earlier online publication where relevant. Reports, preprints and institutional guidance are identified separately. Standards, expert declarations, company policies and fiction are discussed in context above, not counted as studies.
 
 ### Symbiosis and the ethics of cooperation
 
@@ -134,7 +142,9 @@ Each title links to the work. For journal papers we use the issue year and note 
 - Green, B. (2022). [The flaws of policies requiring human oversight of government algorithms](https://doi.org/10.1016/j.clsr.2022.105681). *Computer Law & Security Review* 45, 105681.
 - Lakkaraju, H. et al. (2017). [The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables](https://doi.org/10.1145/3097983.3098066). *Proceedings of KDD ’17*, 275–284.
 - Obermeyer, Z., Powers, B., Vogeli, C. & Mullainathan, S. (2019). [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342). *Science* 366, 447–453.
+- Stone, P. (2009). [Lotteries, Justice and Probability](https://doi.org/10.1177/0951629809103971). *Journal of Theoretical Politics* 21, 395–409.
 - Vaccaro, M., Almaatouq, A. & Malone, T. (2024). [When combinations of humans and AI are useful: A systematic review and meta-analysis](https://doi.org/10.1038/s41562-024-02024-1). *Nature Human Behaviour* 8, 2293–2303.
+- Vitter, J. S. (1985). [Random Sampling with a Reservoir](https://doi.org/10.1145/3147.3165). *ACM Transactions on Mathematical Software* 11, 37–57.
 
 ### Automation and the distribution of income
 
@@ -167,6 +177,10 @@ Each title links to the work. For journal papers we use the issue year and note 
 
 - Lindsey, J. (2026). [Emergent Introspective Awareness in Large Language Models](https://arxiv.org/abs/2601.01828). Preprint, arXiv:2601.01828.
 - Long, R. et al. (2024). [Taking AI Welfare Seriously](https://arxiv.org/abs/2411.00986). Research report, arXiv:2411.00986.
+
+### Institutional guidance
+
+- Parliamentary and Health Service Ombudsman (2009). [Principles for Remedy: Putting things right](https://www.ombudsman.org.uk/about-us/our-principles/principles-remedy/putting-things-right). Guidance for public bodies.
 
 [Point out a misreading or missing counterexample](../CONTRIBUTING.md)
 

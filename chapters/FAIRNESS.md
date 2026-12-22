@@ -27,6 +27,8 @@ The library draws names at random for an astronomy class. Every entry has the sa
 
 We would have the librarian test the original barrier without asking anyone to disclose a diagnosis. Offer an accessible route, reopen entry long enough to reach people who gave up, then hold the draw. If places have already been promised, fund an equivalent session while it can still help. Fixing the form for next year does nothing for a child who ages out this summer.
 
+What if there is no equivalent session? At [a festival with six places](MISTAKE.md), the organizers know exactly whose names were left out. Can they restore a fair chance without starting over?
+
 Look at where attempts fail, using the least personal information possible. Invite feedback outside the form itself. A gap can have more than one cause, and equal completion rates among those who got past the first screen would miss this child entirely. [Why the charter asks about discrimination](../research/SOURCES.md#work-and-access)
 
 ## Can we reward genuine kindness without rewarding the performance of it?
