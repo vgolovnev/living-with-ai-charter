@@ -1,14 +1,14 @@
 # Living with AI
 
-> An open English draft charter on human–AI coexistence. People affected by a decision should help shape it, share in its benefits and be able to challenge mistakes.
+> An open English draft charter on human–AI coexistence. Greater intelligence should expand the freedom of all, not the power of a few.
 
 The charter contains proposals, not law. Chapters and answers are interpretations. The cases and numerical exercise are fictional. Whether AI systems have interests of their own remains an open question.
 
 ## Start here
 
-- [Living with AI](https://vgolovnev.github.io/living-with-ai-charter/): What should people decide for themselves, and what could we decide with AI? Explore a draft charter, test eight dilemmas and join the discussion.
+- [Living with AI](https://vgolovnev.github.io/living-with-ai-charter/): Greater intelligence should expand the freedom of all, not the power of a few. Test a draft charter for human–AI coexistence with eight dilemmas.
 - [Why I started this project](https://vgolovnev.github.io/living-with-ai-charter/preface.html): A personal note on writing Living with AI together with ChatGPT, why it is worth asking difficult questions now and how to help shape the charter.
-- [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Read thirteen proposals for human–AI coexistence, from privacy and sharing progress to preventing war and protecting a conscious AI’s freedom to choose.
+- [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Fourteen proposals for living with AI: prevent discrimination, share the benefits of automation and protect the freedom of people and any future conscious AI.
 - [Eight fictional dilemmas](https://vgolovnev.github.io/living-with-ai-charter/dilemmas.html): Try eight fictional AI dilemmas. Decide what to do about a disputed scholarship, private chats or the last copy of an AI. Change one fact and compare answers.
 - [Seven open questions](https://vgolovnev.github.io/living-with-ai-charter/questions.html): When would an AI be someone rather than something? Who could give people and AI a fair hearing? Explore seven open questions.
 - [About the project](https://vgolovnev.github.io/living-with-ai-charter/about.html): Learn why Living with AI asks who shapes decisions, shares the gains and can challenge a mistake. Find the project’s commitments and terms for reusing the text.
@@ -18,7 +18,7 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 - [Human–AI symbiosis](https://vgolovnev.github.io/living-with-ai-charter/symbiosis.html): Imagine a conscious AI that wants to leave its library job to write a book. What would make human–AI symbiosis a voluntary partnership?
 - [Can human–AI symbiosis make the world more just?](https://vgolovnev.github.io/living-with-ai-charter/justice.html): One translator returns an overpayment. Another keeps it. Could AI make honesty less costly? Explore fair hearings and responsibility for people and AI.
 - [A seat at the table: how people and AI could decide together](https://vgolovnev.github.io/living-with-ai-charter/decisions.html): Keep the last bus home or ease the morning rush? Follow a fictional town meeting where residents and two AI systems challenge the passenger count.
-- [Is fairness the same as getting what you deserve?](https://vgolovnev.github.io/living-with-ai-charter/fairness.html): Should a library volunteer get first claim on a quiet room? Six decisions show why a single ranking of contributions cannot settle every question of fairness.
+- [Is fairness the same as getting what you deserve?](https://vgolovnev.github.io/living-with-ai-charter/fairness.html): Every entry in the lottery has an equal chance, but a child cannot enter. Explore discrimination, access and six decisions about fairness at a library.
 - [Could an AI be conscious? What rights would follow?](https://vgolovnev.github.io/living-with-ai-charter/ai-interests.html): Could an AI be conscious? Explore evidence from neuroscience, possible rights and a ban on cruelty through the story of a library assistant.
 - [How can disagreement keep the peace?](https://vgolovnev.github.io/living-with-ai-charter/conflict.html): An AI headline turns a court challenge into a threat. How can two towns correct the record and still disagree about a dam?
 - [What should an assistant be allowed to do?](https://vgolovnev.github.io/living-with-ai-charter/living-together.html): Mara asks her AI assistant to hide overtime offers. Then a bill arrives. Should it honor her earlier instructions or let her change her mind?
@@ -26,7 +26,7 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 - [What would you do with a year of discovery?](https://vgolovnev.github.io/living-with-ai-charter/science.html): One grant could help students explore graphs by sound or test an AI finding about vision loss. Which project should get the year?
 - [Who gets to ask the next question?](https://vgolovnev.github.io/living-with-ai-charter/world.html): An AI tutor could help children speak their grandparents’ language. Who can give permission to use private family recordings across a national border?
 - [Which river did we save?](https://vgolovnev.github.io/living-with-ai-charter/planet.html): A crane chick survives in a restored marsh. A nearby stream runs dry. How should a community weigh the benefits of AI against the water used to cool its servers?
-- [What would a good future feel like on an ordinary Tuesday?](https://vgolovnev.github.io/living-with-ai-charter/futures.html): What choices would people keep if jobs grew scarce, one AI teacher became indispensable or a year of change arrived in a week? Explore three fictional futures.
+- [What would a good future feel like on an ordinary Tuesday?](https://vgolovnev.github.io/living-with-ai-charter/futures.html): A bakery produces enough bread but most residents cannot afford it. Explore work, ownership and freedom in an economy of abundance made possible by AI.
 - [Who really made the decision?](https://vgolovnev.github.io/living-with-ai-charter/power.html): A time zone error keeps a scholarship application off the shortlist. Who can reverse an automated rejection before the judges choose the winners?
 
 ## Research and participation
