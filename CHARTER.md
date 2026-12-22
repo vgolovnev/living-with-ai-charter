@@ -18,6 +18,8 @@ Now suppose one company can cut off the school, cancel the family’s income and
 
 These are proposals for discussion. A principle describes what we think should happen. It is not evidence that anyone can make it happen.
 
+[Explore the fourteen principles in pictures](VISUALS.md)
+
 ## I. A life of your own
 
 ### 1. Keep a real choice

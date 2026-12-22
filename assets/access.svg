@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="784" viewBox="0 0 560 784" role="img" aria-labelledby="title desc">
+  <title id="title">Who gets into the draw?</title>
+  <desc id="desc">A child who uses a speech device cannot pass the voice check for an astronomy class. A text option gives the child a way into the same lottery. Reopen entry for people who gave up before drawing names.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" fill="#2048cf" font-size="16" font-weight="bold" letter-spacing="2">14   /   EQUAL STANDING</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="38">Who gets into the draw?</text>
+    <g transform="translate(30 112)">
+      <rect width="500" height="120" rx="12" fill="#0e1b34"/>
+      <text x="22" y="49" fill="#fff" font-size="26" font-weight="bold">Astronomy class</text>
+      <text x="22" y="84" fill="#e1eaff">Limited places.</text>
+      <path d="M389 42L413 40 435 63 467 31" fill="none" stroke="#6c91fe" stroke-width="1.8"/>
+      <g fill="#fff">
+        <circle cx="389" cy="42" r="3.5"/><circle cx="413" cy="40" r="3.5"/><circle cx="435" cy="63" r="3.5"/>
+        <circle cx="465" cy="94" r="2.5"/><circle cx="264" cy="68" r="2.5"/><circle cx="307" cy="27" r="2"/>
+        <path d="M467 17L470 28 481 31 470 34 467 45 464 34 453 31 464 28ZM266 22L268 29 275 31 268 33 266 40 264 33 257 31 264 29Z"/>
+      </g>
+      <path d="M332 73L306 112M332 73V112M332 73L358 112" stroke="#dbe5ff" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <g transform="rotate(-25 332 65)" stroke="#0e1b34" stroke-width="2">
+        <rect x="272" y="60" width="37" height="12" fill="#dbe5ff"/>
+        <rect x="296" y="53" width="47" height="26" fill="#7296f8"/>
+        <rect x="329" y="48" width="53" height="36" fill="#fff"/>
+        <rect x="374" y="44" width="12" height="44" rx="3" fill="#7296f8"/>
+      </g>
+    </g>
+    <text x="30" y="273" font-weight="bold" font-size="24">Only one way to apply</text>
+    <text x="30" y="306">A child who uses a speech device</text>
+    <text x="30" y="334">can’t pass the voice check.</text>
+    <g stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="30" y="356" width="230" height="60" rx="10" fill="#fff" stroke="#6483c3"/>
+      <path d="M47 382V390M54 374V398M61 369V403M68 376V396M75 382V390" stroke="#2048cf"/>
+      <path d="M260 386H305" fill="none" stroke="#48576e" stroke-dasharray="6 7"/>
+      <circle cx="330" cy="386" r="20" fill="#0e1b34"/>
+      <path d="M323 379L337 393M323 393L337 379" stroke="#fff"/>
+    </g>
+    <text x="88" y="394">Say the code</text>
+    <text x="367" y="394" font-weight="bold">No entry</text>
+    <path d="M30 441H530" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="480" font-size="24" font-weight="bold">Add a text option</text>
+    <g fill="#fff" stroke="#2048cf" stroke-width="2.5">
+      <rect x="30" y="501" width="230" height="56" rx="10"/>
+      <rect x="30" y="577" width="230" height="56" rx="10"/>
+    </g>
+    <g stroke="#2048cf" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-linejoin="round">
+      <path d="M47 525V533M54 517V541M61 512V546M68 519V539M75 525V533"/>
+      <rect x="45" y="593" width="32" height="24" rx="3"/>
+      <path d="M51 599H52M57 599H58M63 599H64M69 599H70M51 605H52M57 605H58M63 605H64M69 605H70M55 611H67"/>
+      <path d="M261 529H280Q296 529 296 545V589Q296 605 280 605H261M296 567H330M321 558L330 567 321 576"/>
+    </g>
+    <text x="88" y="537">Say the code</text>
+    <text x="88" y="613">Type the code</text>
+    <rect x="343" y="513" width="187" height="108" rx="12" fill="#2048cf"/>
+    <text x="436" y="560" text-anchor="middle" fill="#fff" font-size="24" font-weight="bold">One shared</text>
+    <text x="436" y="591" text-anchor="middle" fill="#fff" font-size="24" font-weight="bold">draw</text>
+    <path fill="#0e1b34" d="M0 660H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="703" fill="#fff" font-family="Georgia, serif" font-size="28">A fair chance, not a guaranteed seat.</text>
+    <text x="30" y="737" fill="#e1eaff">Reopen entry for those who gave up.</text>
+    <text x="30" y="764" fill="#e1eaff">Then draw names at random.</text>
+  </g>
+</svg>

@@ -24,6 +24,8 @@ Give the two groups of writers room to produce different versions of the same sc
 
 This choice has a cost. Some turns of phrase may survive only in the restricted interviews. Paid sessions may reach fewer children than a tutor would. If the center could deliver a useful tutor this year using only the new recordings, we would welcome it. Control over the material matters more here than the nationality of the team.
 
+![One speaker wants to share an interview. Her grandson objects to sharing his story. Keep the disputed recording private and invite new lessons.](../assets/private-story.svg)
+
 ## A share of the world’s research time
 
 Why should the valley have to wait five years? Suppose ten countries agree to share computing time, translation services and the expertise of several research centers. They have enough capacity for twelve large projects this year. They could choose the twelve expected to reach the most people. Under that rule, a small language might never get a turn.
@@ -49,6 +51,8 @@ The moment to prepare for that demand is before the first project starts. Spread
 One global center could avoid expensive duplication. It would also give whoever controlled it a single point from which to impose the same answer everywhere. We would pay for some duplication and test whether a second center could actually continue the work.
 
 If the biggest contributor leaves, half the capacity may still disappear. Some projects will slow down. **Could the valley keep making its program without surrendering its archive?** If the answer is no, the partnership has promised more independence than it can deliver.
+
+![If a backer withdraws half the computing time, a backup center needs equipment, local knowledge and permission to continue without private recordings.](../assets/keep-options.svg)
 
 ## Leave the next generation a choice
 

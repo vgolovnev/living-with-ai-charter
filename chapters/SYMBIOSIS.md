@@ -44,6 +44,8 @@ Consider tomorrow’s first meeting of the new season. The library asks the AI t
 
 **Change one fact.** The AI had freely promised to read tomorrow. It still declines. The library still owes the child a way to take part. Now the AI also owes the group an explanation and a reasonable effort to put things right. A broken promise cannot turn into ownership of the one who made it.
 
+![A hypothetical conscious AI may leave the reading group. A freely made promise calls for explanation and repair. The library still owes the child support.](../assets/partnership.svg)
+
 ## What could we build together?
 
 Imagine the book does get written. The AI brings it back to the library with the last page blank. The children invent three endings. The author likes the saddest one. The readers want to print all three.

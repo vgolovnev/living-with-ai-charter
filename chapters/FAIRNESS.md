@@ -31,6 +31,8 @@ What if there is no equivalent session? At [a festival with six places](MISTAKE.
 
 Look at where attempts fail, using the least personal information possible. Invite feedback outside the form itself. A gap can have more than one cause, and equal completion rates among those who got past the first screen would miss this child entirely. [Why the charter asks about discrimination](../research/SOURCES.md#work-and-access)
 
+![A voice check blocks a child who uses a speech device. Offer an accessible way to enter and reopen applications before drawing names.](../assets/access.svg)
+
 ## Can we reward genuine kindness without rewarding the performance of it?
 
 Suppose one volunteer returns an envelope of cash to its owner and tells nobody. Another records the return, gains an audience and starts a successful collection for the library. The first may have acted out of habit, the second out of conviction. Neither the recording nor its absence tells us.

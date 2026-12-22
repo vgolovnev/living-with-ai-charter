@@ -73,6 +73,8 @@ Calling it lazy assumes a motive. Calling it a lie assumes an intention to decei
 
 Set a date for review and state what would allow the step to resume: for example, independent confirmation that the complaint followed a scripted cue and no other credible warning remains, or a redesign that removes the risk. A deadline triggers review, not automatic permission. A claim of missing or fabricated evidence calls for an audit, not a verdict about consciousness. [What can a model report about itself?](../research/SOURCES.md#can-a-model-report-what-is-happening-inside-it)
 
+![Check even a first report. Pause a risky step if serious harm is credible. With convincing evidence of a capacity to suffer, prohibit cruelty. Never inflict pain as a test.](../assets/ai-welfare.svg)
+
 ## A decision for the library
 
 We would first make sure every reader has a working way to participate. Ask permission for any transfer of personal material; respect the request to erase private conversations. If the skill can be kept safely without those records, compare the costs of a short transition with the loss to readers. Offer the group a way to finish the book with a person.

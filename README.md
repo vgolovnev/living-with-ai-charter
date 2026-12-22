@@ -2,7 +2,7 @@
 
 *A [draft charter for human–AI coexistence](CHARTER.md)* · [Read on the website](https://vgolovnev.github.io/living-with-ai-charter/)
 
-[Why I started this project](PREFACE.md) · A personal preface
+[Why I started this project](PREFACE.md) · [The charter in pictures](VISUALS.md)
 
 **Greater intelligence should expand the freedom of all, not the power of a few.**
 

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="784" viewBox="0 0 560 784" role="img" aria-labelledby="title desc">
+  <title id="title">Can Mara change her mind?</title>
+  <desc id="desc">Mara sets a filter to hide overtime. An urgent bill arrives. A simple filter can be lifted now. A deliberate 24-hour delay can stand if there is still a direct way to see the urgent offer.</desc>
+  <rect x="0" y="0" width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" stroke-linejoin="round" stroke-linecap="round">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">01   /   A REAL CHOICE</text>
+    <text x="28" y="89" font-size="35" font-family="Georgia, serif">Can Mara change her mind?</text>
+    <path d="M30 111H530" fill="none" stroke="#bbc9e2" stroke-width="1.5"/>
+    <rect x="30" y="132" width="500" height="116" rx="13" fill="#fff"/>
+    <path d="M50 158H122V215H50Z" fill="#edf2ff" stroke="#0e1b34" stroke-width="3"/>
+    <path d="M51 161L86 188L121 161" fill="none" stroke="#0e1b34" stroke-width="3"/>
+    <circle cx="119" cy="159" r="11" fill="#2048cf"/>
+    <text x="147" y="175" font-size="24" font-weight="bold">Overtime offer · 1 hour left</text>
+    <text x="147" y="212" font-size="22" fill="#48576e">Mara’s filter hides it.</text>
+    <text x="30" y="295" font-size="27" font-weight="bold">What did she choose?</text>
+    <path d="M54 339V573" fill="none" stroke="#8fa8ea" stroke-width="3"/>
+    <circle cx="54" cy="345" r="16" fill="#2048cf"/>
+    <text x="54" y="352" font-size="20" text-anchor="middle" fill="white" font-weight="bold">1</text>
+    <text x="90" y="353" font-size="23" font-weight="bold">A filter she can undo</text>
+    <text x="90" y="391" font-size="22" fill="#2048cf">Show this offer. Ask about tomorrow.</text>
+    <circle cx="54" cy="461" r="16" fill="#2048cf"/>
+    <text x="54" y="468" font-size="20" text-anchor="middle" fill="white" font-weight="bold">2</text>
+    <text x="90" y="469" font-size="23" font-weight="bold">A 24-hour delay on lifting the filter</text>
+    <text x="90" y="507" font-size="22" fill="#2048cf">Keep the delay. Show the direct inbox.</text>
+    <circle cx="54" cy="577" r="16" fill="#2048cf"/>
+    <text x="54" y="584" font-size="20" text-anchor="middle" fill="white" font-weight="bold">3</text>
+    <text x="90" y="585" font-size="23" font-weight="bold">The same delay, but no other inbox</text>
+    <text x="90" y="623" font-size="22" fill="#2048cf">Let her see the offer immediately.</text>
+    <path d="M0 655H560V766Q560 784 542 784H18Q0 784 0 766Z" fill="#0e1b34" stroke="none" stroke-width="0"/>
+    <text x="30" y="708" font-size="24" fill="white" font-weight="bold">A filter can help someone keep a plan.</text>
+    <text x="30" y="745" font-size="22" fill="#e1eaff">It shouldn’t give a provider the only key.</text>
+  </g>
+</svg>
