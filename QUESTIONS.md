@@ -14,6 +14,8 @@ Each can name something important. The words “I have a right” cannot give ev
 
 **Try this:** in [the three budgets](chapters/PROSPERITY.md), does keeping a particular job, a particular income or reliable access to essentials matter most? Name a case in which your ordering would change.
 
+Even above that minimum, [one child might lose a last chance while many others face a delay](chapters/INDIVIDUAL.md). Who gets to say those losses are comparable? How could someone without a persuasive advocate challenge the comparison in time?
+
 Now [follow a loaf of bread](chapters/FUTURES.md#who-owns-the-machines). What can the town fairly ask of the family that owns the ovens? Would you accept the same deal if it required a conscious AI to work against its will?
 
 ## 2. Independence from an owner

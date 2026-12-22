@@ -103,6 +103,8 @@ Try leaving a short account that a person on the losing side could correct. Here
 
 For a private matter, share the relevant reasons with those affected without making their circumstances public. For a public budget, the reasons for spending it belong in public. A record can help someone object. It must never become the price of being heard.
 
+Before accepting a choice between two routes, ask each participant separately: **which constraint could be a habit?** In [the planetarium puzzle](INDIVIDUAL.md#what-if-the-choice-is-in-the-timetable), the answer is hiding in a timetable. Check each proposal against the original limits. If it needs new funding or permission, say so.
+
 ## When to skip the panel
 
 A wrong departure time on a poster needs a correction, not a hearing. A person choosing their own route needs advice only if they want it. A panel earns its cost when there is a consequential shared choice, disputed evidence and genuine room to change the outcome.
