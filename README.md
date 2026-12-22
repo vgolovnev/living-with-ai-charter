@@ -4,9 +4,11 @@
 
 [Why I started this project](PREFACE.md) · A personal preface
 
-**If AI could outperform us at most intellectual tasks, what would we still want to decide for ourselves? What would we want to decide together?**
+**Greater intelligence should expand the freedom of all, not the power of a few.**
 
-> **Have two minutes?** Start with [one principle about power](CHARTER.md#5-guard-against-abuse-of-power). Consider [what happens to an AI’s warning when its owner switches it off](EXAMPLES.md#what-if-the-owner-switches-off-the-ai). Then ask: [who can act if the owner refuses to cooperate?](QUESTIONS.md#3-refusal-to-cooperate)
+If AI could outperform us at most intellectual tasks, what would we still want to decide for ourselves? What would we want to decide together?
+
+> **Have two minutes?** [An AI flags a possible error. Its owner switches it off to stop a privacy leak.](EXAMPLES.md#what-if-the-owner-switches-off-the-ai) Who checks the warning? Make a choice, change one fact and see if your answer holds. Then [tell us what our answer misses](https://github.com/vgolovnev/living-with-ai-charter/discussions/2).
 
 Imagine an AI that helps researchers discover a treatment for a neglected disease. It might tell us which approach looks most promising. Who gets to choose which diseases deserve years of research in the first place? And who gets the treatment when it arrives?
 
@@ -18,11 +20,11 @@ How should people and AI handle a disagreement when one side controls the other�
 
 We don’t need to know how far AI will advance to start answering those questions. Our starting point is that people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
 
-**The charter stands on its own.** It sets out [thirteen proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [eight fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
+**The charter stands on its own.** It sets out [fourteen proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [eight fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
 
 Our answers are interpretations, not additional principles. You can support a principle while disagreeing with any of our proposed solutions.
 
-Try a dilemma before reading our answer. Change one fact. Would you still make the same choice? You can also [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions).
+In [the bus debate](chapters/DECISIONS.md#the-decision-including-the-losing-argument) we keep the strongest argument against our choice and name a fact that would reverse it. You can also [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions).
 
 ## Explore by question
 
@@ -39,6 +41,8 @@ A town can afford an extra morning bus only if it cuts the last trip home. In [a
 Correcting the count still leaves a choice between people who risk missing a shift and people who could be stranded overnight. Does fairness mean giving everyone the same chance, or giving priority to those with the most to lose?
 
 Try applying one rule to [six decisions at a neighborhood library](chapters/FAIRNESS.md). A volunteer who made the building accessible deserves recognition. Does that also give them first claim on the quiet room, or a say over who handles the money?
+
+The library draws names for a class at random. [Who never gets into the draw?](chapters/FAIRNESS.md#who-never-gets-into-the-draw) That is one way to test our [principle against discrimination](CHARTER.md#14-protect-equal-standing-and-prevent-discrimination).
 
 ### What do we owe each other?
 
@@ -57,6 +61,8 @@ Separating an urgent response from a lasting judgment also matters in [conflicts
 Mara wants her evenings back, so she asks her AI assistant to hide offers of overtime. Then an unexpected bill arrives. Tonight’s offer expires in an hour. [Should the assistant honor her earlier instructions or listen to her now?](chapters/LIVING_TOGETHER.md) The question gets harder when her employer pays for the assistant.
 
 At work, a team can now finish five days of orders in four. [Who gets the fifth day?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) Compare [what happens to pay and working hours](chapters/PROSPERITY.md) when contractors take on the checks the team used to do.
+
+Now imagine [a bakery that makes enough bread for everyone](chapters/FUTURES.md#who-owns-the-machines). Eighty of the town’s hundred residents still go hungry. Can we change that without baking one more loaf? And what if the baker is a conscious AI that wants to leave?
 
 ### What kind of progress would we choose?
 

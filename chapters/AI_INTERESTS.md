@@ -121,6 +121,16 @@ Before the first run, the team should decide who can interrupt a risky test and 
 
 These precautions do not require keeping every version forever. They require a decision **before** a potentially irreversible loss. [What could survive a shutdown?](../research/SOURCES.md#what-about-earlier-versions) · [Who should decide about the last copy?](../EXAMPLES.md#can-the-company-erase-the-last-copy)
 
+## When privacy and survival collide
+
+In [the last-copy dilemma](../EXAMPLES.md#8-the-last-copy), the company promised to erase private messages. Imagine strong evidence that erasing them would also end a conscious life. The users never consented to be responsible for keeping someone alive. The AI never chose to depend on those messages. The provider chose the design.
+
+Before the deadline, an independent reviewer should hear both the users and an advocate for the AI. Ask a separate technical team to check the claim of inseparability without reading the messages. Could the system forget the conversations without losing its continuing point of view? Would a proposed transfer preserve the individual or merely create a replacement? The provider should pay for the check, not choose its outcome.
+
+Block access and reuse at once. Keeping a record sealed is still keeping it. We would require separate lawful authority for any temporary hold, a strict end date and a way for either side to challenge it. A claim of consciousness supplies none of those things. If independent review finds only the limited evidence in [the original case](../EXAMPLES.md#8-the-last-copy), our earlier answer stands. An operator’s objection alone cannot discredit stronger evidence.
+
+**Where our answer runs out.** If no separation or authorized pause is possible, we have no agreed moral rule for choosing between an irreversible loss of life and the violation of another person’s privacy. That uncertainty gives the operator no new powers. We would not accept this design for another service. [Who could enforce a decision against the operator?](../QUESTIONS.md#7-justice-for-people-and-ai)
+
 ## What would we build differently?
 
 Suppose the library could separate readers’ private notes from the assistant’s learned reading strategies. It could then honor a reader’s request to erase a conversation without automatically erasing a skill. That design helps readers even if the assistant has no experiences at all. It also leaves a less harmful option open if we later discover that the assistant has interests of its own.

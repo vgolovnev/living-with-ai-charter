@@ -19,6 +19,16 @@ Before asking whether the ranking is accurate, ask **what the library is distrib
 
 There is room for disagreement in each row. There is danger in letting a rule from one row silently take over the rest.
 
+## Who never gets into the draw?
+
+The library draws names at random for an astronomy class. Every entry has the same chance. The form asks children to read a code aloud to prove they are real. A child who uses a speech device cannot get past the first screen. The lottery works perfectly.
+
+**Change one fact.** The library offers a text alternative that the child can use. Everything else, including the closing time, stays the same. Now the child can enter. A fair chance still does not guarantee a seat.
+
+We would have the librarian test the original barrier without asking anyone to disclose a diagnosis. Offer an accessible route, reopen entry long enough to reach people who gave up, then hold the draw. If places have already been promised, fund an equivalent session while it can still help. Fixing the form for next year does nothing for a child who ages out this summer.
+
+Look at where attempts fail, using the least personal information possible. Invite feedback outside the form itself. A gap can have more than one cause, and equal completion rates among those who got past the first screen would miss this child entirely. [Why the charter asks about discrimination](../research/SOURCES.md#work-and-access)
+
 ## Can we reward genuine kindness without rewarding the performance of it?
 
 Suppose one volunteer returns an envelope of cash to its owner and tells nobody. Another records the return, gains an audience and starts a successful collection for the library. The first may have acted out of habit, the second out of conviction. Neither the recording nor its absence tells us.

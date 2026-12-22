@@ -14,6 +14,8 @@ Each can name something important. The words “I have a right” cannot give ev
 
 **Try this:** in [the three budgets](chapters/PROSPERITY.md), does keeping a particular job, a particular income or reliable access to essentials matter most? Name a case in which your ordering would change.
 
+Now [follow a loaf of bread](chapters/FUTURES.md#who-owns-the-machines). What can the town fairly ask of the family that owns the ovens? Would you accept the same deal if it required a conscious AI to work against its will?
+
 ## 2. Independence from an owner
 
 **How independent can an AI be from an owner who can switch it off?**
@@ -63,6 +65,8 @@ That question may hide several different decisions. We might have good reason to
 Suppose two systems have the same internal organization and history. One has a voice interface. The other can only communicate through a map display. Would you protect the one that can plead for its life in your language but not the other? What evidence could change your answer without rewarding the better performance?
 
 **Try this:** in [the energy-saving case](chapters/AI_INTERESTS.md#should-one-report-stop-training), what evidence would make you pause training? What would let you resume it? In [the last-copy case](EXAMPLES.md#can-the-company-erase-the-last-copy), if the AI has a right to continued existence, who owes it the resources, and for how long?
+
+What if those resources include [someone else’s private memories](chapters/AI_INTERESTS.md#when-privacy-and-survival-collide)? Whose decision could you accept even if you disagreed with the outcome?
 
 ## 7. Justice for people and AI
 

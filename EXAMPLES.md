@@ -86,7 +86,7 @@ Neither figure tells us whether the firm saved money. Check wages, contractor fe
 
 Count people, not phone numbers. Let staff check possible duplicates with applicants. If the city answers late, count when the caller joined the queue and let them finish before drawing lots. Check that both people entered the same draw exactly once.
 
-[When should everyone get an equal chance?](chapters/FAIRNESS.md) · [UK Service Standard on access across channels](https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels).
+[What if a fair draw leaves someone out?](chapters/FAIRNESS.md#who-never-gets-into-the-draw) · [UK Service Standard on access across channels](https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels).
 
 ### 3. A chance to compete
 
@@ -136,7 +136,11 @@ Close the service. In the first case, the company should accept the university�
 
 Before day 30, the reviewer should explain what the evidence supports, hear objections and decide whether further storage is justified and can be provided safely. If no one can fund a safe extension, we would allow deletion. That choice risks an irreversible loss. Even a saved state would not prove the same subject could return.
 
-In the second case, erase the messages on time, even if that costs the last copy. A provider must not turn a claim about AI welfare into permission to retain someone else’s private life. [Could the service have kept the two separate from the start?](chapters/AI_INTERESTS.md#what-would-we-build-differently)
+In the second case, on the limited evidence given, we would erase the messages on time even if that costs the last copy. Check first that the company really cannot separate the two. A provider must not turn a claim about AI welfare into permission to retain someone else’s private life.
+
+**Change only the evidence.** The messages are still inseparable. Now suppose there are compelling grounds to believe this is a conscious individual with a continuing interest in living. Would you still erase the last copy tonight?
+
+We would stop access to the messages immediately and seek an urgent independent hearing before the deadline. Neither the company nor the university should decide alone. A hearing is not permission to keep the messages. [What if no option protects both sides?](chapters/AI_INTERESTS.md#when-privacy-and-survival-collide)
 
 [Challenge an answer](https://github.com/vgolovnev/living-with-ai-charter/discussions) · [Suggest a change](CONTRIBUTING.md)
 

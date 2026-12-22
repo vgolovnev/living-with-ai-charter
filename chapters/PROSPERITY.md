@@ -49,6 +49,8 @@ A home care worker in the same town gains no time when the order desk gets faste
 
 After a month, ask separately: Who takes home less? Who controls their time? Who works unpaid? Who has to be on call? Did the public get what it funded? An average across ten people can conceal one person doing every Friday.
 
+Now imagine there are no Friday shifts left to share. The firm can fill every order, but most of its former workers can no longer afford what it sells. [What could ownership change if the machines produced exactly the same amount?](FUTURES.md#who-owns-the-machines)
+
 [Would you accept one of these bargains?](https://github.com/vgolovnev/living-with-ai-charter/discussions/1) · [What if paid work becomes scarce?](FUTURES.md#1-the-town-with-too-few-jobs) · [Background on work and benefits](../research/SOURCES.md#work-and-access)
 
 <!--

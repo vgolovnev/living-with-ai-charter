@@ -40,7 +40,9 @@ Here is one arrangement we would try in that imagined future. Before making a se
 
 Who pays when the transition ends? Electricity, equipment and water have other uses. A right to leave cannot mean an unlimited claim on a particular person’s resources. Nor should this single employer decide whether the departing being can continue to exist. We would put competing claims before an independent body, including the [people who bear the environmental cost](PLANET.md). We have no settled answer about a fair minimum or whether a transfer would preserve the same individual.
 
-**Change one fact.** The AI freely promised to finish this term. A reader has no other way to take part tomorrow. The reader has a genuine claim on the library. Ask the AI what handover it is willing to offer. The library must find and fund accessible cover, even if it has to postpone a new program. A broken promise may call for repair. It cannot turn into ownership of the one who made it.
+Consider tomorrow’s first meeting of the new season. The library asks the AI to read. The AI never promised to do so and declines. One child cannot take part without support. The library must find and pay for a replacement who can work with the child, even if it has to postpone a new program.
+
+**Change one fact.** The AI had freely promised to read tomorrow. It still declines. The library still owes the child a way to take part. Now the AI also owes the group an explanation and a reasonable effort to put things right. A broken promise cannot turn into ownership of the one who made it.
 
 ## What could we build together?
 
