@@ -16,6 +16,8 @@ No peace agreement can tell us whether that headline is true. A recording might.
 
 If the headline is corrected and the towns still disagree, the correction worked. Its purpose was to restore their ability to argue about the actual decision.
 
+![An AI headline misreads a court challenge as a threat. Correct the claim, check actual risks separately and let the towns debate the dam.](../assets/peace.svg)
+
 ## What an AI mediator can and cannot offer
 
 A system can translate arguments, locate a changed term between two drafts or notice that both proposals assume access to the same scarce resource. A useful exercise is to ask it to write each side’s strongest objection, then let that side reject the summary. An elegant compromise between two misrepresented positions is worthless.
@@ -39,6 +41,8 @@ Two research agents want the same telescope. One needs two more seconds to finis
 Before a conflict, researchers can agree on a rule for repeatable and unique observations. During the conflict, each system can state its deadline, what would be lost, the uncertainty in its estimate and whether recovery is possible. If both jobs fit, do both. If they do not, use the agreed priority and record who lost time. [Change the forecast by four seconds](../EXAMPLES.md#who-gets-the-telescope) and the sequence reverses.
 
 What if both observations are unique? If no human can arrive in time, the observatory needs a previously authorized fallback, such as a fair draw between genuinely equal claims. A research scheduling rule is not a rule for deciding whose rights matter. Never let the faster agent acquire authority merely by acting first.
+
+![With five seconds of light left, both observations fit in 2.5 seconds. With one second left, capture the flash first and retake the asteroid photo later.](../assets/two-clocks.svg)
 
 ## Stop the harm, keep the objection
 

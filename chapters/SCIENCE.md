@@ -52,6 +52,8 @@ For the medical project, success could mean that another group can understand wh
 
 That is the future we want: more people able to enjoy the fruits of discovery, and more people able to make discoveries themselves.
 
+![An illustrative star brightness graph has three evenly spaced dips. Nia wants to explore the values by sound and find the pattern herself.](../assets/discovery.svg)
+
 The World Health Organization’s [*Ethics and governance of artificial intelligence for health*](https://www.who.int/publications/i/item/9789240029200) offers background on who should benefit from AI in health and how to protect people’s interests. The town, grant and choices above are ours.
 
 [What else could future generations lose while we wait?](PLANET.md)

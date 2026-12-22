@@ -21,6 +21,8 @@ The team frees up 80 person-hours a week in either version, eight per employee i
 
 Suppose a contractor would otherwise have spent Friday waiting for a job. Now suppose they had to cancel another paid shift at an hour’s notice. The table is identical. Their judgment about the deal might reverse.
 
+![When employees work 320 instead of 400 hours and contractors work 40 or 80, the total saving is 40 or zero. Weekly pay can still fall.](../assets/shared-hours.svg)
+
 ## Put a price on the promise
 
 Here is one fictional budget, in the same currency throughout. Assume old pay was 20 per hour, contractors receive 25 per hour, the AI service costs 400 per week, and all other costs and revenue stay fixed.

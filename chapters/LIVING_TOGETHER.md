@@ -16,6 +16,8 @@ Instant cancellation now defeats the tool she chose. Enforcing the delay costs h
 
 The strongest objection is that a readily available workaround weakens a commitment device. That is a real cost. We would accept it rather than let a provider become the gatekeeper of someone’s livelihood. Would you draw the same line for a shopping app?
 
+![Mara can undo her filter. If she deliberately set a delay, keep the original inbox open. Never let the filter block her only route to an urgent offer.](../assets/real-choice.svg)
+
 ## Who gave the instruction?
 
 Now suppose the employer paid for the assistant and silently configured it to hide higher-paying shifts at a neighboring branch. It explains its choices by saying Mara values family time. The recommendation sounds personal. The instruction was never hers.
@@ -37,6 +39,8 @@ Consider three requests about the same trip:
 | “Book my usual trip each Friday.” | Repeat the booking within agreed limits and issue a receipt. | Accepting a new destination, a higher limit or a material change in terms. |
 
 Making someone approve every trivial step can make an assistant unusable, especially for a person who relies on it for access. The better question is which changes would expose them to a cost, disclosure or commitment they never accepted. Make those boundaries visible and easy to revise.
+
+![Finding a train, holding a refundable seat until noon and booking every Friday require separate permissions that the traveler can change.](../assets/delegation.svg)
 
 ## Can an assistant say no?
 

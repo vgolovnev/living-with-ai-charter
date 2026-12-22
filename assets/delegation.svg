@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 784" width="560" height="784" role="img" aria-labelledby="title desc">
+  <title id="title">One trip, three permissions</title>
+  <desc id="desc">Asking an AI to find a train does not authorize a purchase. A refundable hold has a price limit and expires at noon. A recurring Friday booking is a separate instruction. The traveler can check, change or withdraw each permission.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">02   /   DELEGATION</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="38">One trip, three permissions</text>
+
+    <g aria-hidden="true">
+      <circle cx="454" cy="153" r="45" fill="#fff"/>
+      <path d="M30 178H82L138 135L191 171L234 138L298 180L391 136L444 171L493 148L530 176V194H30Z" fill="#cfddff"/>
+      <path d="M30 164L74 151L141 181L253 154L327 175L364 159L404 172L448 158L530 177V194H30Z" fill="#afc4f7"/>
+      <g fill="#0e1b34">
+        <circle cx="100" cy="186" r="9"/>
+        <circle cx="124" cy="186" r="9"/>
+        <circle cx="320" cy="186" r="9"/>
+        <circle cx="344" cy="186" r="9"/>
+      </g>
+      <path d="M64 134H298Q332 134 352 147L394 172Q410 186 389 186H64Z" fill="#2048cf"/>
+      <path d="M64 148H266V167H64ZM305 148H353L385 167H323Z" fill="#fff"/>
+      <path d="M89 146V170M119 146V170M149 146V170M179 146V170M209 146V170M239 146V170" stroke="#2048cf" stroke-width="6"/>
+      <path d="M64 176H397M281 184V153Q281 148 286 148H292Q297 148 297 153V184" fill="none" stroke="#edf2ff" stroke-width="2"/>
+      <path d="M33 141H76M52 154H93M30 171H76" stroke="#2048cf" stroke-width="4" stroke-linecap="round"/>
+      <path d="M30 195H530M30 202H530" stroke="#0e1b34" stroke-width="2"/>
+    </g>
+
+    <path d="M101 347H530M101 478H530" stroke="#bbc9e2" stroke-width="1.5"/>
+    <g stroke="#2048cf" fill="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <circle cx="57" cy="258" r="26"/>
+      <circle cx="54" cy="255" r="10"/>
+      <path d="M62 263L71 272"/>
+      <circle cx="57" cy="389" r="26"/>
+      <circle cx="57" cy="389" r="15"/>
+      <path d="M57 379V389L64 393"/>
+      <circle cx="57" cy="520" r="26"/>
+      <path d="M43 517Q48 504 60 508Q66 510 70 515H60M70 515V505M71 523Q66 536 54 532Q48 530 44 525H54M44 525V535" fill="none"/>
+    </g>
+    <g font-size="25" font-weight="bold">
+      <text x="100" y="259">“Find a route.”</text>
+      <text x="100" y="390">“Hold a seat until noon.”</text>
+      <text x="100" y="521">“Book my usual trip each Friday.”</text>
+    </g>
+    <text x="101" y="294">Compare trains. Show any gaps in</text>
+    <text x="101" y="323">the search. Leave the choice to me.</text>
+    <text x="101" y="425">Hold a refundable seat within my</text>
+    <text x="101" y="454">price limit. Ask before extending it.</text>
+    <text x="101" y="556">Stick to my terms. Send a receipt.</text>
+    <text x="101" y="585">New destination? Ask me first.</text>
+
+    <path fill="#0e1b34" d="M0 620H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="668" fill="#fff" font-size="26" font-weight="bold">A search is not a booking.</text>
+    <text x="30" y="711" fill="#e1eaff">I should be able to check, change or</text>
+    <text x="30" y="742" fill="#e1eaff">withdraw each permission.</text>
+  </g>
+</svg>

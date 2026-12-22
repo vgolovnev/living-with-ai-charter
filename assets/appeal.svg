@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 784" width="560" height="784" role="img" aria-labelledby="title desc">
+  <title id="title">Who ruled you out?</title>
+  <desc id="desc">In a fictional scholarship competition, a filter sends 1,000 of 10,000 applications to the judges. One of the other 9,000 was marked late because the filter ignored the time zone. An independent reviewer should be able to restore the student’s chance before selection.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">05   /   ACCOUNTABILITY</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="38">Who ruled you out?</text>
+    <path d="M30 112H530" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="152" font-size="24" font-weight="bold">10,000 scholarship applications</text>
+    <g aria-hidden="true">
+      <path d="M35 176H60L72 188V223H35Z" fill="#2048cf"/>
+      <path d="M59 176V189H72M43 199H64M43 208H61" fill="none" stroke="#fff" stroke-width="2.5"/>
+      <g fill="#fff" stroke="#7689b2" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M86 176H111L123 188V223H86ZM111 176V188H123"/>
+        <path d="M137 176H162L174 188V223H137ZM162 176V188H174"/>
+        <path d="M188 176H213L225 188V223H188ZM213 176V188H225"/>
+        <path d="M239 176H264L276 188V223H239ZM264 176V188H276"/>
+        <path d="M290 176H315L327 188V223H290ZM315 176V188H327"/>
+        <path d="M341 176H366L378 188V223H341ZM366 176V188H378"/>
+        <path d="M392 176H417L429 188V223H392ZM417 176V188H429"/>
+        <path d="M443 176H468L480 188V223H443ZM468 176V188H480"/>
+        <path d="M494 176H519L531 188V223H494ZM519 176V188H531"/>
+      </g>
+      <path d="M54 232V247H80V261" fill="none" stroke="#2048cf" stroke-width="2"/>
+      <path d="M87 232V242H530V232M308 242V261" fill="none" stroke="#7689b2" stroke-width="2"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="80" y="296" font-size="32" font-weight="bold" fill="#2048cf">1,000</text>
+      <text x="80" y="325" fill="#2048cf">seen</text>
+      <text x="308" y="296" font-size="32" font-weight="bold">9,000</text>
+      <text x="308" y="325">never reach the judges</text>
+    </g>
+
+    <rect x="30" y="352" width="500" height="242" rx="12" fill="#fff"/>
+    <g text-anchor="middle">
+      <text x="280" y="390" font-size="23" font-weight="bold">One receipt reads 12:30 UTC+1.</text>
+      <text x="280" y="423">The filter drops the “+1” and flags it late.</text>
+      <g fill="none" stroke-width="3" aria-hidden="true">
+        <path d="M108 492H452" stroke="#b2bfd9"/>
+        <path d="M280 471V515" stroke="#0e1b34"/>
+        <path d="M108 492H278" stroke="#2048cf"/>
+        <path d="M443 483L461 501M443 501L461 483" stroke="#0e1b34"/>
+        <circle cx="108" cy="492" r="8" fill="#2048cf" stroke="#2048cf"/>
+      </g>
+      <g font-size="23" font-weight="bold">
+        <text x="108" y="466" fill="#2048cf">11:30 UTC</text>
+        <text x="280" y="466">12:00 UTC</text>
+        <text x="452" y="466">12:30 UTC</text>
+      </g>
+      <text x="108" y="541" fill="#2048cf">Actual time</text>
+      <text x="280" y="541">Deadline</text>
+      <text x="452" y="541">Filter error</text>
+      <text x="280" y="578" font-weight="bold" fill="#2048cf">Submitted 30 minutes early.</text>
+    </g>
+    <path fill="#0e1b34" d="M0 620H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="668" fill="#fff" font-size="25" font-weight="bold">The receipt proves timing, not merit.</text>
+    <text x="30" y="711" fill="#e1eaff">An independent reviewer must be able to</text>
+    <text x="30" y="742" fill="#e1eaff">restore eligibility before selection.</text>
+  </g>
+</svg>

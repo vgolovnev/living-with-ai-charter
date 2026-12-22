@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 784" width="560" height="784" role="img" aria-labelledby="title desc">
+  <title id="title">Two valleys, one water bill</title>
+  <desc id="desc">In a fictional case a crane chick survives in Reed Valley while water used to cool computers in Stone Valley leaves fish in isolated pools for twelve days. If one forecast takes one unit of water, two at half a unit each still take one unit a day.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="22">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">09   /   THE LIVING WORLD</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="38">Two valleys, one water bill</text>
+    <path d="M30 112H530" stroke="#bbc9e2" stroke-width="1.5"/>
+
+    <g transform="translate(30 137)">
+      <rect width="240" height="143" rx="12" fill="#ccdbfc"/>
+      <circle cx="48" cy="36" r="20" fill="#fff"/>
+      <path d="M0 77Q48 36 108 74T240 59V109H0Z" fill="#93b2ef"/>
+      <path d="M0 100Q67 91 121 100T240 88V131Q240 143 228 143H12Q0 143 0 131Z" fill="#2048cf"/>
+      <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
+        <path d="M25 114H58 M78 123H128 M141 114H169 M170 132H218 M46 133H67"/>
+      </g>
+      <g stroke="#0e1b34" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M85 80L81 111 M101 82L112 96L98 110"/>
+        <path d="M44 76Q73 49 106 63C126 69 108 34 131 23Q150 15 152 32L143 34C119 34 144 78 111 88Q86 95 65 80L42 82Z" fill="#fff"/>
+        <path d="M53 74Q85 58 104 73Q89 87 53 74Z" fill="#0e1b34"/>
+        <path d="M151 29L182 38L149 35Z" fill="#0e1b34"/>
+        <path d="M148 96L146 106 M158 96L160 106 M128 85Q141 96 154 84Q162 72 168 83L179 86L166 88Q163 101 144 99Z" fill="#fff"/>
+        <path d="M204 124L203 87 M215 122L224 73 M209 112L193 97"/>
+        <path d="M203 86V74 M224 76L227 64" stroke-width="6"/>
+      </g>
+      <circle cx="143" cy="28" r="2.5"/>
+    </g>
+
+    <g transform="translate(290 137)">
+      <rect width="240" height="143" rx="12" fill="#dce5f9"/>
+      <path d="M8 18L43 29L62 14L96 20 M43 29L41 53 M199 55L214 37L206 11 M214 37L234 39 M10 105L22 95L51 123L42 137 M51 123L67 120 M106 119L133 111L151 128L186 120 M133 111L136 96" stroke="#859abc" stroke-width="2.5" fill="none"/>
+      <path d="M86 41C66 52 57 43 37 58S43 116 92 108S152 80 146 67S111 28 86 41Z M144 22C128 44 186 59 194 31S158 3 144 22Z M179 66C137 90 189 121 215 103S214 49 179 66Z" fill="#2048cf"/>
+      <path d="M46 72Q76 45 102 71L119 59V85L102 75Q78 100 46 72Z M216 86Q201 71 185 84L177 77V95L185 88Q201 102 216 86Z" fill="#fff"/>
+      <circle cx="62" cy="71" r="3"/>
+      <circle cx="207" cy="85" r="2"/>
+      <path d="M62 96H85 M164 35H178 M183 76H197" stroke="#fff" stroke-linecap="round" stroke-width="2.5"/>
+    </g>
+    <g font-weight="bold" font-size="24">
+      <text x="30" y="315">Reed Valley</text>
+      <text x="290" y="315">Stone Valley</text>
+    </g>
+    <text x="30" y="345">A crane chick</text>
+    <text x="30" y="373">survives in the marsh.</text>
+    <text x="290" y="345">Fish are trapped in</text>
+    <text x="290" y="373">pools for 12 days.</text>
+
+    <rect x="30" y="399" width="500" height="207" rx="12" fill="#fff"/>
+    <text x="50" y="433" font-weight="bold" font-size="17" fill="#48576e" letter-spacing="1.2">DAILY WATER FOR COOLING</text>
+    <path d="M50 518H510" stroke="#ced7e6" stroke-width="1.5"/>
+    <g font-size="22">
+      <text x="50" y="486">1 forecast</text>
+      <text x="50" y="565">2 forecasts</text>
+    </g>
+    <g fill="#2048cf">
+      <path d="M234 452C231 462 215 473 215 485A19 19 0 0 0 253 485C253 473 237 462 234 452Z"/>
+      <path d="M199 531C196 541 180 552 180 564A19 19 0 0 0 218 564C218 552 202 541 199 531Z M269 531C266 541 250 552 250 564A19 19 0 0 0 288 564C288 552 272 541 269 531Z" fill="#d9e5ff"/>
+      <path d="M199 531C196 541 180 552 180 564A19 19 0 0 0 199 583Z M269 531C266 541 250 552 250 564A19 19 0 0 0 269 583Z"/>
+    </g>
+    <g text-anchor="middle" font-size="24">
+      <text x="234" y="565">+</text>
+      <text x="331" y="486">=</text>
+      <text x="331" y="565">=</text>
+      <text x="440" y="486" font-weight="bold">1 unit</text>
+      <text x="440" y="565" font-weight="bold">1 unit</text>
+    </g>
+    <path fill="#0e1b34" d="M0 630H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="675" fill="#fff" font-family="Georgia, serif" font-size="30">Half the water per forecast.</text>
+    <text x="30" y="716" fill="#e1eaff">Double the forecasts. No water saved.</text>
+    <text x="30" y="749" fill="#e1eaff">Give both valleys a say before renewing.</text>
+  </g>
+</svg>

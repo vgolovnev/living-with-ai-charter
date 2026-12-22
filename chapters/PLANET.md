@@ -32,6 +32,8 @@ There are two cheaper alternatives. Reed Valley can buy occasional forecasts tha
 
 **Which offer would you take? What would you want to know about the fish before answering?**
 
+![A crane chick survives, but fish are trapped for twelve days in another valley. Two forecasts at half the cooling water each still use as much as one.](../assets/water-budget.svg)
+
 ## Who gets a hearing?
 
 We would give both valleys a say before either signs. A contract between a buyer and a seller cannot settle what a third party owes them. People in Stone Valley should be able to challenge water estimates without having to buy access to the company’s model. If the company withholds the figures, its claim that the new service is harmless remains unverified.

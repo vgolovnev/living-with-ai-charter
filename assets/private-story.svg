@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="784" viewBox="0 0 560 784" role="img" aria-labelledby="title desc">
+  <title id="title">Whose story is it?</title>
+  <desc id="desc">One speaker wants a private interview used to build a language tutor. Her grandson objects because the story is also his. Keep the disputed recording out and let other speakers make new lessons.</desc>
+  <rect x="0" y="0" width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" stroke-linejoin="round" stroke-linecap="round">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">03   /   PRIVATE LIFE</text>
+    <text x="28" y="89" font-size="37" font-family="Georgia, serif">Whose story is it?</text>
+    <path d="M30 111H530" fill="none" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="153" font-size="24" font-weight="bold">One interview. Two people in the story.</text>
+    <rect x="30" y="180" width="500" height="104" rx="14" fill="#0e1b34"/>
+    <path d="M60 227v10" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M70 221v22" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M80 208v48" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M90 218v28" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M100 203v58" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M110 213v38" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M120 226v12" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M130 224v16" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M140 218v28" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M150 204v56" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M160 196v72" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M170 211v42" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M180 216v32" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M190 224v16" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M200 223v18" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M210 221v22" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M220 225v14" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M230 227v10" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M240 217v30" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M250 208v48" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M260 211v42" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M270 223v18" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M280 225v14" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M290 214v36" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M300 197v70" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M310 208v48" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M320 218v28" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M330 224v16" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M340 222v20" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M350 210v44" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M360 212v40" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M370 225v14" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M380 221v22" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M390 213v38" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M400 197v70" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M410 202v60" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M420 210v44" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M430 216v32" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M440 210v44" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M450 222v20" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M460 224v16" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M470 218v28" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M480 223v18" fill="none" stroke="#90b1ff" stroke-width="5"/>
+    <path d="M490 227v10" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M500 225v14" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M280 284V307H150V328M280 307H410V328" fill="none" stroke="#2048cf" stroke-width="2.5"/>
+    <rect x="30" y="328" width="240" height="136" rx="12" fill="#fff"/>
+    <text x="150" y="369" font-size="23" font-weight="bold" text-anchor="middle">Grandmother</text>
+    <text x="150" y="407" font-size="22" text-anchor="middle">Wants to share</text>
+    <text x="150" y="435" font-size="22" text-anchor="middle">the recording.</text>
+    <rect x="290" y="328" width="240" height="136" rx="12" fill="#fff"/>
+    <text x="410" y="369" font-size="23" font-weight="bold" text-anchor="middle">Grandson</text>
+    <text x="410" y="407" font-size="22" text-anchor="middle">Wants his story</text>
+    <text x="410" y="435" font-size="22" text-anchor="middle">kept private.</text>
+    <text x="30" y="517" font-size="25" font-weight="bold">What can the language tutor use?</text>
+    <path d="M37 549L53 565M37 565L53 549" fill="none" stroke="#0e1b34" stroke-width="3"/>
+    <text x="72" y="565" font-size="22">Leave the disputed interview out.</text>
+    <path d="M35 604L43 612L58 593" fill="none" stroke="#2048cf" stroke-width="4"/>
+    <text x="72" y="612" font-size="22" fill="#2048cf">Invite new recordings for teaching.</text>
+    <path d="M0 655H560V766Q560 784 542 784H18Q0 784 0 766Z" fill="#0e1b34" stroke="none" stroke-width="0"/>
+    <text x="30" y="708" font-size="24" fill="white" font-weight="bold">A voice can be yours alone.</text>
+    <text x="30" y="745" font-size="22" fill="#e1eaff">A story can belong to more than one person.</text>
+  </g>
+</svg>

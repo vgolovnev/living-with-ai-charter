@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="784" viewBox="0 0 560 784" role="img" aria-labelledby="title desc">
+  <title id="title">If a partner walks away</title>
+  <desc id="desc">In a language project one country supplies half the computing capacity. A backup must be able to continue approved work without copying private interviews. The loss of half the capacity could still mean delays.</desc>
+  <rect x="0" y="0" width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" stroke-linejoin="round" stroke-linecap="round">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">06   /   KEEP ALTERNATIVES ALIVE</text>
+    <text x="28" y="89" font-size="35" font-family="Georgia, serif">If a partner walks away</text>
+    <path d="M30 111H530" fill="none" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="153" font-size="22">Computing time if the biggest backer leaves:</text>
+    <rect x="30" y="182" width="46" height="70" rx="6" fill="#fff"/>
+    <path d="M43 207l20 20m0 -20l-20 20" fill="none" stroke="#48576e" stroke-width="3"/>
+    <rect x="80" y="182" width="46" height="70" rx="6" fill="#fff"/>
+    <path d="M93 207l20 20m0 -20l-20 20" fill="none" stroke="#48576e" stroke-width="3"/>
+    <rect x="130" y="182" width="46" height="70" rx="6" fill="#fff"/>
+    <path d="M143 207l20 20m0 -20l-20 20" fill="none" stroke="#48576e" stroke-width="3"/>
+    <rect x="180" y="182" width="46" height="70" rx="6" fill="#fff"/>
+    <path d="M193 207l20 20m0 -20l-20 20" fill="none" stroke="#48576e" stroke-width="3"/>
+    <rect x="230" y="182" width="46" height="70" rx="6" fill="#fff"/>
+    <path d="M243 207l20 20m0 -20l-20 20" fill="none" stroke="#48576e" stroke-width="3"/>
+    <rect x="280" y="182" width="46" height="70" rx="6" fill="#2048cf"/>
+    <circle cx="303" cy="217" r="6" fill="#fff"/>
+    <rect x="330" y="182" width="46" height="70" rx="6" fill="#2048cf"/>
+    <circle cx="353" cy="217" r="6" fill="#fff"/>
+    <rect x="380" y="182" width="46" height="70" rx="6" fill="#2048cf"/>
+    <circle cx="403" cy="217" r="6" fill="#fff"/>
+    <rect x="430" y="182" width="46" height="70" rx="6" fill="#2048cf"/>
+    <circle cx="453" cy="217" r="6" fill="#fff"/>
+    <rect x="480" y="182" width="46" height="70" rx="6" fill="#2048cf"/>
+    <circle cx="503" cy="217" r="6" fill="#fff"/>
+    <text x="150" y="288" font-size="22" font-weight="bold" text-anchor="middle">50% withdrawn</text>
+    <text x="400" y="288" font-size="22" font-weight="bold" text-anchor="middle" fill="#2048cf">50% remains</text>
+    <text x="30" y="338" font-size="27" font-weight="bold">What would still work?</text>
+    <text x="30" y="389" font-size="22" font-weight="bold" fill="#2048cf">Equipment</text>
+    <text x="30" y="420" font-size="22">Can another center run the tutor?</text>
+    <path d="M30 441H530" fill="none" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="483" font-size="22" font-weight="bold" fill="#2048cf">Knowledge</text>
+    <text x="30" y="514" font-size="22">Can its staff maintain both dialects?</text>
+    <path d="M30 535H530" fill="none" stroke="#bbc9e2" stroke-width="1.5"/>
+    <text x="30" y="577" font-size="22" font-weight="bold" fill="#2048cf">Permission</text>
+    <text x="30" y="608" font-size="22">Can work move without private stories?</text>
+    <path d="M0 655H560V766Q560 784 542 784H18Q0 784 0 766Z" fill="#0e1b34" stroke="none" stroke-width="0"/>
+    <text x="30" y="708" font-size="24" fill="white" font-weight="bold">Test the backup before you need it.</text>
+    <text x="30" y="745" font-size="22" fill="#e1eaff">A second center can still face delays.</text>
+  </g>
+</svg>

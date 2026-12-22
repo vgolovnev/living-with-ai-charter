@@ -22,6 +22,8 @@ In the [scholarship case](../EXAMPLES.md#3-a-chance-to-compete), the timestamp i
 
 The first failure here could come from ordinary software. Adding a human signature or calling the filter AI changes none of the obligations. In this competition we would keep AI out of ranking and eliminating applicants altogether. It can point to an inconsistency for someone to check.
 
+![Judges see 1,000 of 10,000 applications. A receipt marked 12:30 UTC+1 means 11:30 UTC. Review can restore the chance to compete, not award a scholarship.](../assets/appeal.svg)
+
 ## Who pays the person who can say no?
 
 Suppose the organizers have a fixed review budget. Three arrangements look plausible.
