@@ -14,6 +14,14 @@ That is not a test of our [bus panel](../chapters/DECISIONS.md). It is a reason 
 
 [Principles for Human–AI Coexistence](https://coexistenceprinciples.org/), especially articles 2 and 5, led us to ask how dissent can survive a dispute with a system’s owner. Our [shutdown case](../EXAMPLES.md#what-if-the-owner-switches-off-the-ai) separates investigating the objection from keeping the system running. We do not assume an independent referee already exists.
 
+## One and many
+
+**When should numbers count?** [Alex Voorhoeve](https://doi.org/10.1086/677022) argues that many serious claims can together outweigh a stronger one, while even a vast number of minor inconveniences may carry no weight against a threat to someone’s life. This is a philosophical argument. Where to draw the line in [the planetarium case](../chapters/INDIVIDUAL.md) is our question to answer.
+
+**Can someone be counted and still overlooked?** [Obermeyer and colleagues](https://doi.org/10.1126/science.aax2342) examined a US algorithm that used predicted spending as a measure of need for care. At a given score, Black patients were on average sicker than White patients. Researchers found the mismatch by checking the scores against measures of illness. The study does not show that AI will spot its own blind spots. In our example, counting visits instead of opportunities could hide a different kind of barrier.
+
+**Can AI help us see another option?** In a short-story experiment, [Doshi and Hauser](https://doi.org/10.1126/sciadv.adn5290) found that writers with access to AI ideas earned higher creativity ratings on average, yet their stories were more alike. Would asking for independent proposals first preserve a wider range of options? That is worth testing. Neither the writing experiment nor [the review of human–AI teams](#does-thinking-together-help) shows that a larger dataset improves moral judgment. A decade of applications can still miss everyone who could never apply.
+
 ## Symbiosis, freedom and justice
 
 **Can partners have conflicting interests?** [Licklider](https://doi.org/10.1109/THFE2.1960.4503259) opens [his account of symbiosis](https://groups.csail.mit.edu/medg/people/psz/Licklider.html) with a fig tree and its pollinating wasp. In some figs, an individual flower can produce a seed or shelter a wasp larva, but not both ([Jandér and Herre](https://doi.org/10.1098/rspb.2009.2157)). Even mutual benefit leaves room for conflict. And [symbiosis in its broad biological sense](https://doi.org/10.1080/08998280.2000.11927677) includes parasitism.
@@ -117,12 +125,15 @@ Each title links to the work. For journal papers we use the issue year and note 
 - Jandér, K. C. & Herre, E. A. (2010). [Host sanctions and pollinator cheating in the fig tree–fig wasp mutualism](https://doi.org/10.1098/rspb.2009.2157). *Proceedings of the Royal Society B: Biological Sciences* 277, 1481–1488.
 - Licklider, J. C. R. (1960). [Man-Computer Symbiosis](https://doi.org/10.1109/THFE2.1960.4503259). *IRE Transactions on Human Factors in Electronics* HFE-1, 4–11.
 - Santoni de Sio, F. & Mecacci, G. (2021). [Four Responsibility Gaps with Artificial Intelligence: Why they Matter and How to Address them](https://doi.org/10.1007/s13347-021-00450-x). *Philosophy & Technology* 34, 1057–1084.
+- Voorhoeve, A. (2014). [How Should We Aggregate Competing Claims?](https://doi.org/10.1086/677022) *Ethics* 125, 64–87.
 
 ### Decisions, oversight and evaluation
 
 - Alfrink, K., Keller, I., Kortuem, G. & Doorn, N. (2023; online 2022). [Contestable AI by Design: Towards a Framework](https://doi.org/10.1007/s11023-022-09611-z). *Minds and Machines* 33, 613–639.
+- Doshi, A. R. & Hauser, O. P. (2024). [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290). *Science Advances* 10, eadn5290.
 - Green, B. (2022). [The flaws of policies requiring human oversight of government algorithms](https://doi.org/10.1016/j.clsr.2022.105681). *Computer Law & Security Review* 45, 105681.
 - Lakkaraju, H. et al. (2017). [The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables](https://doi.org/10.1145/3097983.3098066). *Proceedings of KDD ’17*, 275–284.
+- Obermeyer, Z., Powers, B., Vogeli, C. & Mullainathan, S. (2019). [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342). *Science* 366, 447–453.
 - Vaccaro, M., Almaatouq, A. & Malone, T. (2024). [When combinations of humans and AI are useful: A systematic review and meta-analysis](https://doi.org/10.1038/s41562-024-02024-1). *Nature Human Behaviour* 8, 2293–2303.
 
 ### Automation and the distribution of income

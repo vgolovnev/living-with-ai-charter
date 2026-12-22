@@ -38,7 +38,9 @@ Give people a way to learn, seek help and change their minds without turning eve
 
 ### 4. Think together
 
-People and AI can challenge each other’s reasoning. Disagreement alone is no reason to punish someone or disable a system. People must answer serious objections, explain decisions and fix mistakes. You should be able to see and challenge how people or AI filter, rank or rule out options before the final decision. You should know who decided and how to appeal for free to someone independent who can act in time.
+People and AI can challenge each other’s reasoning. Ask AI to look for repeated exclusions across many records it may legitimately use. Then try a different question with the same facts: **which part of the choice have we taken for granted?** Check that any new solution works for the people who would rely on it.
+
+Disagreement alone is no reason to punish someone or disable a system. People must answer serious objections, explain decisions and fix mistakes. You should be able to see and challenge how people or AI filter, rank or rule out options before the final decision. You should know who decided and how to appeal for free to someone independent who can act in time.
 
 ### 5. Guard against abuse of power
 
@@ -117,6 +119,8 @@ Those design goals do not establish that a system understands a duty or can bear
 ## When principles collide
 
 A factual claim calls for evidence. A conflict over benefits calls for negotiation. A claim that a basic right is at stake calls for a reasoned account of **whose protection is threatened, by what action, and what alternatives remain**. Calling a preference a right does not settle the dispute. A majority cannot make an abuse acceptable by outvoting the person harmed.
+
+**Give numbers weight when the losses are comparable.** Explain what each person risks, whether they can recover it and whether the same people keep losing out. [When should one child’s last chance outweigh a longer wait for many?](chapters/INDIVIDUAL.md)
 
 When two genuine claims collide, protect what you can now. Name the loss each option risks, who gets heard before an irreversible decision and what remains unresolved. [What if deleting a private conversation would end a conscious life?](chapters/AI_INTERESTS.md#when-privacy-and-survival-collide)
 

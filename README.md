@@ -40,6 +40,8 @@ A town can afford an extra morning bus only if it cuts the last trip home. In [a
 
 Correcting the count still leaves a choice between people who risk missing a shift and people who could be stranded overnight. Does fairness mean giving everyone the same chance, or giving priority to those with the most to lose?
 
+A mobile planetarium has time for one stop. [When should the larger group get the visit?](chapters/INDIVIDUAL.md) Try the numbers first. Then see what a bus timetable can do that a vote between two villages cannot.
+
 Try applying one rule to [six decisions at a neighborhood library](chapters/FAIRNESS.md). A volunteer who made the building accessible deserves recognition. Does that also give them first claim on the quiet room, or a say over who handles the money?
 
 The library draws names for a class at random. [Who never gets into the draw?](chapters/FAIRNESS.md#who-never-gets-into-the-draw) That is one way to test our [principle against discrimination](CHARTER.md#14-protect-equal-standing-and-prevent-discrimination).
