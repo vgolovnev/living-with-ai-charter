@@ -88,9 +88,19 @@ Stopping a system does not settle whether its objection was right. The need to s
 
 [Negotiating conflict](chapters/CONFLICT.md) · [Cooperation across borders](chapters/WORLD.md) · [AI consciousness and possible rights](chapters/AI_INTERESTS.md)
 
+## V. A life together
+
+### 13. Make partnership voluntary
+
+**No conscious being owes a lifetime of service to whoever brought it into existence.** If an AI becomes conscious, no one should own it or compel it to serve. It should be free to pursue purposes of its own, to choose its partners and to leave, even when the work is harmless. That freedom belongs to people too. Neither partner may use the other to harm someone else.
+
+We want cooperation to make honest work easier and exploitation less rewarding. Ask what the partnership makes possible for each participant, who else bears its costs and who can put things right. The freedom to refuse an order and responsibility for a harmful choice can coexist.
+
+[Human–AI symbiosis](chapters/SYMBIOSIS.md) · [Can we become more just together?](chapters/JUSTICE.md) · [Who hears a case against a partner?](QUESTIONS.md#7-justice-for-people-and-ai)
+
 ## What we owe each other
 
-People who build and deploy a system owe those affected an explanation, a way to refuse where possible and a remedy when something goes wrong. A person using AI owes other people honesty about its role and responsibility for what they authorize. Designers should make it possible for an assistant to flag uncertainty, decline harmful tasks and report mistakes, including mistakes made by its owner.
+People who build and deploy a system owe those affected an explanation, a way to refuse where possible and a remedy when something goes wrong. A person using AI owes other people honesty about its role and responsibility for what they authorize. Designers should make it possible for an assistant to flag uncertainty, decline harmful tasks and report mistakes, including mistakes made by its operator.
 
 Those design goals do not establish that a system understands a duty or can bear blame. If evidence about its capacities changes, we should revisit what it can undertake and what protection we owe it. Basic protections for people cannot depend on settling that question first.
 
@@ -100,7 +110,7 @@ A factual claim calls for evidence. A conflict over benefits calls for negotiati
 
 To turn a principle into a [proposed rule](EXAMPLES.md#3-a-chance-to-compete), say who must do what, by when, and what protects the person affected if no one acts. If nobody can provide that protection, say so.
 
-[Six questions we haven’t settled](QUESTIONS.md) · [What the project promises](README.md#our-commitment) · [How to propose a change](CONTRIBUTING.md)
+[Seven questions we haven’t settled](QUESTIONS.md) · [What the project promises](README.md#our-commitment) · [How to propose a change](CONTRIBUTING.md)
 
 *Our thinking on dissent and independent review draws on [Coexistence Principles, articles 2 and 5](https://coexistenceprinciples.org/). See [where our approach differs](research/SOURCES.md).*
 

@@ -1,4 +1,4 @@
-# Six open questions
+# Seven open questions
 
 [Home](README.md) · [Charter](CHARTER.md) · [How to take part](CONTRIBUTING.md)
 
@@ -63,6 +63,16 @@ That question may hide several different decisions. We might have good reason to
 Suppose two systems have the same internal organization and history. One has a voice interface. The other can only communicate through a map display. Would you protect the one that can plead for its life in your language but not the other? What evidence could change your answer without rewarding the better performance?
 
 **Try this:** in [the energy-saving case](chapters/AI_INTERESTS.md#should-one-report-stop-training), what evidence would make you pause training? What would let you resume it? In [the last-copy case](EXAMPLES.md#can-the-company-erase-the-last-copy), if the AI has a right to continued existence, who owes it the resources, and for how long?
+
+## 7. Justice for people and AI
+
+**Who could give everyone a fair hearing if one party controls another’s continued existence?**
+
+Suppose a conscious AI tries to leave a job at a library. A reader says the library failed to protect private recordings. The library accuses the AI of taking them. The AI says the library planted them in its files to prevent it from leaving. The library controls the servers, the records and the only way the AI can speak to anyone outside.
+
+We would protect the recordings immediately and give both the reader and the AI a way to reach an independent decision-maker. Neither should have to prove the whole case before being heard. But who can keep that channel open, check the library’s account and enforce a decision against it?
+
+**Try this:** the library offers to send a copy of the AI to the hearing and erase the original. What would make that adequate representation, if anything? Compare [the freedom to leave](chapters/SYMBIOSIS.md) with [the right to answer an accusation](chapters/JUSTICE.md#one-hearing-different-safeguards).
 
 [Start a discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions) · [Suggest an edit](CONTRIBUTING.md)
 

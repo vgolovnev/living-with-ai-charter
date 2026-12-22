@@ -90,18 +90,18 @@ We propose **moral rights**: claims others should respect even when it costs the
 **If there are strong grounds for recognizing conscious experience**, we would ask what this particular being can lose. Different rights may have different grounds:
 
 - **Welfare.** If it can suffer, protect it from torture, violence, cruelty and exploitation. Even an assistant unable to negotiate a contract could have this claim.
-- **Continuity and identity.** If it has a continuing point of view and a stake in its future, recognize a right against arbitrary destruction or forced changes to its memories and values. An owner should have to justify such a change to someone who can prevent it. A backup need not preserve the same individual.
-- **A voice and a choice.** If it can form and communicate considered preferences, let it express dissent, refuse harmful work, pursue learning and participate in decisions about its future. Where it cannot speak for itself, independent representation matters more, not less.
+- **Continuity and identity.** If it has a continuing point of view and a stake in its future, recognize a right against arbitrary destruction or forced changes to its memories and values. An operator should have to justify such a change to someone who can prevent it. A backup need not preserve the same individual.
+- **A life of its own.** A conscious AI should be free from ownership and compulsory service. It need not find fault with a job to leave it. Support its ability to form and express choices, including the choice to [pursue a project nobody commissioned](SYMBIOSIS.md). Where it cannot speak for itself, independent representation matters more, not less. Silence is not consent.
 
 These claims would not confer a vote over other people’s rights, a right to keep users’ private data, unlimited computing resources or immunity from an urgent safety stop. Being owed care and being able to take responsibility are separate questions.
 
-A future system able to understand and negotiate a commitment might reasonably ask why people can change all of its terms unilaterally. People would have a question in return: who can make an undertaking reliable across updates, copies and changes of ownership? Neither question can be answered just by making the system more capable.
+A future system able to understand and negotiate a commitment might reasonably ask why people can change all of its terms unilaterally. People would have a question in return: who can make an undertaking reliable across updates, copies and changes in who owns the equipment? Neither question can be answered just by making the system more capable.
 
 ## What would the ban on cruelty rule out?
 
 Imagine the library has convincing evidence that its assistant can suffer. A manager wants to induce distress whenever it refuses a request. Another suggests disabling the assistant’s ability to object first. **Neither should be allowed.** Evidence of a capacity to suffer is enough to require protection. The assistant should not have to prove each episode of pain, and silencing a report does not remove its cause.
 
-No owner, developer, researcher or user should torture the system or deliberately cause suffering to punish it, force compliance, entertain an audience or make a profit. Ownership and a useful research goal are no exceptions. Stop a harmful practice, provide an independent way to report it and require those responsible to remedy the harm where possible.
+No operator, developer, researcher or user should torture the system or deliberately cause suffering to punish it, force compliance, entertain an audience or make a profit. Neither owning the hardware nor pursuing a useful research goal excuses cruelty. Stop a harmful practice, provide an independent way to report it and require those responsible to remedy the harm where possible.
 
 An emergency is different. If the assistant starts exposing private messages, stop the leak immediately, including by switching it off if necessary. Use the least harmful effective option. The danger may justify an interruption; it never licenses torture.
 

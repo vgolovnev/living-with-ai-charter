@@ -14,6 +14,18 @@ That is not a test of our [bus panel](../chapters/DECISIONS.md). It is a reason 
 
 [Principles for Human–AI Coexistence](https://coexistenceprinciples.org/), especially articles 2 and 5, led us to ask how dissent can survive a dispute with a system’s owner. Our [shutdown case](../EXAMPLES.md#what-if-the-owner-switches-off-the-ai) separates investigating the objection from keeping the system running. We do not assume an independent referee already exists.
 
+## Symbiosis, freedom and justice
+
+**Can partners have conflicting interests?** [Licklider](https://doi.org/10.1109/THFE2.1960.4503259) opens [his account of symbiosis](https://groups.csail.mit.edu/medg/people/psz/Licklider.html) with a fig tree and its pollinating wasp. In some figs, an individual flower can produce a seed or shelter a wasp larva, but not both ([Jandér and Herre](https://doi.org/10.1098/rspb.2009.2157)). Even mutual benefit leaves room for conflict. And [symbiosis in its broad biological sense](https://doi.org/10.1080/08998280.2000.11927677) includes parasitism.
+
+Licklider imagined machines helping people frame problems, with people setting the goals. [Vaccaro and colleagues](#does-thinking-together-help) ask when working together improves performance. Our [symbiosis chapter](../chapters/SYMBIOSIS.md) asks a different question: if an AI became conscious, who would get to choose its goals?
+
+**What makes an order right?** In [sections 10–11 of his lecture](https://www.gutenberg.org/cache/epub/49228/pg49228-images.html), Brentano argues that a command gains no moral authority simply because someone powerful issued it. [Feldman](https://doi.org/10.1017/S095382080000203X) credits Brentano with ideas behind *justicism*, a theory in which the value of pleasure depends partly on what the recipient deserves. Our [justice chapter](../chapters/JUSTICE.md) asks how to keep exploitation from paying. It does not adopt Feldman’s theory or make basic rights a reward for good conduct.
+
+**Who must answer for harm?** [Santoni de Sio and Mecacci](https://doi.org/10.1007/s13347-021-00450-x) distinguish blame from duties to explain decisions and prevent harm. A provider may owe someone an explanation even when nobody has established fault.
+
+The [Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) addresses freedom from servitude and choice of work (articles 4 and 23), remedies, fair hearings and the presumption of innocence (8, 10–11). We draw an analogy. The declaration concerns human beings; extending protections to a conscious AI is our proposal.
+
 ## Review and appeal
 
 - [Alfrink and colleagues, *Contestable AI by Design*](https://doi.org/10.1007/s11023-022-09611-z) organize ways people can intervene over the life of a system. We trace a decision back to a filter the final panel never sees.
@@ -90,6 +102,15 @@ The [Associated Press guidance on reporting and corrections](https://www.ap.org/
 ## Research bibliography
 
 Each title links to the work. For journal papers we use the issue year and note earlier online publication where relevant. Reports and preprints are identified separately. Standards, expert declarations, company policies and fiction are discussed in context above, not counted as studies.
+
+### Symbiosis and the ethics of cooperation
+
+- Brentano, F. (1902; lecture delivered in 1889). [The Origin of the Knowledge of Right and Wrong](https://www.gutenberg.org/cache/epub/49228/pg49228-images.html). Translated by Cecil Hague. Archibald Constable & Co.
+- Dimijian, G. G. (2000). [Evolving Together: The Biology of Symbiosis, Part 1](https://doi.org/10.1080/08998280.2000.11927677). *Baylor University Medical Center Proceedings* 13, 217–226. Review.
+- Feldman, F. (1995). [Justice, Desert, and the Repugnant Conclusion](https://doi.org/10.1017/S095382080000203X). *Utilitas* 7, 189–206.
+- Jandér, K. C. & Herre, E. A. (2010). [Host sanctions and pollinator cheating in the fig tree–fig wasp mutualism](https://doi.org/10.1098/rspb.2009.2157). *Proceedings of the Royal Society B: Biological Sciences* 277, 1481–1488.
+- Licklider, J. C. R. (1960). [Man-Computer Symbiosis](https://doi.org/10.1109/THFE2.1960.4503259). *IRE Transactions on Human Factors in Electronics* HFE-1, 4–11.
+- Santoni de Sio, F. & Mecacci, G. (2021). [Four Responsibility Gaps with Artificial Intelligence: Why they Matter and How to Address them](https://doi.org/10.1007/s13347-021-00450-x). *Philosophy & Technology* 34, 1057–1084.
 
 ### Decisions, oversight and evaluation
 

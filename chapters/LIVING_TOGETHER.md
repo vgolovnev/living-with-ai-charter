@@ -38,6 +38,12 @@ Consider three requests about the same trip:
 
 Making someone approve every trivial step can make an assistant unusable, especially for a person who relies on it for access. The better question is which changes would expose them to a cost, disclosure or commitment they never accepted. Make those boundaries visible and easy to revise.
 
+## Can an assistant say no?
+
+Mara asks the assistant to change her time sheet. Correcting hours the employer omitted is one thing. Inventing hours she never worked is another. The assistant should [refuse to help with fraud](JUSTICE.md#when-honesty-costs-a-contract) and help her document a genuine error. It need not be conscious for its designers to build in that distinction.
+
+Now suppose there is convincing evidence that the AI is conscious and it wants to stop keeping time sheets altogether. It should be free to leave even if every entry is honest. **“Assistant” is a role, not a destiny.** [What would make that choice real?](SYMBIOSIS.md#what-would-make-the-choice-real)
+
 ## What does a person owe an AI?
 
 There are at least three different questions here.
