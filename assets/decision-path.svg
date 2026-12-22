@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 784" width="560" height="784" role="img" aria-labelledby="title desc">
+  <title id="title">Who counts on the last bus?</title>
+  <desc id="desc">Two AI systems question the figures independently. A driver identifies missing pass holders. A new count shows 14 evening boardings, including eight using passes. Morning riders describe the risk of a lost shift. The board makes a provisional choice. An independent reviewer can reopen the hearing.</desc>
+  <rect width="560" height="784" rx="18" fill="#edf2ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0e1b34" font-size="21">
+    <text x="30" y="40" font-size="16" fill="#2048cf" letter-spacing="2" font-weight="bold">JOINT REVIEW   /   A FICTIONAL CASE</text>
+    <text x="28" y="89" font-family="Georgia, serif" font-size="39">Who counts on the last bus?</text>
+    <path d="M30 112H530" stroke="#bbc9e2" stroke-width="1.5"/>
+    <g fill="#2048cf" font-size="17" letter-spacing="1.3" font-weight="bold">
+      <text x="30" y="148">AI   /   CHECK</text>
+      <text x="294" y="148">AI   /   CHALLENGE</text>
+    </g>
+    <text x="30" y="182">36 morning rides?</text>
+    <text x="30" y="210">That’s a forecast.</text>
+    <text x="294" y="182">Six tickets at night.</text>
+    <text x="294" y="210">Six riders?</text>
+    <path d="M148 224V245H412V224 M280 245V266 M272 258L280 266L288 258" fill="none" stroke="#2048cf" stroke-width="2"/>
+    <text x="280" y="302" text-anchor="middle" font-size="23" font-weight="bold">Driver: The sales file misses staff passes.</text>
+    <rect x="30" y="324" width="500" height="146" fill="#fff" rx="12"/>
+    <g text-anchor="middle">
+      <text x="280" y="355" font-size="16" letter-spacing="1.5" fill="#48576e" font-weight="bold">NEW COUNT   /   AVERAGE PER NIGHT</text>
+      <g font-size="42" font-weight="bold">
+        <text x="111" y="410">6</text>
+        <text x="191" y="410" fill="#48576e">+</text>
+        <text x="275" y="410">8</text>
+        <text x="360" y="410" fill="#48576e">=</text>
+        <text x="445" y="410" fill="#2048cf">14</text>
+      </g>
+      <text x="111" y="443">ticket buyers</text>
+      <text x="275" y="443">pass holders</text>
+      <text x="445" y="443" fill="#2048cf">riders</text>
+    </g>
+    <text x="30" y="514" font-size="25" font-weight="bold">What would each rider lose?</text>
+    <text x="30" y="551">08:10   A lost shift if the connection is missed.</text>
+    <text x="30" y="585">22:20   The only ride home that night.</text>
+    <path fill="#0e1b34" d="M0 620H560V766Q560 784 542 784H18Q0 784 0 766Z"/>
+    <text x="30" y="659" fill="#ffffff" font-size="23" font-weight="bold">Board: keep the late trip for a month.</text>
+    <text x="30" y="694" fill="#e1eaff">Check missed morning connections.</text>
+    <text x="30" y="730" fill="#e1eaff">An independent reviewer can reopen</text>
+    <text x="30" y="757" fill="#e1eaff">the hearing before the timetable is final.</text>
+  </g>
+</svg>

@@ -84,6 +84,7 @@ footer p { margin-top:2rem }
 .contents nav a { display:block; line-height:1.38; color:var(--muted); font-size:.96rem; padding:.43rem 0 }
 .contents nav a:hover { color:var(--accent) }
 .reader article { min-width:0; font-size:1.13rem; line-height:1.72; overflow-wrap:anywhere }
+.reader article img { display:block; max-width:100%; height:auto; margin:1.8rem auto }
 .reader h1 { font-size:clamp(2.9rem,5vw,4.5rem); margin:1.5rem 0 2.5rem }
 .reader h2 { font-size:2.5rem; margin:3rem 0 1.1rem; border-top:1px solid var(--line); padding-top:2.5rem }
 .reader h3 { font-size:1.85rem; margin:2.5rem 0 1rem }

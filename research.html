@@ -33,7 +33,7 @@
   <main id="main"><div class="wrap reader">
       <aside>
         <details open class="contents"><summary>On this page</summary>
-          <nav aria-label="On this page"><a href="#what-are-we-trying-to-find">What are we trying to find?</a><a href="#two-worlds-with-the-same-headline-numbers">Two worlds with the same headline numbers</a><a href="#run-the-calculation">Run the calculation</a><a href="#finding-a-problem-is-different-from-fixing-it">Finding a problem is different from fixing it</a><a href="#how-to-challenge-the-proposal">How to challenge the proposal</a><a href="#where-this-fits">Where this fits</a></nav>
+          <nav aria-label="On this page"><a href="#what-are-we-trying-to-find">What are we trying to find?</a><a href="#two-worlds-with-the-same-headline-numbers">Two worlds with the same headline numbers</a><a href="#run-the-calculation">Run the calculation</a><a href="#finding-a-problem-is-different-from-fixing-it">Finding a problem is different from fixing it</a><a href="#how-to-challenge-the-proposal">How to challenge the proposal</a><a href="#check-the-festival-draw">Check the festival draw</a><a href="#where-this-fits">Where this fits</a></nav>
         </details>
         <a class="under" href="https://github.com/vgolovnev/living-with-ai-charter/blob/main/research/RESEARCH.md">Source on GitHub</a>
       </aside>
@@ -119,6 +119,32 @@ print(&quot;Nine errors:&quot;, f&quot;{float(1 - miss(9000, 9, 100)):.2%}&quot;
 <p>Our working proposal is to reserve some capacity for exclusions outside the suspected group, keep individual appeals open regardless of the sample, and budget for fixing errors before spending everything on detection.</p>
 <p>A harder test would give each strategy the <strong>same total staff time</strong>, including appeals and corrections. Use fictional receipts with known errors. Include one batch with a shared fault, one with scattered errors, and one with no fault. Vary the time left before selection. Keep the answer key from the reviewers until scoring.</p>
 <p>Count eligible applicants restored in time, new wrongful exclusions, delays imposed on other applicants, and staff minutes. Report results separately for each route. If the mixed approach restores fewer opportunities at the same cost without reducing other harms, we should change it. No such comparison has been run here.</p>
+<h2 id="check-the-festival-draw">Check the festival draw</h2>
+<p>In <a href="mistake.html">The Price of a Mistake</a>, six musicians miss a draw for six places. Fix the list of twelve who entered. Suppose the first draw is uniform and the organizers would make the same correction regardless of who won. We can check the probability of each possible final lineup <strong>before either draw</strong> using exact fractions in Python 3.</p>
+<p>Pick any particular lineup. If it includes two omitted musicians, we need their two names and four blanks. The first six invitees must have included the other four members of that lineup, and those four must then be picked to stay. The calculation below tests one lineup for each possible number of new names. Within each case the identities are interchangeable.</p>
+<pre><code class="language-python">from fractions import Fraction
+from math import comb
+
+total = comb(18, 6)
+lineups = 0
+withdrawals = Fraction(0)
+for k in range(7):  # newly included musicians
+    b = 6 - k      # blank tickets
+    # Probability of exactly one specified set of k names, plus b blanks.
+    tickets = Fraction(comb(12, b), total)
+    # First draw must contain the b specified invitees. Then keep exactly them.
+    include = Fraction(comb(12 - b, 6 - b), comb(12, 6))
+    keep = Fraction(1, comb(6, b))
+    assert tickets * include * keep == Fraction(1, total)
+    lineups += comb(6, k) * comb(12, b)
+    withdrawals += k * comb(6, k) * tickets
+
+assert lineups == total == 18564
+assert withdrawals == 2
+assert 6 * (1 - Fraction(6, 18)) == 4  # fresh draw
+print(lineups, withdrawals)
+</code></pre>
+<p>The output is <strong>18564 2</strong>: the number of distinct lineups, then the mean number of invitations withdrawn. Neither number tells us whose losses matter most. <a href="sources.html#repairing-a-draw">Why comparing the two remedies is also an ethical question</a>.</p>
 <h2 id="where-this-fits">Where this fits</h2>
 <ul>
 <li><a href="https://doi.org/10.1007/s11023-022-09611-z">Alfrink and colleagues, <em>Contestable AI by Design</em></a> examine how people can intervene throughout an AI system’s life. Here the overlooked point of intervention is the shortlist.</li>
