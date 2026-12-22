@@ -4,13 +4,13 @@
 
 ## What kind of future?
 
-Imagine that a town can produce the same goods in half the time. Its school can tutor every child in their own language. Researchers can explore treatments that used to attract little funding. Yet a single company can cut off the school, cancel a worker’s income and decide which research proposals anyone sees.
+**Greater intelligence should expand the freedom of all, not the power of a few.**
 
-Would you call that town prosperous? We would want to know how much freedom its residents gained, who can say no to the company and what would survive if it left.
+Imagine a child in a village with no physics teacher discovering a planet in a graph of starlight. Years later she and her AI colleagues might spend their days looking for other worlds. Or she might play the violin, raise a family or change her mind. If one of those colleagues is conscious, it too should get to choose a life.
 
-We want people and AI to flourish together. A better future would give people more time to care, learn, create and disagree; make health and knowledge more widely available; and leave a living world in which future generations can make choices of their own. If AI systems ever have interests of their own, our arrangements should be able to take them seriously.
+We want advances in human and artificial intelligence to relieve suffering, put medical discoveries within everyone’s reach and leave more time for friendship, curiosity and care. We want a world where kindness costs no one a fair chance and exploiting others is a poor way to get ahead. We owe future generations a living planet on which to make choices of their own.
 
-We don’t know whether progress will be gradual or abrupt, whether paid work will become scarce, or whether any AI can have experiences of its own. We can still ask what a fair world would owe every being capable of feeling.
+Now suppose one company can cut off the school, cancel the family’s income and choose which questions the researchers may ask. How much freedom have they gained? We can ask that today without assuming any current AI is conscious.
 
 ## A starting point
 
@@ -22,7 +22,7 @@ These are proposals for discussion. A principle describes what we think should h
 
 ### 1. Keep a real choice
 
-You should know when AI is involved, whose interests it serves and what data it uses. You should be able to get essential services from a person promptly, without extra cost or a worse chance of access. A phone line that opens after the last place is taken offers a choice in name only.
+You should know when AI is involved, whose interests it serves and what data it uses. Keep essential services available through a person without extra cost, delay or a worse chance of access. Where people have never had that option, let AI expand access now. Name someone who can get mistakes corrected in time and set a date to review what is still missing. Don’t close a working human service and cite the resulting shortage as a reason to offer AI alone.
 
 ### 2. Choose what to delegate
 
@@ -58,6 +58,8 @@ No provider or government should be able to dictate the terms of essential servi
 
 Count everyone’s work. Check time and money separately. Agree with workers and contractors on how to share any gains. Check who lost income or took on more work. Losing a job should never mean losing access to food, housing, healthcare or education.
 
+If [machines produce enough for everyone](chapters/FUTURES.md#who-owns-the-machines), who owns the equipment, who receives the output and who can change the terms? Include those outside paid work. No one’s security should depend on forcing another conscious being to serve.
+
 ### 8. Make discovery useful beyond the lab
 
 Judge advances in science and medicine partly by who can use them. People whose work, data or public funds made a discovery possible should have a voice in its priorities and access terms. Protect voluntary participation, independent scrutiny and room to investigate needs that promise little profit.
@@ -73,6 +75,8 @@ Count what a project takes from ecosystems and communities as well as what it pr
 ### 10. Prevent violence and war
 
 Help people, communities and nations resolve disputes through dialogue, mediation and diplomacy. AI can help people check disputed claims and explore peaceful solutions. Never use it to incite violence, silence peaceful dissent or decide whom to attack. Protect civilians and work to end wars. Calls for peace must never excuse aggression or deny people the right to defend themselves.
+
+A prohibition alone does not establish harm. If a rule restricts [peaceful expression](chapters/JUSTICE.md#what-if-the-law-is-unjust), explain the constraint honestly and provide a timely way to challenge it. Do not label a speaker dangerous simply for disagreeing.
 
 ### 11. Resolve conflicts between AI systems
 
@@ -98,6 +102,12 @@ We want cooperation to make honest work easier and exploitation less rewarding. 
 
 [Human–AI symbiosis](chapters/SYMBIOSIS.md) · [Can we become more just together?](chapters/JUSTICE.md) · [Who hears a case against a partner?](QUESTIONS.md#7-justice-for-people-and-ai)
 
+### 14. Protect equal standing and prevent discrimination
+
+No one should have to earn basic rights. Don’t deny people a fair chance because of origin, nationality, race, sex, gender, language, religion, disability, health, wealth or other circumstances irrelevant to the decision. Equal access may require different support. Greater intelligence gives no one a greater right to rule.
+
+Check [who repeatedly loses out](chapters/FAIRNESS.md#who-never-gets-into-the-draw), including people who never get to complain. Investigate the reason, remove unfair barriers and restore lost opportunities. A difference in outcomes is a reason to ask why, not a verdict.
+
 ## What we owe each other
 
 People who build and deploy a system owe those affected an explanation, a way to refuse where possible and a remedy when something goes wrong. A person using AI owes other people honesty about its role and responsibility for what they authorize. Designers should make it possible for an assistant to flag uncertainty, decline harmful tasks and report mistakes, including mistakes made by its operator.
@@ -107,6 +117,8 @@ Those design goals do not establish that a system understands a duty or can bear
 ## When principles collide
 
 A factual claim calls for evidence. A conflict over benefits calls for negotiation. A claim that a basic right is at stake calls for a reasoned account of **whose protection is threatened, by what action, and what alternatives remain**. Calling a preference a right does not settle the dispute. A majority cannot make an abuse acceptable by outvoting the person harmed.
+
+When two genuine claims collide, protect what you can now. Name the loss each option risks, who gets heard before an irreversible decision and what remains unresolved. [What if deleting a private conversation would end a conscious life?](chapters/AI_INTERESTS.md#when-privacy-and-survival-collide)
 
 To turn a principle into a [proposed rule](EXAMPLES.md#3-a-chance-to-compete), say who must do what, by when, and what protects the person affected if no one acts. If nobody can provide that protection, say so.
 

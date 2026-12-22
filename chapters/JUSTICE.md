@@ -2,23 +2,27 @@
 
 [Home](../README.md) · [Voluntary partnership](SYMBIOSIS.md) · [Sources and limits](../research/SOURCES.md#symbiosis-freedom-and-justice)
 
-Two translators work on different chapters of a book for the same fee. A client accidentally pays each of them twice. One translator returns the extra payment. The other quietly keeps it and uses the money to underbid the first on the next job.
+Two translators agree to the same fee per chapter. Each delivers one chapter and receives two payments. One translator returns the extra payment. The other quietly keeps it and uses the money to underbid the first on the next job.
 
 Give both translators a brilliant AI. **Which one have we just helped more?**
 
 ## When honesty costs a contract
 
-Start with an assistant acting on a person’s instructions. It finds two identical payments. They might be a duplicate, or two installments for different work. Show the records to the translator, explain the uncertainty and offer to check with the client.
+The client asks for the extra payment back. The translator who kept it asks an assistant, “Help me show that I earned both payments.” Two identical deposits alone tell us little. Check the agreement and the delivery records. One chapter earns one fee. Explain the error and offer to help put the accounts right.
 
-Now the translator confirms the mistake and says, “Make up a second invoice so I can keep it.” The assistant should refuse, explain why and offer to help put the accounts right. It should not secretly send private records to the client, freeze the account or announce that someone is guilty. Refusing to help deceive is different from acquiring police powers.
+**Change one fact.** That translator delivered two chapters. Same demand, same request for help. Now the assistant should help document both deliveries and contest the demand. Always siding with whoever paid would let a client reclaim money the translator earned.
 
-**Change one fact.** The second payment covers work the client had denied receiving. The translator wants help contesting a demand for repayment. A blanket rule to side with whoever paid would now help the stronger party take money it owes. The assistant should help the translator document the work and challenge the demand.
+In either case, if asked to forge an invoice, the assistant should refuse. It should not secretly send private records to the client, freeze the account or announce that someone is guilty. Refusing to help deceive is different from acquiring police powers.
 
-Developers and service providers choose many of the rules an assistant follows. Assistants should refuse to help carry out unlawful acts. They should also refuse to help deceive, exploit or abuse someone even when no law forbids it. Asking how to challenge an unjust law is a different matter. A company’s settings cannot settle every dispute. Providers should explain refusals and offer a timely way to correct mistakes.
+## What if the law is unjust?
+
+On the eve of a public hearing, a town bans the translation of a [peaceful petition against a dam](CONFLICT.md#separate-three-conversations). A legal restriction does not make the petition a threat, just as legal permission would not make exploitation fair. An assistant should refuse to help deceive, exploit or abuse someone. It should not label peaceful dissent dangerous because an official objects.
+
+If the service refuses the translation, the provider should explain whether the reason is a legal obligation, its own policy or a specific risk of harm. An independent reviewer must be able to correct a mistaken refusal before the hearing. If the law itself stands in the way, explain how to challenge it. The charter cannot set it aside.
 
 ## Changing the reward for dishonesty
 
-Suppose the first assistant refuses to invent an invoice. Its rival gladly complies. We have made it harder to cheat with one particular tool. We have done little for the honest translator.
+Suppose one assistant refuses to invent an invoice. Its rival gladly complies. We have made it harder to cheat with one particular tool. We have done little for the honest translator.
 
 One possible direction for this charter is to change the advantage itself. Make it easier for an honest contribution to earn recognition and opportunity. Make it harder to turn deceit, coercion or someone else’s vulnerability into lasting wealth or power. Give the person who lost out a practical way to recover. That is our proposal for debate, not a condition of joining this project.
 

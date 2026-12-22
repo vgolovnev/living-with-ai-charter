@@ -24,9 +24,35 @@ A popular answer is to split the work. If every job were divisible, everyone cou
 
 We would combine a dependable floor under essential services with room for personal spending and a voice in how shared assets are used. People should not have to perform pointless tasks to prove they deserve dinner. Communities could fund libraries, workshops, research time and care without making attendance a condition of survival.
 
-**The missing budget:** the town has goods, but who owns them? If residents hold a stake in the productive equipment, some returns could support a dividend. If they hold none, the town needs a different agreement about revenue and ownership. A promise to distribute a surplus cannot substitute for securing it. Nor can software alone make a scarce home, a caregiver’s attention or an hour of companionship abundant.
+### Who owns the machines?
 
-**Change one fact:** the machines supply plenty of food but housing is scarce. We would protect access to food now, then debate land use, new housing and allocation of the existing homes separately. Giving everyone more spending power is not by itself an answer to a shortage of rooms.
+Follow one loaf of bread. The bakery can turn out 130 loaves a day. The town has 100 residents, each of whom needs one. A neighboring town buys 30 loaves at a price that covers the whole day’s costs, including flour, energy, wages, repairs and repayment of the equipment loan. The other 100 loaves are available. Who can take one home?
+
+In this fictional example a family owns the machines. The town provided the building rent-free to bring jobs to the area. Their agreement says nothing about who gets the bread. Twenty residents can afford a loaf. A hotel outside town offers to buy the other 80. Selling to the hotel makes a perfectly good business case. **Everyone can see that there is enough bread. Eighty people still go hungry.**
+
+**Change one fact.** The same agreement guarantees the town 100 loaves each day in return for the use of the building. The family still owns the equipment. The town can now offer one loaf to every resident, including people who care for relatives without pay. The hotel gets none. The family gets paid for its work but gives up the profit from selling those 100 loaves. Would that have been a fair bargain for both sides?
+
+The family could reasonably decline the deal and rent elsewhere. Another option is for residents to buy a stake in the bakery. A share of the profits would give them money to spend as they choose, but no guarantee the bread stays in town. A vote on where to sell it would give them a different kind of power. Would the eighty people without wages be able to buy either kind of share?
+
+We would negotiate a guaranteed supply before committing the building, with residents able to inspect the agreement and challenge a missed delivery. The agreement concerns bread. It gives the town no authority to tell a baker where to work.
+
+**Test the promise in a bad year.** Costs rise. The bakery still makes 130 loaves, but now it needs the revenue from 40 sales to break even. The neighboring town buys only 30. The shortfall is money, not bread. A town reserve could cover the price of ten loaves a day without taking bread away from anyone. Who pays into it? If the shortfall persists, say who will pay more or what else will give way. People without wages should not be the first to find out at the bakery door.
+
+[Economic models and evidence from a real dividend](../research/SOURCES.md#work-and-access) help us ask how income might change. Neither tells us how to divide these loaves.
+
+### Whose freedom pays for ours?
+
+Suppose the bakery’s machines are ordinary tools. The family may sell them with the business. Now imagine compelling evidence that the AI running the ovens is conscious, can make plans and wants to leave. The buyer demands that the AI come with the ovens.
+
+We would refuse that term. [The AI can choose a job](SYMBIOSIS.md#what-would-make-the-choice-real), negotiate pay and access to computing time, or decline the work altogether. Its ability to keep living should not depend on signing the new contract. Count the cost of voluntary work and a safe transition **before** announcing a surplus.
+
+That leaves a serious objection: what if the bakery is the only source of tomorrow’s bread? We would draw on stored food or buy from a neighbor, ask for voluntary help and pay for it. If none of that is possible, the shortage is real. The supplier and town owe residents an account of why they relied on one indispensable worker. The emergency does not make that worker anyone’s property.
+
+**Would we call this town prosperous if everyone but the baker were free?**
+
+### What remains scarce?
+
+Now suppose the machines supply plenty of food but housing is scarce. We would protect access to food now, then debate land use, new housing and allocation of the existing homes separately. Giving everyone more spending power is not by itself an answer to a shortage of rooms.
 
 [Return to the first week of this transition: who gets Friday?](PROSPERITY.md)
 
@@ -39,6 +65,10 @@ Then a community asks for its own history to be taught from competing accounts. 
 **The strongest case for a common system** is equality. A child in a small village should not have to wait for a locally built alternative to get a teacher today. Rejecting the tutor on principle would make that child pay for everyone else’s future independence.
 
 We would accept the teaching help and negotiate separately for the power to change course. Schools should retain usable copies of their own materials, support local teachers, allow competing interpretations and periodically try moving one course to another tool. A successful exit test is stronger evidence of choice than a clause saying “you may leave.”
+
+The school proposes to offer physics next term with the tutor and no local physics teacher. Suppose the village has never had one. Offer the tutor now. The head teacher should arrange for a teacher in a neighboring school to check disputed answers before they affect a grade, at no cost to families. At the end of term, ask which pupils still cannot get help. If nobody can check an answer in time, do not use the tutor alone to determine a grade.
+
+**Change one fact.** The village already has a physics teacher. The same plan would now mean dismissing her. We would keep the teacher and offer the tutor alongside her. [What counts as a real choice?](../CHARTER.md#1-keep-a-real-choice)
 
 If the school can already switch tools but cannot hire a single teacher to judge their answers, the dependence has merely moved. Keep paying for human expertise even in years when a machine answers most questions. Whether that is worth the money is a decision residents should see in the budget.
 

@@ -54,7 +54,7 @@ There are at least three different questions here.
 
 **Could something matter to the system itself?** A fluent plea is not proof of experience. Silence is not proof of its absence. If independent evidence made harm plausible, we would ask someone outside the provider to examine less harmful alternatives, the cost of delay and the interests of people affected. We would not give the system an automatic veto over shutdown or a claim to someone else’s private conversations.
 
-In the [memory case](../EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory), separating a skill from private records changes which options exist. If that separation is impossible, preserving an assistant exactly as it was may violate a person’s privacy. We choose deletion in that case and acknowledge what might be lost.
+In the [memory case](../EXAMPLES.md#what-if-an-ai-assistant-asks-to-keep-its-memory), separating a skill from private records changes which options exist. On the evidence given, if separation is impossible, we would erase the private records even at the cost of the skill. Losing a skill raises a different question from [losing the last copy of a conscious individual](AI_INTERESTS.md#when-privacy-and-survival-collide).
 
 [What would count as evidence?](../research/SOURCES.md#possible-ai-interests) · [When is stopping a system justified?](CONFLICT.md#stop-the-harm-keep-the-objection)
 

@@ -37,6 +37,12 @@ The [Universal Declaration of Human Rights](https://www.un.org/en/about-us/unive
 
 [OECD AI Principle 2.4](https://oecd.ai/en/dashboards/ai-principles/P13) addresses the transition for workers and distribution of benefits. It does not tell us whether to shorten a particular workweek. Our [three budgets](../chapters/PROSPERITY.md) are fictional and deliberately leave room for different bargains.
 
+**Who gains when machines do more of the work?** [Korinek and Stiglitz](https://doi.org/10.7208/chicago/9780226613475.003.0014) model how automation can shift income from workers to owners of capital even as output grows. Their results depend on assumptions about which tasks machines can take over and how easily investment can expand. The [town with enough food for everyone](../chapters/FUTURES.md#who-owns-the-machines) is our thought experiment, not their forecast.
+
+**Would people still work if they received a dividend?** [Jones and Marinescu](https://doi.org/10.1257/pol.20190299) compared Alaska with a weighted combination of other states. They found no statistically significant drop in overall employment from Alaska’s annual dividend and estimated a 1.8 percentage point increase in part-time work. That study does not tell us what would happen if a dividend replaced a living wage or if most jobs disappeared.
+
+[Paragraphs 28–29 of UNESCO’s recommendation](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence) call for equitable access and a way to remedy discrimination. In our [library example](../chapters/FAIRNESS.md), giving everyone the same computer still leaves out a reader who needs a screen reader.
+
 The [UK Service Standard on access across channels](https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels) is a practical comparison for our [shared-phone case](../EXAMPLES.md#can-you-sign-up-without-a-smartphone). Counting the time a person joins the queue is our answer, not a quotation from that standard.
 
 ## Possible AI interests
@@ -118,6 +124,11 @@ Each title links to the work. For journal papers we use the issue year and note 
 - Green, B. (2022). [The flaws of policies requiring human oversight of government algorithms](https://doi.org/10.1016/j.clsr.2022.105681). *Computer Law & Security Review* 45, 105681.
 - Lakkaraju, H. et al. (2017). [The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables](https://doi.org/10.1145/3097983.3098066). *Proceedings of KDD ’17*, 275–284.
 - Vaccaro, M., Almaatouq, A. & Malone, T. (2024). [When combinations of humans and AI are useful: A systematic review and meta-analysis](https://doi.org/10.1038/s41562-024-02024-1). *Nature Human Behaviour* 8, 2293–2303.
+
+### Automation and the distribution of income
+
+- Jones, D. & Marinescu, I. (2022). [The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund](https://doi.org/10.1257/pol.20190299). *American Economic Journal: Economic Policy* 14(2), 315–340.
+- Korinek, A. & Stiglitz, J. E. (2019). [Artificial Intelligence and Its Implications for Income Distribution and Unemployment](https://doi.org/10.7208/chicago/9780226613475.003.0014). In A. Agrawal, J. Gans & A. Goldfarb (eds.), *The Economics of Artificial Intelligence: An Agenda*, 349–390. University of Chicago Press.
 
 ### Consciousness in humans and other animals
 
