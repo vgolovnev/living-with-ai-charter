@@ -18,13 +18,19 @@ How should people and AI handle a disagreement when one side controls the other�
 
 We don’t need to know how far AI will advance to start answering those questions. Our starting point is that people affected by a decision should help shape it, share in the benefits and have a way to challenge mistakes. That includes people who never use the system.
 
-**The charter stands on its own.** It sets out [twelve proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [eight fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
+**The charter stands on its own.** It sets out [thirteen proposed principles](CHARTER.md#a-starting-point). The [chapters](#explore-by-question) explore how they might work. The [eight fictional dilemmas](EXAMPLES.md) put them to the test, and the [open questions](QUESTIONS.md) identify what we haven’t resolved.
 
 Our answers are interpretations, not additional principles. You can support a principle while disagreeing with any of our proposed solutions.
 
 Try a dilemma before reading our answer. Change one fact. Would you still make the same choice? You can also [test a claim with numbers](#test-an-argument) or [tell us where a principle breaks down](#open-questions).
 
 ## Explore by question
+
+### Can we become more just together?
+
+Imagine an AI that loves reading with children. One day it wants to write a book of its own. If we had good reason to believe it was conscious, would it need the library’s permission to quit? [Human–AI symbiosis](chapters/SYMBIOSIS.md) starts with a fig tree and a wasp and ends with a question about the freedom to live for purposes of your own.
+
+Your client pays you and a competitor twice by mistake. You return the extra money. Your competitor keeps it and uses it to underbid you on the next job. Give both of you an AI assistant. [Who gains the advantage?](chapters/JUSTICE.md) And if a person or an AI causes harm, [what would a fair hearing look like?](chapters/JUSTICE.md#one-hearing-different-safeguards)
 
 ### Who gets a say before the choice is made?
 
@@ -74,7 +80,7 @@ To check a claim for yourself, the [research bibliography](research/SOURCES.md#r
 
 ## Open questions
 
-Our [six open questions](QUESTIONS.md) include who should hold the authors of this charter accountable and [when we should treat an AI as someone rather than something](QUESTIONS.md#6-ai-consciousness-and-rights).
+Our [seven open questions](QUESTIONS.md) include who should hold the authors of this charter accountable, [when we should treat an AI as someone rather than something](QUESTIONS.md#6-ai-consciousness-and-rights) and [who could hear a dispute between a conscious AI and the people who control its servers](QUESTIONS.md#7-justice-for-people-and-ai).
 
 Pick a principle you care about. Can you think of a case where following it would hurt the very people it was meant to protect? [Bring that example to the discussion](https://github.com/vgolovnev/living-with-ai-charter/discussions) or [suggest a change](CONTRIBUTING.md). You’re welcome to explore the question with AI.
 

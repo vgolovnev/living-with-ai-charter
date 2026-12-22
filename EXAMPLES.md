@@ -1,6 +1,6 @@
 # Living with AI: eight decisions to try
 
-[Home](README.md) · [Charter](CHARTER.md) · [Six open questions](QUESTIONS.md)
+[Home](README.md) · [Charter](CHARTER.md) · [Seven open questions](QUESTIONS.md)
 
 Pick one fictional case. Decide what you would do, then change one fact. **What changes your mind? Who might still lose out?** No need to read the charter first. Our answers come after all eight cases.
 
