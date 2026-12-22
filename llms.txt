@@ -8,13 +8,15 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 
 - [Living with AI](https://vgolovnev.github.io/living-with-ai-charter/): What should people decide for themselves, and what could we decide with AI? Explore a draft charter, test eight dilemmas and join the discussion.
 - [Why I started this project](https://vgolovnev.github.io/living-with-ai-charter/preface.html): A personal note on writing Living with AI together with ChatGPT, why it is worth asking difficult questions now and how to help shape the charter.
-- [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Read twelve proposals for human–AI coexistence, from privacy and sharing progress to preventing war and protecting an AI if it can suffer.
+- [Draft charter](https://vgolovnev.github.io/living-with-ai-charter/charter.html): Read thirteen proposals for human–AI coexistence, from privacy and sharing progress to preventing war and protecting a conscious AI’s freedom to choose.
 - [Eight fictional dilemmas](https://vgolovnev.github.io/living-with-ai-charter/dilemmas.html): Try eight fictional AI dilemmas. Decide what to do about a disputed scholarship, private chats or the last copy of an AI. Change one fact and compare answers.
-- [Six open questions](https://vgolovnev.github.io/living-with-ai-charter/questions.html): Where do rights begin? Who can challenge an AI owner? When would an AI be someone rather than something? Explore six open questions.
+- [Seven open questions](https://vgolovnev.github.io/living-with-ai-charter/questions.html): When would an AI be someone rather than something? Who could give people and AI a fair hearing? Explore seven open questions.
 - [About the project](https://vgolovnev.github.io/living-with-ai-charter/about.html): Learn why Living with AI asks who shapes decisions, shares the gains and can challenge a mistake. Find the project’s commitments and terms for reusing the text.
 
 ## Chapters
 
+- [Human–AI symbiosis](https://vgolovnev.github.io/living-with-ai-charter/symbiosis.html): Imagine a conscious AI that wants to leave its library job to write a book. What would make human–AI symbiosis a voluntary partnership?
+- [Can human–AI symbiosis make the world more just?](https://vgolovnev.github.io/living-with-ai-charter/justice.html): One translator returns an overpayment. Another keeps it. Could AI make honesty less costly? Explore fair hearings and responsibility for people and AI.
 - [A seat at the table: how people and AI could decide together](https://vgolovnev.github.io/living-with-ai-charter/decisions.html): Keep the last bus home or ease the morning rush? Follow a fictional town meeting where residents and two AI systems challenge the passenger count.
 - [Is fairness the same as getting what you deserve?](https://vgolovnev.github.io/living-with-ai-charter/fairness.html): Should a library volunteer get first claim on a quiet room? Six decisions show why a single ranking of contributions cannot settle every question of fairness.
 - [Could an AI be conscious? What rights would follow?](https://vgolovnev.github.io/living-with-ai-charter/ai-interests.html): Could an AI be conscious? Explore evidence from neuroscience, possible rights and a ban on cruelty through the story of a library assistant.
@@ -30,7 +32,7 @@ The charter contains proposals, not law. Chapters and answers are interpretation
 ## Research and participation
 
 - [The 9,000 applications nobody saw](https://vgolovnev.github.io/living-with-ai-charter/research.html): A scholarship filter excludes 9,000 applications. Which 100 files would you check? Compare four strategies with fictional data and a calculation you can run.
-- [Where these ideas come from](https://vgolovnev.github.io/living-with-ai-charter/sources.html): Explore the research bibliography and evidence behind the charter, from human–AI decisions to consciousness, learned behavior and possible AI welfare.
+- [Where these ideas come from](https://vgolovnev.github.io/living-with-ai-charter/sources.html): Explore the research and ideas behind the charter, from biological symbiosis and the ethics of cooperation to consciousness and possible AI welfare.
 - [How to take part](https://vgolovnev.github.io/living-with-ai-charter/contributing.html): Share a fictional counterexample, suggest a change on GitHub or challenge a proposal. Learn who reviews edits and how to credit AI assistance.
 
 ## Optional
