@@ -51,6 +51,8 @@ The [Universal Declaration of Human Rights](https://www.un.org/en/about-us/unive
 
 ## Work and access
 
+**Whose time does a machine save?** In [*Capital*](https://www.marxists.org/archive/marx/works/1867-c1/ch12.htm), Karl Marx distinguishes cutting the time needed to make a product from shortening the working day. In the [*Grundrisse*](https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm), he considers how shared knowledge becomes a productive force. Our [order desk](../chapters/PROSPERITY.md#who-sets-the-new-pace) asks a present-day question: when an AI system draws on knowledge built up by many people, what say should they have in how the gains are shared? The analogy does not tell us what any contributor is owed.
+
 [OECD AI Principle 2.4](https://oecd.ai/en/dashboards/ai-principles/P13) addresses the transition for workers and distribution of benefits. It does not tell us whether to shorten a particular workweek. Our [three budgets](../chapters/PROSPERITY.md) are fictional and deliberately leave room for different bargains.
 
 **Who gains when machines do more of the work?** [Korinek and Stiglitz](https://doi.org/10.7208/chicago/9780226613475.003.0014) model how automation can shift income from workers to owners of capital even as output grows. Their results depend on assumptions about which tasks machines can take over and how easily investment can expand. The [town with enough food for everyone](../chapters/FUTURES.md#who-owns-the-machines) is our thought experiment, not their forecast.
@@ -150,6 +152,8 @@ Each title links to the work. For journal papers we use the issue year and note 
 
 - Jones, D. & Marinescu, I. (2022). [The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund](https://doi.org/10.1257/pol.20190299). *American Economic Journal: Economic Policy* 14(2), 315–340.
 - Korinek, A. & Stiglitz, J. E. (2019). [Artificial Intelligence and Its Implications for Income Distribution and Unemployment](https://doi.org/10.7208/chicago/9780226613475.003.0014). In A. Agrawal, J. Gans & A. Goldfarb (eds.), *The Economics of Artificial Intelligence: An Agenda*, 349–390. University of Chicago Press.
+- Marx, K. (1867; English edition 1887). [Capital, Vol. I, ch. 12: The Concept of Relative Surplus Value](https://www.marxists.org/archive/marx/works/1867-c1/ch12.htm). Translated by Samuel Moore and Edward Aveling, edited by Friedrich Engels. Marxists Internet Archive.
+- Marx, K. (1857–58 notebooks; English edition 1973). [Grundrisse, Notebook VII: The Chapter on Capital](https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm). Translated by Martin Nicolaus. Penguin Books in association with New Left Review.
 
 ### Consciousness in humans and other animals
 
