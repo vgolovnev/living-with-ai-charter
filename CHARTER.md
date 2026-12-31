@@ -60,7 +60,7 @@ No provider or government should be able to dictate the terms of essential servi
 
 ### 7. Share the gains
 
-Count everyone’s work. Check time and money separately. Agree with workers and contractors on how to share any gains. Check who lost income or took on more work. Losing a job should never mean losing access to food, housing, healthcare or education.
+If AI lets you finish the same work sooner, [who decides whether you go home earlier or take on more work?](chapters/PROSPERITY.md#who-sets-the-new-pace) Count everyone’s work. Check time and money separately. Agree with workers and contractors on how to share any gains. Check who lost income or took on more work. Losing a job should never mean losing access to food, housing, healthcare or education.
 
 If [machines produce enough for everyone](chapters/FUTURES.md#who-owns-the-machines), who owns the equipment, who receives the output and who can change the terms? Include those outside paid work. No one’s security should depend on forcing another conscious being to serve.
 

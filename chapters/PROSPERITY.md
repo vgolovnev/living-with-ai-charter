@@ -37,6 +37,12 @@ The apparent saving of 200 in the second row comes with a loss of 1,600 in emplo
 
 **One more possibility:** keep the old 8,000 budget, pay 1,400 for checks and AI, and offer the remaining 6,600 for 320 employee hours. The hourly rate rises to 20.625. Each of ten employees doing an equal share takes home 660 instead of 800. A headline about rising hourly pay could hide a serious loss of income.
 
+## Who sets the new pace?
+
+Suppose the AI learned to spot duplicate orders from years of corrections by the team. The owner paid for the system. The team taught it what to look for. Now you find a way to catch another kind of error in half the time.
+
+Would you tell your manager if every improvement meant a higher quota on Monday? What would you want agreed in advance? [Whose time does a machine save?](../research/SOURCES.md#work-and-access)
+
 ## Two defensible bargains
 
 **Protect income first.** Keep weekly pay and use some of Friday for paid training, maintenance or work the team previously rushed. The owner bears the extra cost until that work produces value. The objection is real: an employer unable to finance that interval may cut jobs instead.
